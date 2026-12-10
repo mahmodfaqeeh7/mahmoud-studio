@@ -39,9 +39,10 @@ const sh = (cmd, args) => execFileSync(cmd, args, {stdio: ['ignore', 'pipe', 'pi
 const measureLufs = lufs;
 
 /** Locate each line's characters inside the alignment, return [firstCharIdx, lastCharIdx] per line. */
-function locate(chars, lines) {
+function locate(chars, lines, skip = '') {
   const joined = chars.join('');
   let cursor = 0;
+  if (skip) { const k = joined.indexOf(skip.slice(-12)); if (k >= 0) cursor = k + 12; }  // start after the primer
   return lines.map((t) => {
     const probe = t.replace(/\s+/g, ' ').trim();
     let i = joined.indexOf(probe, cursor);
@@ -61,8 +62,12 @@ for (const ch of want) {
   const body = spoken.join('\n\n');
   const tone = arg('tone') ?? voiceConfig.chapterTones?.[ch];
   const ACCENT = 'Jordanian (Ammani) Levantine Arabic accent, consistent throughout';
-  const tag = preset.model === 'eleven_v3' ? `[${ACCENT}${tone ? `, ${tone}` : ', conversational, medium pace'}]` : '';
-  const text = tag ? `${tag} ${body}` : body;
+  const usedTone = tone ?? voiceConfig.defaultTone ?? 'conversational, medium pace';
+  const tag = preset.model === 'eleven_v3' ? `[${ACCENT}, ${usedTone}]` : '';
+  // Accent primer (cut out later): Jordanian marker words first, so the model locks the dialect.
+  const primer = arg('noprimer') !== undefined || process.argv.includes('--noprimer') ? '' : (voiceConfig.primer ?? '');
+  const lead = primer ? `${primer}\n\n` : '';
+  const text = tag ? `${tag} ${lead}${body}` : `${lead}${body}`;
   console.log(`\n🎙  ${ch}: ${items.length} lines, ${text.length} chars, one take (preset ${presetName}, seed ${SEED}${tone ? `, tone: ${tone}` : ''})`);
   const r = await tts(text, {model: preset.model, settings: preset.settings, seed: SEED});
   used += text.length;
@@ -74,16 +79,16 @@ for (const ch of want) {
   const gain = TARGET_LUFS - measureLufs(cleanTake);
   const levelled = `out/voice-chapters/${ch}_level.wav`;
   sh('ffmpeg', ['-v', 'error', '-y', '-i', cleanTake, '-af', `volume=${gain.toFixed(2)}dB,alimiter=limit=0.89`, levelled]);
-  sh('ffmpeg', ['-v', 'error', '-y', '-i', levelled, '-b:a', '192k', `out/voice-chapters/${ch}.mp3`]);
-
   const st = al.character_start_times_seconds, en = al.character_end_times_seconds;
-  const spans = locate(al.characters, spoken);
+  const spans = locate(al.characters, spoken, primer);
+  const startAt = Math.max(0, st[spans[0][0]] - 0.15);
+  sh('ffmpeg', ['-v', 'error', '-y', '-ss', startAt.toFixed(3), '-i', levelled, '-b:a', '192k', `out/voice-chapters/${ch}.mp3`]);
   const takeEnd = en[en.length - 1];
   spans.forEach(([a, b], i) => {
     const {scene, line} = items[i];
     const prevEnd = i > 0 ? en[spans[i - 1][1]] : null;
     const nextStart = i < spans.length - 1 ? st[spans[i + 1][0]] : null;
-    const from = Math.max(0, prevEnd !== null ? (prevEnd + st[a]) / 2 : st[a] - 0.08);
+    const from = Math.max(0, prevEnd !== null ? (prevEnd + st[a]) / 2 : st[a] - 0.08);  // first line starts after the primer
     const to = nextStart !== null ? (en[b] + nextStart) / 2 : Math.min(takeEnd + 0.1, en[b] + 0.35);
     const ver = Number(line.audio?.file.match(/_v(\d+)\.mp3$/)?.[1] ?? 0) + 1;
     const rel = path.posix.join('episodes', EP, 'audio', `${line.id}_v${ver}.mp3`);

@@ -42,5 +42,8 @@
     "pace": "most '…' become commas; '…' kept only before a 1–2 word punchline",
     "cleanup": "cleanupChain without loudnorm, applied once per chapter, then static gain to -16 LUFS",
     "numbers": "after بـ/و always spelled out in the pronunciation map (e.g. بـ34 → بأربعة وتلاتين)"
-  }
+  },
+  "primer": "يا زلمة، هسا بدي أحكيلك إشي، والله إشي مهم كتير. شو رأيك؟ خلينا نحكي فيه.",
+  "defaultTone": "engaged and thoughtful, deep calm voice but alive and present, like debating an important idea with a friend, not sleepy, medium pace",
+  "primerNote": "Primer: a short sentence full of Jordanian markers spoken before each take so the model locks the accent; it is cut out automatically (line cuts start after it)."
 }
