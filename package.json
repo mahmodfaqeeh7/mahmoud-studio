@@ -24,7 +24,9 @@
     "music": "node --env-file=.env scripts/music.mjs",
     "render": "node scripts/render.mjs",
     "new-episode": "node scripts/new-episode.mjs",
-    "exports": "node scripts/exports.mjs"
+    "exports": "node scripts/exports.mjs",
+    "voice:shorts": "node --env-file=.env scripts/voice-shorts.mjs",
+    "shorts": "node scripts/shorts.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.549",

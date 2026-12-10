@@ -19,6 +19,10 @@ export const paginate = (words: Word[], maxWords = 6, maxMs = 2600): Word[][] =>
     }
   }
   if (cur.length) pages.push(cur);
+  // never flash a lonely 1-word page: glue it to the previous one
+  for (let i = pages.length - 1; i > 0; i--) {
+    if (pages[i].length === 1 && pages[i - 1].length + 1 <= maxWords + 2) { pages[i - 1].push(...pages[i]); pages.splice(i, 1); }
+  }
   return pages;
 };
 

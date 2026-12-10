@@ -4,6 +4,7 @@
 //         npm run music -- --only=tension --force
 import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
+import {lufs} from './lib/audio.mjs';
 
 const KEY = process.env.ELEVENLABS_API_KEY;
 if (!KEY) { console.error('Missing ELEVENLABS_API_KEY in .env'); process.exit(1); }
@@ -13,10 +14,6 @@ const cfg = JSON.parse(fs.readFileSync('config/music.json', 'utf8'));
 const only = arg('only')?.split(',');
 fs.mkdirSync('public/music/raw', {recursive: true});
 
-const lufs = (f) => {
-  const r = execFileSync('sh', ['-c', `ffmpeg -hide_banner -i "${f}" -af ebur128 -f null - 2>&1`]).toString();
-  return Number([...r.matchAll(/I:\s+(-?[\d.]+) LUFS/g)].pop()[1]);
-};
 
 async function compose(prompt, ms, instrumental = true) {
   const body = {prompt, music_length_ms: ms};

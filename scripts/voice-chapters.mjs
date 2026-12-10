@@ -7,6 +7,7 @@
 //   --tone="calm, mysterious documentary narrator"   one tone for this run (v3 audio tag)
 //   config/voice.json → chapterTones: {"c0": "mysterious, low", "c9": "serious"}   tone per chapter
 import {pickEpisode} from './lib/episode.mjs';
+import {lufs} from './lib/audio.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -35,10 +36,7 @@ const want = arg('chapters') === 'all' ? chapters : (arg('chapters') ?? '').spli
 if (!want.length) { console.log(`Pick chapters: --chapters=c1  or  --chapters=all   (${chapters.join(' ')})`); process.exit(1); }
 
 const sh = (cmd, args) => execFileSync(cmd, args, {stdio: ['ignore', 'pipe', 'pipe']}).toString();
-function measureLufs(f) {
-  const r = execFileSync('sh', ['-c', `ffmpeg -hide_banner -i "${f}" -af ebur128 -f null - 2>&1`]).toString();
-  return Number([...r.matchAll(/I:\s+(-?[\d.]+) LUFS/g)].pop()[1]);
-}
+const measureLufs = lufs;
 
 /** Locate each line's characters inside the alignment, return [firstCharIdx, lastCharIdx] per line. */
 function locate(chars, lines) {

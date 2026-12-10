@@ -7,6 +7,7 @@ import {compIds, EPISODES} from './episodes';
 import {episodeFrames, INTRO_FRAMES, Manifest, OUTRO_FRAMES, sceneFrames, sliceManifest} from './lib/manifest';
 import {loadBrandFonts} from './lib/fonts';
 import {SceneGallery} from './SceneGallery';
+import {shortFrames, ShortVideo} from './shorts/ShortVideo';
 
 loadBrandFonts();
 
@@ -42,6 +43,11 @@ export const Root: React.FC = () => (
               const s = props.manifest.scenes.find((x) => x.id === props.beat) ?? props.manifest.scenes[0];
               return {durationInFrames: s ? sceneFrames(s, props.manifest.fps) : 30};
             }} />
+          {ep.shorts?.shorts.map((sd) => (
+            <Composition key={sd.n} id={ids.short(sd.n)} component={ShortVideo} fps={30} width={1080} height={1920} durationInFrames={300}
+              defaultProps={{manifest: ep.manifest, shorts: ep.shorts!, n: sd.n}}
+              calculateMetadata={({props}) => ({durationInFrames: shortFrames(props.manifest, props.shorts.shorts.find((x) => x.n === props.n)!)})} />
+          ))}
         </Folder>
       );
     })}

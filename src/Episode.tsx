@@ -25,7 +25,7 @@ const Missing: React.FC<{scene: Scene; why: string}> = ({scene, why}) => (
   </AbsoluteFill>
 );
 
-const SceneVisual: React.FC<{scene: Scene; episodeId: string}> = ({scene, episodeId}) => {
+export const SceneVisual: React.FC<{scene: Scene; episodeId: string}> = ({scene, episodeId}) => {
   const v = scene.visual;
   const {fps} = useVideoConfig();
   if (v.type === 'remotion') {

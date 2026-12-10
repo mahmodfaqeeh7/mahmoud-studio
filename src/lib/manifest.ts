@@ -13,6 +13,8 @@ export type Line = {
   audio: {file: string; durationMs: number} | null;
   /** word timings relative to the start of this line */
   words: Word[] | null;
+  /** Shorts: skip the first part of the audio (ms) */
+  trimStartMs?: number;
 };
 
 /** One beat = one visual, carrying one or more narration lines. */
@@ -46,6 +48,8 @@ export type Manifest = {
   videoPriority?: string[];
   pendingPatch?: string[];
   needsFullRender?: boolean;
+  /** Shorts and other cut-downs: no channel intro */
+  noIntro?: boolean;
 };
 
 export const TRANSITION_FRAMES = 12;
@@ -83,7 +87,7 @@ export const sliceManifest = (m: Manifest, to?: string): Manifest => {
 export const timeline = (m: Manifest, outro = true) => {
   const seq: {id: string; durationInFrames: number}[] = [];
   const intro = {id: 'INTRO', durationInFrames: INTRO_FRAMES};
-  if (!m.introAfter) seq.push(intro);
+  if (!m.introAfter && !m.noIntro) seq.push(intro);
   for (const s of m.scenes) {
     seq.push({id: s.id, durationInFrames: sceneFrames(s, m.fps)});
     if (m.introAfter === s.id) seq.push(intro);

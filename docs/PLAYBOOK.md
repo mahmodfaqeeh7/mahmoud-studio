@@ -52,6 +52,13 @@ Every new episode follows this exactly unless Mahmoud asks otherwise. Settings l
 - Small fixes without a full render: regenerate with `--fit` (keeps length) or add new images/clips, then `npm run patch` → `out/<ep>_patched.mp4`. Patch refuses if timing changed.
 - Previews: `npm run studio` → `Beat` (one beat), `ColdOpen`, full episode.
 
+## 7b. Shorts (3 per episode)
+- Defined in `episodes/<id>/shorts.json`: each Short = existing episode lines (by id, `fromWord` to cut a context-dependent opening) + optional NEW spoken hook (`{hook, text, visual}`).
+- Pick standalone stories of 40–58 s that make sense without the episode; strongest hook in the first 2 s.
+- Layout 1080×1920: hook title top (orange box) · beat visual in the middle · big word-by-word captions · bottom ~350 px kept clear for YouTube's UI · end card "الحلقة كاملة على القناة".
+- Commands: `npm run voice:shorts` (new hooks, ~100 credits each) → `npm run shorts` → `out/shorts/*.mp4` + `exports/shorts.md` (titles/descriptions).
+- Post during the week after the episode, one every 2 days.
+
 ## 8. QC before delivery
 - Subtitles in sync and spelled right (ة/ه, أ/إ/ا) · numbers spoken correctly · no accent slips (all.mp3) · music silent at the planned beats · no placeholder cards left · loudness ≈ −14 to −16 LUFS · 1920×1080 · thumbnail Arabic spelling.
 

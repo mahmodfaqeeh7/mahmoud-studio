@@ -28,13 +28,14 @@ music.chapters = {};
 music.silence = [];
 music.note = 'Fill chapters (c0, c1, …) with: mystery | tension | pulse | reflective. Silence ≈5% mid (the twist) + the last lines.';
 fs.writeFileSync(`episodes/${id}/music.json`, JSON.stringify(music, null, 2) + '\n');
+fs.writeFileSync(`episodes/${id}/shorts.json`, JSON.stringify({episode: id, cta: 'الحلقة كاملة على القناة', shorts: []}, null, 2) + '\n');
 fs.writeFileSync(`episodes/${id}/research/sources.md`, `# Sources — ${title}\n\n| Scene | Claim | Status | Source |\n|---|---|---|---|\n`);
 fs.writeFileSync(`episodes/${id}/script/script.md`, `# سكربت الحلقة: ${title}\n\n**[c0-1]** \n`);
 
 const reg = 'src/episodes.ts';
 let s = fs.readFileSync(reg, 'utf8');
-s = s.replace('// </episodes-imports>', `import ep${num} from '../episodes/${id}/manifest.json';\nimport ep${num}Music from '../episodes/${id}/music.json';\n// </episodes-imports>`);
-s = s.replace('  // </episodes-list>', `  {id: '${id}', comp: '${comp}', manifest: ep${num} as unknown as Manifest, music: ep${num}Music as MusicPlan},\n  // </episodes-list>`);
+s = s.replace('// </episodes-imports>', `import ep${num} from '../episodes/${id}/manifest.json';\nimport ep${num}Music from '../episodes/${id}/music.json';\nimport ep${num}Shorts from '../episodes/${id}/shorts.json';\n// </episodes-imports>`);
+s = s.replace('  // </episodes-list>', `  {id: '${id}', comp: '${comp}', manifest: ep${num} as unknown as Manifest, music: ep${num}Music as MusicPlan, shorts: ep${num}Shorts as ShortsFile},\n  // </episodes-list>`);
 fs.writeFileSync(reg, s);
 
 cfg.episodes.push({id, comp, out: `out/episode-${num}.mp4`, title});

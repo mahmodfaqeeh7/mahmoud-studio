@@ -5,6 +5,7 @@
 //   npm run patch -- --video=out/episode-001.mp4    choose the base video
 // Works only while the episode timing is unchanged (use `npm run voice -- ... --fit`). Otherwise do a full render.
 import {pickEpisode} from './lib/episode.mjs';
+import {npx} from './lib/audio.mjs';
 import fs from 'node:fs';
 import {execFileSync, spawnSync} from 'node:child_process';
 import {timeline, episodeFrames} from '../src/lib/manifest.ts';
@@ -47,7 +48,7 @@ console.log(`Patching ${beats.join(', ')} → ${ranges.length} range(s), ${(patc
 
 fs.mkdirSync('out/patch', {recursive: true});
 const remotion = (args) => {
-  const r = spawnSync('npx', ['remotion', 'render', 'src/index.ts', EPI.comp, ...args], {stdio: 'inherit'});
+  const r = npx(['remotion', 'render', 'src/index.ts', EPI.comp, ...args]);
   if (r.status !== 0) die('Remotion render failed.');
 };
 

@@ -4,11 +4,12 @@
 import fs from 'node:fs';
 import {spawnSync} from 'node:child_process';
 import {pickEpisode} from './lib/episode.mjs';
+import {npx} from './lib/audio.mjs';
 
 const ep = pickEpisode();
 const t0 = Date.now();
 console.log(`🎬 Rendering ${ep.id} → ${ep.out}`);
-const r = spawnSync('npx', ['remotion', 'render', 'src/index.ts', ep.comp, ep.out], {stdio: 'inherit'});
+const r = npx(['remotion', 'render', 'src/index.ts', ep.comp, ep.out]);
 if (r.status !== 0) process.exit(r.status ?? 1);
 const f = `episodes/${ep.id}/manifest.json`;
 const m = JSON.parse(fs.readFileSync(f, 'utf8'));
