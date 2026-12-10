@@ -42,5 +42,8 @@
   "devDependencies": {
     "@types/react": "^19.2.0",
     "typescript": "^5.9.0"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
   }
 }
