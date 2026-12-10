@@ -1,0 +1,11 @@
+{
+  "note": "Mood per chapter (by line-id prefix). 'silence' beats get no music. Edit freely, then render.",
+  "chapters": {
+    "c0": "mystery", "c1": "pulse", "c2": "mystery", "c3": "pulse", "c4": "tension", "c5": "pulse",
+    "c6": "tension", "c7": "tension", "c8": "tension", "c9": "tension", "c10": "reflective", "c11": "mystery", "c12": "reflective"
+  },
+  "intro": "mystery",
+  "outro": "reflective",
+  "silence": ["B20", "B21", "B22", "B59", "B60"],
+  "volume": { "underVoice": 0.22, "inPauses": 0.5 }
+}

@@ -1,0 +1,41 @@
+{
+  "name": "mahmoud-exe-studio",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mahmoud.exe AI production studio — Remotion + ElevenLabs + Veo/Flow + FFmpeg",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "render:intro": "remotion render src/index.ts Intro out/intro.mp4",
+    "render:outro": "remotion render src/index.ts Outro out/outro.mp4",
+    "render:gallery": "remotion render src/index.ts SceneGallery out/scene-gallery.mp4",
+    "render:episode": "remotion render src/index.ts Episode",
+    "render:lowerthird": "remotion render src/index.ts LowerThird out/lower-third.mov --codec=prores --prores-profile=4444 --pixel-format=yuva444p10le",
+    "stills": "remotion still src/index.ts Intro out/intro.png --frame=110 && remotion still src/index.ts SceneGallery out/gallery.png --frame=60",
+    "voice:test": "node --env-file=.env scripts/voice-test.mjs",
+    "voice:variants": "node --env-file=.env scripts/voice-variants.mjs",
+    "voice": "node --env-file=.env scripts/voice.mjs",
+    "render:coldopen": "remotion render src/index.ts ColdOpen out/coldopen.mp4",
+    "flow": "node scripts/flow.mjs",
+    "patch": "node scripts/patch.mjs",
+    "voice:chapters": "node --env-file=.env scripts/voice-chapters.mjs",
+    "render:full": "node scripts/render.mjs",
+    "music": "node --env-file=.env scripts/music.mjs",
+    "render": "node scripts/render.mjs",
+    "new-episode": "node scripts/new-episode.mjs"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/fonts": "4.0.549",
+    "@remotion/paths": "4.0.549",
+    "@remotion/transitions": "4.0.549",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "typescript": "^5.9.0"
+  }
+}

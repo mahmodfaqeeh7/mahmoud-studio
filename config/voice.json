@@ -1,0 +1,46 @@
+{
+  "provider": "elevenlabs",
+  "voiceId": "FROM_.env",
+  "cloneType": "instant",
+  "model": "eleven_v3",
+  "modelCandidates": [
+    "eleven_v3",
+    "eleven_multilingual_v2"
+  ],
+  "dialect": "Jordanian / Levantine Arabic",
+  "settings": {
+    "stability": 1.0,
+    "similarity_boost": 0.6,
+    "style": 0,
+    "use_speaker_boost": false
+  },
+  "outputFormat": "mp3_44100_128",
+  "generatePerScene": false,
+  "pronunciation": {
+    "Theranos": "ثيرانوس",
+    "Elizabeth Holmes": "إليزابيث هولمز",
+    "Sunny Balwani": "صني بالواني",
+    "Walgreens": "وولغرينز",
+    "Wall Street Journal": "وول ستريت جورنال",
+    "بـ34": "بأربعة وتلاتين",
+    "بـ2014": "بألفين وأربعطعش",
+    "بـ15": "بخمسطعش",
+    "بـ3 ": "بتلاتة ",
+    "بـ30": "بتلاتين",
+    "بـ16": "بستطعش",
+    "و3 شهور": "وتلات شهور",
+    "و11 شهر": "وحدعش شهر"
+  },
+  "cleanupChain": "highpass=f=80,afftdn=nr=14:nf=-42:tn=1,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9",
+  "chapterTones": {},
+  "standard": {
+    "locked": "2026-12-10 · approved on episode 1",
+    "method": "chapter takes (npm run voice:chapters) — one take per chapter, cut into lines by timestamps",
+    "preset": "B (eleven_v3, stability 1.0, similarity 0.6, style 0, speaker boost off)",
+    "seed": 4242,
+    "accentTag": "[Jordanian (Ammani) Levantine Arabic accent, consistent throughout, conversational, medium pace]",
+    "pace": "most '…' become commas; '…' kept only before a 1–2 word punchline",
+    "cleanup": "cleanupChain without loudnorm, applied once per chapter, then static gain to -16 LUFS",
+    "numbers": "after بـ/و always spelled out in the pronunciation map (e.g. بـ34 → بأربعة وتلاتين)"
+  }
+}

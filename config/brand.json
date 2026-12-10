@@ -1,0 +1,32 @@
+{
+  "name": "Mahmoud.exe | محمود",
+  "tagline": "قصص وأفكار بتخطر عالبال",
+  "style": "Comic host, cinematic world: illustrated Mahmoud presents; story scenes are dark, moody and cinematic",
+  "colors": {
+    "night":  { "hex": "#070F26", "use": "Main background" },
+    "navy":   { "hex": "#0D1B4A", "use": "Panels, cards, gradients" },
+    "cobalt": { "hex": "#0B4BD4", "use": "Secondary accent, glows, subtitle boxes" },
+    "orange": { "hex": "#FF7A00", "use": "The ONE highlight: key words, numbers, .exe" },
+    "paper":  { "hex": "#F4EFE6", "use": "Primary text" },
+    "mist":   { "hex": "#8A97B8", "use": "Secondary text, captions" }
+  },
+  "retired_colors": ["teal", "purple", "mint", "red"],
+  "fonts": {
+    "arabic_display": "Cairo 900",
+    "arabic_body": "Cairo 700",
+    "latin": "Inter 800 (only for the Mahmoud.exe wordmark and numbers)"
+  },
+  "rules": [
+    "Thumbnails: one face, one emotion, max 3 words, orange box on the key word",
+    "Orange is used for one thing per frame",
+    "Real people are drawn in the channel's illustrated style or shown with licensed, labelled photos, never AI photorealistic likenesses",
+    "Character always wears the black hoodie with cobalt trim",
+    "Arabic spelling checked before export (ة not ه)"
+  ],
+  "assets": {
+    "profile": "profile.png",
+    "banner": "banner.png",
+    "lower_third": "lower_third.png",
+    "character_poses": "14 transparent PNG poses in the original archive"
+  }
+}

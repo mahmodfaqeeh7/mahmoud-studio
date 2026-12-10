@@ -1,0 +1,31 @@
+{
+  "provider": "elevenlabs-music",
+  "loudnessLufs": -20,
+  "loopSeconds": 75,
+  "cues": {
+    "mystery": {
+      "file": "music/mystery.mp3",
+      "prompt": "Dark minimal documentary underscore, slow pulsing synth bass, soft felt piano notes, distant ambient pads, mysterious and curious, 80 BPM, steady energy with no big build or ending, instrumental, no vocals",
+      "ready": true,
+      "loopMs": 75073
+    },
+    "tension": {
+      "file": "music/tension.mp3",
+      "prompt": "Tense investigative documentary underscore, low cello drone, soft ticking percussion pulse, sparse staccato strings, quiet unease, 92 BPM, steady energy with no big build or ending, instrumental, no vocals",
+      "ready": true,
+      "loopMs": 75020
+    },
+    "pulse": {
+      "file": "music/pulse.mp3",
+      "prompt": "Driving documentary storytelling underscore, steady muted electronic arpeggio, light percussion, curious and slightly playful, 100 BPM, steady energy with no big build or ending, instrumental, no vocals",
+      "ready": true,
+      "loopMs": 75073
+    },
+    "reflective": {
+      "file": "music/reflective.mp3",
+      "prompt": "Reflective cinematic underscore, warm soft piano with gentle string pads, bittersweet and thoughtful, 70 BPM, steady energy with no big build or ending, instrumental, no vocals",
+      "ready": true,
+      "loopMs": 75125
+    }
+  }
+}

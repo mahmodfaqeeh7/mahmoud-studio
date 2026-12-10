@@ -1,0 +1,49 @@
+import {Composition, Folder} from 'remotion';
+import {BeatPreview, Episode, EpisodeProps} from './Episode';
+import {Intro} from './components/Intro';
+import {LowerThird, LowerThirdProps} from './components/LowerThird';
+import {Outro} from './components/Outro';
+import {compIds, EPISODES} from './episodes';
+import {episodeFrames, INTRO_FRAMES, Manifest, OUTRO_FRAMES, sceneFrames, sliceManifest} from './lib/manifest';
+import {loadBrandFonts} from './lib/fonts';
+import {SceneGallery} from './SceneGallery';
+
+loadBrandFonts();
+
+const meta = (m: Manifest, to?: string, outro = true) => ({
+  durationInFrames: Math.max(1, episodeFrames(sliceManifest(m, to), outro)),
+  fps: m.fps,
+  width: m.width,
+  height: m.height,
+});
+
+export const Root: React.FC = () => (
+  <>
+    <Folder name="Brand">
+      <Composition id="Intro" component={Intro} durationInFrames={INTRO_FRAMES} fps={30} width={1920} height={1080} />
+      <Composition id="Outro" component={Outro} durationInFrames={OUTRO_FRAMES} fps={30} width={1920} height={1080} />
+      <Composition id="LowerThird" component={LowerThird} durationInFrames={150} fps={30} width={1920} height={1080}
+        defaultProps={{title: 'كيف تم بيع الوهم؟ قصة ثيرانوس', badge: 'الحلقة ١'} satisfies LowerThirdProps} />
+      <Composition id="SceneGallery" component={SceneGallery} durationInFrames={720} fps={30} width={1920} height={1080} />
+    </Folder>
+    {EPISODES.map((ep) => {
+      const ids = compIds(ep.comp);
+      return (
+        <Folder key={ep.id} name={ep.comp === 'Episode' ? 'Episodes' : ep.comp}>
+          <Composition id={ids.main} component={Episode} fps={30} width={1920} height={1080} durationInFrames={300}
+            defaultProps={{manifest: ep.manifest, subtitles: true, music: ep.music} satisfies EpisodeProps}
+            calculateMetadata={({props}) => meta(props.manifest, props.to, props.outro ?? true)} />
+          <Composition id={ids.cold} component={Episode} fps={30} width={1920} height={1080} durationInFrames={300}
+            defaultProps={{manifest: ep.manifest, subtitles: true, to: ep.manifest.introAfter, outro: false, music: ep.music} satisfies EpisodeProps}
+            calculateMetadata={({props}) => meta(props.manifest, props.to, false)} />
+          <Composition id={ids.beat} component={BeatPreview} fps={30} width={1920} height={1080} durationInFrames={180}
+            defaultProps={{manifest: ep.manifest, beat: ep.manifest.scenes[0]?.id ?? ''}}
+            calculateMetadata={({props}) => {
+              const s = props.manifest.scenes.find((x) => x.id === props.beat) ?? props.manifest.scenes[0];
+              return {durationInFrames: s ? sceneFrames(s, props.manifest.fps) : 30};
+            }} />
+        </Folder>
+      );
+    })}
+  </>
+);

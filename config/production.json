@@ -1,0 +1,41 @@
+{
+  "fps": 30,
+  "longForm": {
+    "width": 1920,
+    "height": 1080
+  },
+  "short": {
+    "width": 1080,
+    "height": 1920,
+    "maxSeconds": 59
+  },
+  "visualMix": {
+    "animation": "whatever remains",
+    "aiFootage": "as many as free Flow credits allow"
+  },
+  "video": {
+    "primary": {
+      "provider": "gflow-cli",
+      "model": "Veo 3.1 Lite",
+      "creditsPerClip": 10,
+      "freeCreditsPerDay": 50
+    },
+    "fallback": {
+      "provider": "none",
+      "note": "Free daily Flow credits only. Beats without a clip use the animated fallback in src/fallbacks.ts."
+    }
+  },
+  "images": {
+    "provider": "gflow-cli",
+    "model": "Nano Banana"
+  },
+  "audio": {
+    "targetLufs": -14,
+    "truePeakDb": -1.0,
+    "musicDuckDb": -18
+  },
+  "transitionsFrames": 12,
+  "introSeconds": 5,
+  "outroSeconds": 8,
+  "publishing": "manual — never upload automatically"
+}
