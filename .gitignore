@@ -7,3 +7,6 @@ _to_delete/
 *.log
 # raw takes are re-creatable; cleaned audio, clips and images ARE committed so another machine can render
 public/**/raw/
+
+# personal raw footage, never commit (repo is public)
+inbox/
