@@ -11,4 +11,4 @@ export const PRESETS = {
   G: {model: 'eleven_multilingual_v2', tag: '', settings: {stability: 0.45, similarity_boost: 0.9, style: 0.25, use_speaker_boost: true, speed: 1.0}},
   H: {model: 'eleven_multilingual_v2', tag: '', settings: {stability: 0.8, similarity_boost: 1.0, style: 0, use_speaker_boost: true, speed: 1.0}},
 };
-export const DEFAULT_PRESET = 'B';
+export const DEFAULT_PRESET = 'H';  // new voice (Dec 2026): v2 + similarity 1.0 + Jordanian primer. B = old voice (episode 1).

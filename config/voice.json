@@ -2,7 +2,7 @@
   "provider": "elevenlabs",
   "voiceId": "FROM_.env",
   "cloneType": "instant",
-  "model": "eleven_v3",
+  "model": "eleven_multilingual_v2",
   "modelCandidates": [
     "eleven_v3",
     "eleven_multilingual_v2"
@@ -36,7 +36,7 @@
   "standard": {
     "locked": "2026-12-10 · approved on episode 1",
     "method": "chapter takes (npm run voice:chapters) — one take per chapter, cut into lines by timestamps",
-    "preset": "B (eleven_v3, stability 1.0, similarity 0.6, style 0, speaker boost off)",
+    "preset": "H (eleven_multilingual_v2, stability 0.8, similarity 1.0, style 0, speaker boost on) + Jordanian primer (auto-cut) — new voice, from episode 2. Episode 1 used B with the old voice.",
     "seed": 4242,
     "accentTag": "[Jordanian (Ammani) Levantine Arabic accent, consistent throughout, conversational, medium pace]",
     "pace": "most '…' become commas; '…' kept only before a 1–2 word punchline",
