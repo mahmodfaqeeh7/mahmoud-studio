@@ -28,7 +28,8 @@
     "voice:shorts": "node --env-file=.env scripts/voice-shorts.mjs",
     "shorts": "node scripts/shorts.mjs",
     "transcribe": "node --env-file=.env scripts/transcribe.mjs",
-    "credits": "node --env-file=.env scripts/credits.mjs"
+    "credits": "node --env-file=.env scripts/credits.mjs",
+    "script:load": "node scripts/script-to-manifest.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.549",
