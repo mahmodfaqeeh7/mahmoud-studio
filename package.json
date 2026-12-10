@@ -23,7 +23,8 @@
     "render:full": "node scripts/render.mjs",
     "music": "node --env-file=.env scripts/music.mjs",
     "render": "node scripts/render.mjs",
-    "new-episode": "node scripts/new-episode.mjs"
+    "new-episode": "node scripts/new-episode.mjs",
+    "exports": "node scripts/exports.mjs"
   },
   "dependencies": {
     "@remotion/cli": "4.0.549",
