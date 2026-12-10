@@ -1,0 +1,14 @@
+{
+  "id": "episode-002-identity",
+  "title": "أزمة الهوية | The Identity Crisis",
+  "status": "research",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "introAfter": null,
+  "music": null,
+  "script": "script/script.md",
+  "videoPriority": [],
+  "scenes": [],
+  "shorts": []
+}

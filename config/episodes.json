@@ -1,6 +1,17 @@
 {
-  "current": "episode-001-theranos",
+  "current": "episode-002-identity",
   "episodes": [
-    {"id": "episode-001-theranos", "comp": "Episode", "out": "out/episode-001.mp4", "title": "كيف تم بيع الوهم؟ | قصة ثيرانوس"}
+    {
+      "id": "episode-001-theranos",
+      "comp": "Episode",
+      "out": "out/episode-001.mp4",
+      "title": "كيف تم بيع الوهم؟ | قصة ثيرانوس"
+    },
+    {
+      "id": "episode-002-identity",
+      "comp": "E002",
+      "out": "out/episode-002.mp4",
+      "title": "أزمة الهوية | The Identity Crisis"
+    }
   ]
 }
