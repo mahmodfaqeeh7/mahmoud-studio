@@ -7,7 +7,7 @@
 
 ## Thumbnails
 - thumbnail_A.jpg — نقطة دم / بـ٩ مليار (the promise)
-- thumbnail_B.jpg — وهم / بـ٩ مليار (the host)
+- thumbnail_B.jpg — وهم / بـ٩ مليار (her face + the host pointing)
 - thumbnail_C.jpg — من الغلاف… للسجن (the fall)
 
 ## Description (paste as is)
