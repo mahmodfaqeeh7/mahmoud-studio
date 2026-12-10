@@ -9,6 +9,7 @@
 - thumbnail_A.jpg — نقطة دم / بـ٩ مليار (the promise)
 - thumbnail_B.jpg — وهم / بـ٩ مليار (her face + the host pointing)
 - thumbnail_C.jpg — من الغلاف… للسجن (the fall)
+- thumbnail_D.jpg — من ٩ مليار… للسجن (her face behind bars)
 
 ## Description (paste as is)
 نقطة دم وحدة من إصبعك… ومئات الفحوصات. هيك كان الوعد، ووصلت قيمة Theranos لحوالي ٩ مليار دولار. بس شو اللي كان صاير فعلاً جوّا المختبر؟
