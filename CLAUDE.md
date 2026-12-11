@@ -18,6 +18,30 @@ Mahmoud is the creative director and publisher. You handle production.
 6. **Arabic first.** Scripts, subtitles and on-screen text are Arabic (RTL), Jordanian/Levantine
    for narration. Check spelling (ة vs ه, أ/إ/ا) before any export.
 
+## Skills: read the matching one BEFORE every task (Mahmoud's rule)
+Installed in `.claude/skills/` (sources: `.claude/skills/SOURCES.md`). Before starting any request, find the row(s) below that fit,
+read that SKILL.md (and its references when needed), then work by it. Several can apply to one task. Say in one line which skill(s) you used.
+If no row fits, use `find-skills` to look for one (review it before installing; MIT/official only; nothing tied to a paid service).
+
+| Task | Read first |
+|---|---|
+| Any Remotion code: scenes, components, animation, transitions, timing | `remotion-best-practices` (+ `remotion-docs` for API details) |
+| Subtitles, captions, word timings in video | `remotion-captions` |
+| Audio/video/images inside Remotion, music bed, SFX placement | `remotion-multimedia` |
+| Rendering, render speed, render errors | `remotion-render` |
+| Remotion Studio / preview problems | `remotion-studio` · upgrades: `remotion-upgrade` |
+| Voice: ElevenLabs TTS, models, settings, timestamps | `elevenlabs-text-to-speech` (+ house rules in `docs/PLAYBOOK.md` §voice) |
+| Transcribing audio, forced alignment, checking a take for repeats | `elevenlabs-speech-to-text` |
+| Noise/background removal on a recording | `elevenlabs-voice-isolator` (costs credits: say the cost and wait for a yes) |
+| Sound effects (whoosh, click, riser…) | `elevenlabs-sound-effects` (costs credits: say the cost first) |
+| Music beds | `elevenlabs-music` (costs credits; library already exists in `public/music`) |
+| Cutting, converting, compressing, extracting audio, splicing renders | `ffmpeg` |
+| Episode ideas, research angles, hooks, scripts, titles, descriptions, tags, SEO, thumbnails, Shorts, analytics, channel audit, content calendar | `claude-youtube` (pick the sub-skill in `sub-skills/`: ideate, hook, script, metadata, seo, thumbnail, shorts, analyze, audit, calendar, strategy…) |
+| Looking for a capability we don't have | `find-skills` |
+
+The house standard (`docs/PLAYBOOK.md`) and the golden rules above still win when a skill disagrees with them
+(e.g. no paid credits without a yes, Arabic first, real people drawn).
+
 ## Brand (source of truth: `config/brand.json`, mirrored in `src/brand.ts`)
 - Night `#070F26` · Navy `#0D1B4A` · Cobalt `#0B4BD4` · **Orange `#FF7A00` (one thing per frame)** · Paper `#F4EFE6` · Mist `#8A97B8`
 - Fonts: Cairo 900/700 (Arabic), Inter 800 (only "Mahmoud.exe" and numbers)
