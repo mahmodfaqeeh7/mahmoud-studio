@@ -13,4 +13,4 @@ export const PRESETS = {
   // Eleven v4 (what Mahmoud liked on the website, Dec 2026). Audio tags work like v3.
   V4: {model: 'eleven_v4', tag: TAG, settings: {stability: 0.5, similarity_boost: 0.9, style: 0, use_speaker_boost: true}},
 };
-export const DEFAULT_PRESET = 'H';  // new voice (Dec 2026): v2 + similarity 1.0 + Jordanian primer. B = old voice (episode 1).
+export const DEFAULT_PRESET = 'V4';  // Eleven v4 + new voice + Jordanian primer (from episode 2). H = v2 fallback, B = old voice (episode 1).

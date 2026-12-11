@@ -30,7 +30,10 @@ Every new episode follows this exactly unless Mahmoud asks otherwise. Settings l
 
 ## 4. Voice (ElevenLabs, Instant clone of Mahmoud)
 - **Chapter takes only:** `npm run voice:chapters -- --chapters=all` (one take per chapter keeps accent + feeling constant).
-- Preset **B** (`eleven_v3`, stability 1.0, similarity 0.6, style 0, speaker boost off), **seed 4242**.
+- From episode 2 (new voice): preset **V4** (`eleven_v4`, stability 0.5, similarity 0.9, accent + tone tag), **seed 4242**.
+- **Jordanian primer before EVERY take** (chapters and Short hooks): `config/voice.json` → `primer`. It is cut out automatically by the character timestamps.
+- Script for the voice: short sentences, one idea each; English words and numbers are converted by the pronunciation map; run `npm run voice:check` before recording.
+- Episode 1 (old voice) used preset **B** (`eleven_v3`, stability 1.0, similarity 0.6). Fallback for the new voice: **H** (`eleven_multilingual_v2`, similarity 1.0).
 - Accent tag on every take: `[Jordanian (Ammani) Levantine Arabic accent, consistent throughout, …]`. Tone per chapter: `config/voice.json → chapterTones`.
 - Numbers after بـ / و: add spelled-out forms to `pronunciation` (بـ34 → بأربعة وتلاتين). Do this **before** generating.
 - Review: listen to `out/voice-chapters/all.mp3`; redo one chapter with `--seed=<other>`.
@@ -74,7 +77,7 @@ npm run render
 ## 10. Lessons learned (ep1)
 - Per-line TTS = mood/accent drift → always chapter takes.
 - Instant clone copies room noise → record clean (closet, 15–20 cm, AC off, "Remove background noise" on upload); cleanup chain handles the rest.
-- `eleven_multilingual_v2` drifts Egyptian → use `eleven_v3`.
+- Without the primer the model drifts Egyptian (both v2 and v3) → always keep the primer.
 - "بـ" + digits is misread → spell numbers out.
 - gflow: no `--duration` on Veo Lite; images come back as .jpg.
 - Never put secrets in chat or git: keys live only in `.env`.
