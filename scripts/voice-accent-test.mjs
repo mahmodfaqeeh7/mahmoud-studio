@@ -19,7 +19,7 @@ fs.mkdirSync('out/voice-accent', {recursive: true});
 let credits = 0;
 for (const n of names) {
   const p = PRESETS[n];
-  const text = p.model === 'eleven_v3' ? `${ACCENT} ${PRIMER}${body}` : `${PRIMER}${body}`;
+  const text = /eleven_v[34]/.test(p.model) ? `${ACCENT} ${PRIMER}${body}` : `${PRIMER}${body}`;
   try {
     const r = await tts(text, {model: p.model, settings: p.settings, seed: 4242});
     fs.writeFileSync(`out/voice-accent/${n}.mp3`, r.audio);

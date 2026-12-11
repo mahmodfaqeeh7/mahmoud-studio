@@ -67,7 +67,7 @@ for (const ch of want) {
   const tone = arg('tone') ?? voiceConfig.chapterTones?.[ch];
   const ACCENT = 'Jordanian (Ammani) Levantine Arabic accent, consistent throughout';
   const usedTone = tone ?? voiceConfig.defaultTone ?? 'conversational, medium pace';
-  const tag = preset.model === 'eleven_v3' ? `[${ACCENT}, ${usedTone}]` : '';
+  const tag = /eleven_v[34]/.test(preset.model) ? `[${ACCENT}, ${usedTone}]` : '';
   // Accent primer (cut out later): Jordanian marker words first, so the model locks the dialect.
   const primer = arg('noprimer') !== undefined || process.argv.includes('--noprimer') ? '' : (voiceConfig.primer ?? '');
   const lead = primer ? `${primer}\n\n` : '';

@@ -30,7 +30,7 @@ export const forPace = (text) =>
 export async function tts(text, {model = voiceConfig.model, settings = voiceConfig.settings, previous, next, seed, format = 'mp3_44100_128'} = {}) {
   const body = {text, model_id: model, voice_settings: settings};
   if (seed !== undefined) body.seed = seed;
-  if (model !== 'eleven_v3') {
+  if (!/eleven_v[34]/.test(model)) {
     if (previous) body.previous_text = previous;
     if (next) body.next_text = next;
   }

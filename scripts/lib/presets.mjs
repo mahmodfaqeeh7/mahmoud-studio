@@ -10,5 +10,7 @@ export const PRESETS = {
   F: {model: 'eleven_v3', tag: TAG, settings: {stability: 1.0, similarity_boost: 0.95, style: 0, use_speaker_boost: true}},
   G: {model: 'eleven_multilingual_v2', tag: '', settings: {stability: 0.45, similarity_boost: 0.9, style: 0.25, use_speaker_boost: true, speed: 1.0}},
   H: {model: 'eleven_multilingual_v2', tag: '', settings: {stability: 0.8, similarity_boost: 1.0, style: 0, use_speaker_boost: true, speed: 1.0}},
+  // Eleven v4 (what Mahmoud liked on the website, Dec 2026). Audio tags work like v3.
+  V4: {model: 'eleven_v4', tag: TAG, settings: {stability: 0.5, similarity_boost: 0.9, style: 0, use_speaker_boost: true}},
 };
 export const DEFAULT_PRESET = 'H';  // new voice (Dec 2026): v2 + similarity 1.0 + Jordanian primer. B = old voice (episode 1).
