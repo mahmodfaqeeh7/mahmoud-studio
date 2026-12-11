@@ -6905,10 +6905,10 @@
       "lines": [
         {
           "id": "c9-1",
-          "text": "بالآخر، الذكاء الاصطناعي سلاح بحدين. مش مطلوب نبعد عنه. مطلوب نعرف نستعمله، عشان نطلع بشغل بيمثّلنا إحنا.",
+          "text": "بالآخر، الذكاء الاصطناعي سلاح بحدين. مطلوب نعرف نستعمله، عشان نطلع بشغل بيمثّلنا إحنا.",
           "audio": {
-            "file": "episodes/episode-002-identity/audio/c9-1_v1.mp3",
-            "durationMs": 9700
+            "file": "episodes/episode-002-identity/audio/c9-1_v2.mp3",
+            "durationMs": 8020
           },
           "words": [
             {
@@ -6937,64 +6937,44 @@
               "endMs": 3480
             },
             {
-              "text": "مش",
-              "startMs": 3880,
-              "endMs": 4040
-            },
-            {
               "text": "مطلوب",
-              "startMs": 4240,
-              "endMs": 4440
-            },
-            {
-              "text": "نبعد",
-              "startMs": 4520,
-              "endMs": 4760
-            },
-            {
-              "text": "عنه.",
-              "startMs": 4800,
-              "endMs": 5320
-            },
-            {
-              "text": "مطلوب",
-              "startMs": 5520,
-              "endMs": 5720
+              "startMs": 3800,
+              "endMs": 4000
             },
             {
               "text": "نعرف",
-              "startMs": 5760,
-              "endMs": 6040
+              "startMs": 4040,
+              "endMs": 4320
             },
             {
               "text": "نستعمله،",
-              "startMs": 6080,
-              "endMs": 7000
+              "startMs": 4360,
+              "endMs": 5280
             },
             {
               "text": "عشان",
-              "startMs": 7080,
-              "endMs": 7320
+              "startMs": 5360,
+              "endMs": 5600
             },
             {
               "text": "نطلع",
-              "startMs": 7360,
-              "endMs": 7720
+              "startMs": 5640,
+              "endMs": 6000
             },
             {
               "text": "بشغل",
-              "startMs": 7840,
-              "endMs": 8200
+              "startMs": 6120,
+              "endMs": 6480
             },
             {
               "text": "بيمثّلنا",
-              "startMs": 8440,
-              "endMs": 9160
+              "startMs": 6720,
+              "endMs": 7440
             },
             {
               "text": "إحنا",
-              "startMs": 9200,
-              "endMs": 9480
+              "startMs": 7480,
+              "endMs": 7760
             }
           ],
           "spoken": "بالآخر، الذكاء الاصطناعي سلاح بحدين. مش مطلوب نبعد عنه. مطلوب نعرف نستعمله، عشان نطلع بشغل بيمثّلنا إحنا."
@@ -7056,13 +7036,24 @@
           "spoken": "نهاية التفكير مش حقيقة صارت. هي احتمال، بنخاف منه."
         }
       ],
-      "estSeconds": 15.0,
+      "estSeconds": 13.3,
       "visual": {
         "type": "image",
         "prompt": "A double-edged blade made of light floating in darkness, one edge glowing cobalt blue, the other edge glowing warm orange. Editorial illustration, cinematic, dark navy background, cobalt blue light, one warm orange accent, painterly digital art, 16:9, no text, no logos, no real people."
       },
       "transition": "fade",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T12:45:00Z",
+          "what": "cut repeat inside line",
+          "line": "c9-1",
+          "version": 2,
+          "cutMs": [
+            3700,
+            5420
+          ]
+        }
+      ]
     },
     {
       "id": "B44",
@@ -7072,10 +7063,10 @@
       "lines": [
         {
           "id": "c9-3",
-          "text": "الخوف إنه يصير عنا: كلام أكتر، وموقف أقل. محتوى أكتر، وبصمة أقل. جواب جاهز لكل سؤال… وما عاد بدنا نسأل أصلًا.",
+          "text": "الخوف إنه يصير عنا: كلام أكتر، وموقف أقل. جواب جاهز لكل سؤال… وما عاد بدنا نسأل أصلًا.",
           "audio": {
-            "file": "episodes/episode-002-identity/audio/c9-3_v1.mp3",
-            "durationMs": 11240
+            "file": "episodes/episode-002-identity/audio/c9-3_v2.mp3",
+            "durationMs": 8570
           },
           "words": [
             {
@@ -7119,75 +7110,55 @@
               "endMs": 4600
             },
             {
-              "text": "محتوى",
-              "startMs": 4840,
-              "endMs": 5320
-            },
-            {
-              "text": "أكتر،",
-              "startMs": 5360,
-              "endMs": 6120
-            },
-            {
-              "text": "وبصمة",
-              "startMs": 6240,
-              "endMs": 6600
-            },
-            {
-              "text": "أقل.",
-              "startMs": 6680,
-              "endMs": 7240
-            },
-            {
               "text": "جواب",
-              "startMs": 7640,
-              "endMs": 7960
+              "startMs": 4920,
+              "endMs": 5240
             },
             {
               "text": "جاهز",
-              "startMs": 8040,
-              "endMs": 8440
+              "startMs": 5320,
+              "endMs": 5720
             },
             {
               "text": "لكل",
-              "startMs": 8520,
-              "endMs": 8920
+              "startMs": 5800,
+              "endMs": 6200
             },
             {
               "text": "سؤال،",
-              "startMs": 9120,
-              "endMs": 9560
+              "startMs": 6400,
+              "endMs": 6840
             },
             {
               "text": "وما",
-              "startMs": 9640,
-              "endMs": 9880
+              "startMs": 6920,
+              "endMs": 7160
             },
             {
               "text": "عاد",
-              "startMs": 9960,
-              "endMs": 10040
+              "startMs": 7240,
+              "endMs": 7320
             },
             {
               "text": "بدنا",
-              "startMs": 10120,
-              "endMs": 10280
+              "startMs": 7400,
+              "endMs": 7560
             },
             {
               "text": "نسأل",
-              "startMs": 10400,
-              "endMs": 10680
+              "startMs": 7680,
+              "endMs": 7960
             },
             {
               "text": "أصلًا",
-              "startMs": 10720,
-              "endMs": 11080
+              "startMs": 8000,
+              "endMs": 8360
             }
           ],
           "spoken": "الخوف إنه يصير عنا: كلام أكتر، وموقف أقل. محتوى أكتر، وبصمة أقل. جواب جاهز لكل سؤال، وما عاد بدنا نسأل أصلًا."
         }
       ],
-      "estSeconds": 11.2,
+      "estSeconds": 8.6,
       "visual": {
         "type": "remotion",
         "component": "SplitVerdict",
@@ -7207,7 +7178,18 @@
         }
       },
       "transition": "fade",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T12:45:00Z",
+          "what": "cut repeat inside line",
+          "line": "c9-3",
+          "version": 2,
+          "cutMs": [
+            4720,
+            7440
+          ]
+        }
+      ]
     },
     {
       "id": "B45",
