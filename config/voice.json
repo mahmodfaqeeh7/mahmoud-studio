@@ -72,8 +72,9 @@
   "cleanupChains": {
     "A": "highpass=f=80,afftdn=nr=14:nf=-42:tn=1,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9",
     "B": "highpass=f=80,arnndn=m=tools/rnnoise/cb.rnnn:mix=0.85,afftdn=nr=14:nf=-42:tn=1,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9",
-    "C": "highpass=f=80,arnndn=m=tools/rnnoise/sh.rnnn:mix=0.9,afftdn=nr=10:nf=-45:tn=1,agate=threshold=0.012:ratio=3:attack=5:release=150,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9"
+    "C": "highpass=f=80,arnndn=m=tools/rnnoise/sh.rnnn:mix=0.9,afftdn=nr=10:nf=-45:tn=1,agate=threshold=0.012:ratio=3:attack=5:release=150,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9",
+    "D": "highpass=f=70,equalizer=f=350:t=q:w=1.2:g=-3,equalizer=f=3200:t=q:w=1.5:g=3,aexciter=amount=2:drive=6:blend=0:freq=6500:ceil=16000,highshelf=f=9000:g=4,acompressor=threshold=-20dB:ratio=2:attack=8:release=120"
   },
-  "cleanup": "A",
-  "cleanupNote": "A = old chain (afftdn), B = + RNNoise (cb), C = + RNNoise (sh) + soft gate. Pick with config 'cleanup' or --clean=B."
+  "cleanup": "D",
+  "cleanupNote": "A = old chain (afftdn, cuts highs; old hissy voice). B/C = + RNNoise. D = brighter: no denoise, cut boom, presence + exciter (new V4 voice, whose clone has nothing above 8 kHz). Default D. Override with --clean=X."
 }
