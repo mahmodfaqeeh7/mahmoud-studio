@@ -38,20 +38,24 @@ if (!want.length) { console.log(`Pick chapters: --chapters=c1  or  --chapters=al
 const sh = (cmd, args) => execFileSync(cmd, args, {stdio: ['ignore', 'pipe', 'pipe']}).toString();
 const measureLufs = lufs;
 
-/** Locate each line's characters inside the alignment, return [firstCharIdx, lastCharIdx] per line. */
+/** Locate each line's characters inside the alignment, return [firstCharIdx, lastCharIdx] per line.
+ *  Matches on letters only (ignores spaces/punctuation), because ElevenLabs may normalise "…", commas or spaces. */
+const isLetter = (c) => /[\p{L}\p{N}]/u.test(c);
 function locate(chars, lines, skip = '') {
-  const joined = chars.join('');
+  const map = [];
+  let flat = '';
+  chars.forEach((c, k) => { if (isLetter(c)) { flat += c; map.push(k); } });
+  const letters = (t) => [...t].filter(isLetter).join('');
   let cursor = 0;
-  if (skip) { const k = joined.indexOf(skip.slice(-12)); if (k >= 0) cursor = k + 12; }  // start after the primer
+  if (skip) { const tail = letters(skip).slice(-10); const k = flat.indexOf(tail); if (k >= 0) cursor = k + tail.length; }  // start after the primer
   return lines.map((t) => {
-    const probe = t.replace(/\s+/g, ' ').trim();
-    let i = joined.indexOf(probe, cursor);
-    if (i < 0) i = joined.indexOf(probe.slice(0, 12), cursor); // tolerate tiny normalisation differences
-    if (i < 0) throw new Error(`Could not find line in alignment: ${probe.slice(0, 30)}…`);
-    let end = i + probe.length - 1;
-    while (end > i && /\s/.test(joined[end])) end--;
-    cursor = end + 1;
-    return [i, Math.min(end, chars.length - 1)];
+    const probe = letters(t);
+    let i = flat.indexOf(probe, cursor);
+    if (i < 0) i = flat.indexOf(probe.slice(0, 10), cursor); // tolerate tiny differences
+    if (i < 0) throw new Error(`Could not find line in alignment: ${t.slice(0, 30)}…`);
+    const e = Math.min(i + probe.length - 1, map.length - 1);
+    cursor = e + 1;
+    return [map[i], map[e]];
   });
 }
 
@@ -69,12 +73,16 @@ for (const ch of want) {
   const lead = primer ? `${primer}\n\n` : '';
   const text = tag ? `${tag} ${lead}${body}` : `${lead}${body}`;
   console.log(`\n🎙  ${ch}: ${items.length} lines, ${text.length} chars, one take (preset ${presetName}, seed ${SEED}${tone ? `, tone: ${tone}` : ''})`);
-  const r = await tts(text, {model: preset.model, settings: preset.settings, seed: SEED});
-  used += text.length;
-  const al = r.alignment;
   const rawTake = `${pubDir}/raw/${ch}_take.mp3`;
+  const alFile = rawTake.replace(/\.mp3$/, '.alignment.json');
+  // --reuse: re-cut the last take of this chapter without calling ElevenLabs again (0 credits)
+  const reuse = process.argv.includes('--reuse') && fs.existsSync(rawTake) && fs.existsSync(alFile);
+  const r = reuse ? {audio: fs.readFileSync(rawTake), alignment: JSON.parse(fs.readFileSync(alFile, 'utf8'))}
+                  : await tts(text, {model: preset.model, settings: preset.settings, seed: SEED});
+  if (reuse) console.log('   ♻️  reusing the saved take (0 credits)'); else used += text.length;
+  const al = r.alignment;
   const cleanTake = `out/voice-chapters/${ch}_clean.wav`;
-  fs.writeFileSync(rawTake, r.audio);
+  if (!reuse) { fs.writeFileSync(rawTake, r.audio); fs.writeFileSync(alFile, JSON.stringify(al)); }
   sh('ffmpeg', ['-v', 'error', '-y', '-i', rawTake, '-af', CHAIN, '-ar', '44100', cleanTake]);
   const gain = TARGET_LUFS - measureLufs(cleanTake);
   const levelled = `out/voice-chapters/${ch}_level.wav`;
