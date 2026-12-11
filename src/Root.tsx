@@ -8,6 +8,7 @@ import {episodeFrames, INTRO_FRAMES, Manifest, OUTRO_FRAMES, sceneFrames, sliceM
 import {loadBrandFonts} from './lib/fonts';
 import {SceneGallery} from './SceneGallery';
 import {Thumbnail, ThumbnailProps} from './Thumbnail';
+import {ThumbnailAI, ThumbnailAIProps} from './ThumbnailAI';
 import {shortFrames, ShortVideo} from './shorts/ShortVideo';
 
 loadBrandFonts();
@@ -29,6 +30,8 @@ export const Root: React.FC = () => (
       <Composition id="SceneGallery" component={SceneGallery} durationInFrames={720} fps={30} width={1920} height={1080} />
       <Composition id="Thumbnail" component={Thumbnail} durationInFrames={1} fps={30} width={1280} height={720}
         defaultProps={{variant: 'A'} satisfies ThumbnailProps} />
+      <Composition id="ThumbnailAI" component={ThumbnailAI} durationInFrames={1} fps={30} width={1376} height={768}
+        defaultProps={{variant: 'A'} satisfies ThumbnailAIProps} />
     </Folder>
     {EPISODES.map((ep) => {
       const ids = compIds(ep.comp);
