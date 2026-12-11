@@ -40,5 +40,8 @@ export const ThumbnailAI: React.FC<ThumbnailAIProps> = ({variant}) => (
       </>
     )}
     <div style={{position: 'absolute', inset: 0, boxShadow: 'inset 0 0 140px rgba(0,0,0,.55)'}} />
+    <Img src={staticFile(`brand/poses/${variant === 'A' ? 'confident-cartoon-host-pointing-left' : 'thoughtful-anime-avatar-in-black-hoodie'}.png`)}
+      style={{position: 'absolute', ...(variant === 'A' ? {right: -20} : {left: -40}), bottom: -30, height: variant === 'A' ? 470 : 340,
+        filter: 'drop-shadow(0 0 2px rgba(255,255,255,.4)) drop-shadow(0 14px 30px rgba(0,0,0,.8))'}} />
   </AbsoluteFill>
 );
