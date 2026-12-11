@@ -1,6 +1,17 @@
 {
-  "note": "Fill chapters (c0, c1, …) with: mystery | tension | pulse | reflective. Silence ≈5% mid (the twist) + the last lines.",
-  "chapters": {},
+  "note": "Moods per chapter. Silence (beat ids) is set at storyboard time: the 0/18 line (c6-7) and the last lines of c9.",
+  "chapters": {
+    "c0": "mystery",
+    "c1": "reflective",
+    "c2": "pulse",
+    "c3": "tension",
+    "c4": "pulse",
+    "c5": "reflective",
+    "c6": "tension",
+    "c7": "reflective",
+    "c8": "pulse",
+    "c9": "reflective"
+  },
   "intro": "mystery",
   "outro": "reflective",
   "silence": [],
