@@ -36,6 +36,7 @@ If no row fits, use `find-skills` to look for one (review it before installing; 
 | Sound effects (whoosh, click, riser…) | `elevenlabs-sound-effects` (costs credits: say the cost first) |
 | Music beds | `elevenlabs-music` (costs credits; library already exists in `public/music`) |
 | Cutting, converting, compressing, extracting audio, splicing renders | `ffmpeg` |
+| Writing / rewriting / reviewing any episode or Short script | **`mahmoud-script`** (our own skill: voice, Jordanian forms, TTS rules, structure, checklist) + `claude-youtube` hook/script sub-skills for options |
 | Episode ideas, research angles, hooks, scripts, titles, descriptions, tags, SEO, thumbnails, Shorts, analytics, channel audit, content calendar | `claude-youtube` (pick the sub-skill in `sub-skills/`: ideate, hook, script, metadata, seo, thumbnail, shorts, analyze, audit, calendar, strategy…) |
 | Looking for a capability we don't have | `find-skills` |
 

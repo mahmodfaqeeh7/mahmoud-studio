@@ -1,0 +1,25 @@
+# Before showing the script to Mahmoud — check every box
+
+## Content
+- [ ] Cold open hooks in the first line and pays off the title/thumbnail within 30 s.
+- [ ] Every fact has a line in `research/sources.md` (link + what it says). No `[VERIFY]` left in lines that will be voiced.
+- [ ] Studies: sample size, what was measured, and limits are stated correctly.
+- [ ] There is an "other side" chapter and a practical chapter.
+- [ ] Ending calls back the cold open + asks one comment question + «Peace.»
+- [ ] Length: 1,150–1,400 words (count only the `[cX-n]` lines). Never under 1,050.
+
+## Voice (Mahmoud)
+- [ ] Only Jordanian forms (رح، شو، مش، هاد، بدنا، هسا) — none from the "Not" column in voice.md.
+- [ ] Sounds like a person talking, not an article (read each line out loud in your head).
+- [ ] At least two of his own phrases appear naturally (not forced).
+
+## AI voice (TTS)
+- [ ] No sentence over ~15 words; no line over ~25 words.
+- [ ] No «حـ» future; no ambiguous words (إلها، إلي…); hamzas correct.
+- [ ] No two consecutive lines start/end with the same word or repeat the same pattern.
+- [ ] Max one «…» per line.
+- [ ] Every English word and digit is in the pronunciation map → `npm run voice:check` passes.
+
+## Format
+- [ ] `**[cX-n]**` ids are continuous; c0 has no heading; chapter headings `## الفصل N: …`.
+- [ ] `npm run script:load` runs clean.

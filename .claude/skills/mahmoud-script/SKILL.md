@@ -1,0 +1,41 @@
+---
+name: mahmoud-script
+description: Write, rewrite or review an episode or Short script for the YouTube channel "Mahmoud.exe | محمود" in Mahmoud's Jordanian (Ammani) voice, ready for his ElevenLabs voice clone. Use for any new episode script, rewriting an old video or transcript, Short hooks, fixing lines that the AI voice reads badly, or checking a script before voicing.
+---
+
+# Mahmoud.exe script writer
+
+Scripts on this channel are read by an AI clone of Mahmoud's voice (ElevenLabs eleven_v4, Jordanian primer before each take).
+A script is good when it sounds like Mahmoud talking to a friend about something important, AND the voice can read every line cleanly the first time.
+
+## Workflow (follow in order)
+
+1. **Research first.** Facts go in `episodes/<id>/research/sources.md` with links. Use the web for anything current. Re-read each study: who, when, how many people, what was measured, what it did NOT show. Never repeat a claim from memory or from an old video without checking it.
+2. **Find the angle + hook** (see `references/structure.md`). Use `claude-youtube` sub-skills `ideate` and `hook` for options; pick one and say why.
+3. **Outline** the chapters (9–12 min ≈ 1,100–1,400 words at ~140 words/min for V4; Shorts 35–55 s ≈ 80–120 words).
+4. **Write** in Mahmoud's voice (`references/voice.md`) with the TTS rules (`references/tts-rules.md`).
+5. **Self-review** with `references/checklist.md` — every box, every line. Fix before showing.
+6. **Deliver** `episodes/<id>/script/script.md` in the house format, then run `npm run script:load` and `npm run voice:check`. Mahmoud approves before any voicing.
+
+## House format
+
+```
+# سكربت الحلقة: <title>
+<one-line note: what changed / length estimate>
+
+**[c0-1]** أول سطر…
+
+## الفصل ١: <chapter title>
+**[c1-1]** …
+```
+- `c<chapter>-<n>`, one line = one or two short sentences = one voice clip.
+- c0 is the cold open (no chapter heading). Chapter headings become YouTube chapters and on-screen tags.
+- Digits are fine in the script (subtitles show them); the pronunciation map in `config/voice.json` converts them. Add any new English word or number to that map.
+
+## Non-negotiables
+- Jordanian (Ammani) only — never mix in Egyptian, Gulf, Lebanese or Syrian forms (see voice.md "never" list).
+- Every factual line traceable to `sources.md`; mark anything unverified `[VERIFY]` and do not voice it until resolved.
+- Studies stated exactly: sample size, what was measured, and limits ("دراسة أولية", "قبل المراجعة") when true.
+- Real people: tell their story fairly, no invented quotes, no mocking of private people.
+- No copyrighted lyrics, film quotes or clip dialogue in the script.
+- End every long episode with a callback to the cold open + one question for the comments.

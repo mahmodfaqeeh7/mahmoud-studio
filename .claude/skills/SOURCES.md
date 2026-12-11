@@ -5,3 +5,4 @@
 - claude-youtube (14 sub-skills: audit, SEO, hooks, scripts, thumbnails, shorts, analytics…) — github.com/agricidaniel/claude-youtube (MIT). Its python scripts call only Google's YouTube APIs and yt-dlp.
 - ffmpeg — github.com/digitalsamba/claude-code-video-toolkit (MIT)
 Reviewed before adding: instructions + reference docs; no install scripts were run.
+- mahmoud-script — ours (written from episodes 1–2; Jordanian notes partly informed by Arabic Content Creator, sanada123/openclaw-skills, MIT)
