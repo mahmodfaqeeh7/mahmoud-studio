@@ -27,7 +27,8 @@ fs.mkdirSync(`${pubDir}/raw`, {recursive: true});
 fs.mkdirSync('out/voice-chapters', {recursive: true});
 
 // One chain for the whole chapter (no per-line loudnorm), then one static gain → identical tone for every line.
-const CHAIN = voiceConfig.cleanupChain.replace(/,?loudnorm=[^,]*/, '');
+const CLEAN = process.argv.find((a) => a.startsWith('--clean='))?.split('=')[1] ?? voiceConfig.cleanup ?? 'A';
+const CHAIN = (voiceConfig.cleanupChains?.[CLEAN] ?? voiceConfig.cleanupChain).replace(/,?loudnorm=[^,]*/, '');
 const TARGET_LUFS = -16;
 
 const all = m.scenes.flatMap((s) => s.lines.map((l) => ({scene: s, line: l, ch: l.id.split('-')[0]})));

@@ -68,5 +68,12 @@
   },
   "primer": "يا زلمة، هسا بدي أحكيلك إشي، والله إشي مهم كتير. شو رأيك؟ خلينا نحكي فيه.",
   "defaultTone": "engaged and thoughtful, deep calm voice but alive and present, like debating an important idea with a friend, not sleepy, medium pace",
-  "primerNote": "Primer: a short sentence full of Jordanian markers spoken before each take so the model locks the accent; it is cut out automatically (line cuts start after it)."
+  "primerNote": "Primer: a short sentence full of Jordanian markers spoken before each take so the model locks the accent; it is cut out automatically (line cuts start after it).",
+  "cleanupChains": {
+    "A": "highpass=f=80,afftdn=nr=14:nf=-42:tn=1,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9",
+    "B": "highpass=f=80,arnndn=m=tools/rnnoise/cb.rnnn:mix=0.85,afftdn=nr=14:nf=-42:tn=1,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9",
+    "C": "highpass=f=80,arnndn=m=tools/rnnoise/sh.rnnn:mix=0.9,afftdn=nr=10:nf=-45:tn=1,agate=threshold=0.012:ratio=3:attack=5:release=150,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9"
+  },
+  "cleanup": "A",
+  "cleanupNote": "A = old chain (afftdn), B = + RNNoise (cb), C = + RNNoise (sh) + soft gate. Pick with config 'cleanup' or --clean=B."
 }

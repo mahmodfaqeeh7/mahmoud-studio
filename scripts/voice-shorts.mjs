@@ -14,7 +14,8 @@ const preset = PRESETS[DEFAULT_PRESET];
 const force = process.argv.includes('--force');
 const dir = `public/episodes/${EP}/audio/shorts`;
 fs.mkdirSync(`${dir}/raw`, {recursive: true});
-const CHAIN = voiceConfig.cleanupChain.replace(/,?loudnorm=[^,]*/, '');
+const CLEAN = process.argv.find((a) => a.startsWith('--clean='))?.split('=')[1] ?? voiceConfig.cleanup ?? 'A';
+const CHAIN = (voiceConfig.cleanupChains?.[CLEAN] ?? voiceConfig.cleanupChain).replace(/,?loudnorm=[^,]*/, '');
 const ms = (f) => Math.round(Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]).toString()) * 1000);
 
 let used = 0;
