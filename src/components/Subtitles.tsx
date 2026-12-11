@@ -1,4 +1,5 @@
 import {AbsoluteFill, useCurrentFrame, useVideoConfig} from 'remotion';
+import {displayWords} from '../lib/displayWords';
 import {C, F} from '../brand';
 
 export type Word = {text: string; startMs: number; endMs: number};
@@ -27,7 +28,8 @@ export const paginate = (words: Word[], maxWords = 6, maxMs = 2600): Word[][] =>
 };
 
 /** Arabic RTL captions. The spoken word is bright; the rest of the line is softer. */
-export const Subtitles: React.FC<{words: Word[]; vertical?: boolean}> = ({words, vertical = false}) => {
+export const Subtitles: React.FC<{words: Word[]; vertical?: boolean}> = ({words: spokenWords, vertical = false}) => {
+  const words = displayWords(spokenWords);
   const frame = useCurrentFrame();
   const {fps} = useVideoConfig();
   const ms = (frame / fps) * 1000;

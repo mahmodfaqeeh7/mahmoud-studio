@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import {lineOffsets, timeline, TRANSITION_FRAMES} from '../src/lib/manifest.ts';
 import {pickEpisode} from './lib/episode.mjs';
+import {displayWords} from '../src/lib/displayWords.ts';
 
 const ep = pickEpisode();
 const m = JSON.parse(fs.readFileSync(`episodes/${ep.id}/manifest.json`, 'utf8'));
@@ -44,7 +45,7 @@ for (const x of tl) {
   const offs = lineOffsets(s);
   s.lines.forEach((l, i) => {
     if (!l.words?.length) return;
-    for (const p of paginate(l.words)) {
+    for (const p of paginate(displayWords(l.words))) {
       cues.push({a: startMs + offs[i] + p[0].startMs, b: startMs + offs[i] + p[p.length - 1].endMs + 150, t: p.map((w) => w.text).join(' ')});
     }
   });

@@ -1,4 +1,9 @@
+import {AIChat} from './AIChat';
+import {BrainBars} from './BrainBars';
 import {Character} from './Character';
+import {DiversityCollapse} from './DiversityCollapse';
+import {FeedSameness} from './FeedSameness';
+import {IdentityPrint} from './IdentityPrint';
 import {Checklist} from './Checklist';
 import {CycleDiagram} from './CycleDiagram';
 import {DocumentCard} from './DocumentCard';
@@ -19,4 +24,5 @@ import {Viewfinder} from './Viewfinder';
 export const SCENES: Record<string, React.FC<any>> = {
   TitleCard, StatCounter, Timeline, Character, ImageScene, Viewfinder, Checklist, CycleDiagram, SplitVerdict,
   NameMorph, FactCard, NameWall, DocumentCard, Headline, VerdictBoard, MoodScene,
+  AIChat, IdentityPrint, DiversityCollapse, FeedSameness, BrainBars,
 };

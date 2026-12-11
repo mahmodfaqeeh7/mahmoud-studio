@@ -14,7 +14,11 @@
   },
   "intro": "mystery",
   "outro": "reflective",
-  "silence": [],
+  "silence": [
+    "B30",
+    "B47",
+    "B48"
+  ],
   "volume": {
     "underVoice": 0.22,
     "inPauses": 0.5
