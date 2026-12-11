@@ -4132,70 +4132,24 @@
             }
           ],
           "spoken": "أكيد بتقدر تساعدك ترتب أفكارك. بس هي ما عاشت اللي إنت عشته، ولا رح تتحمل نتيجة قرارك."
-        },
-        {
-          "id": "c5-4",
-          "text": "فاسأل حالك: قديش من قرارك… مستعد تسلّمه لأداة؟",
-          "audio": {
-            "file": "episodes/episode-002-identity/audio/c5-4_v1.mp3",
-            "durationMs": 4870
-          },
-          "words": [
-            {
-              "text": "فاسأل",
-              "startMs": 200,
-              "endMs": 600
-            },
-            {
-              "text": "حالك:",
-              "startMs": 680,
-              "endMs": 1480
-            },
-            {
-              "text": "قديش",
-              "startMs": 1560,
-              "endMs": 1880
-            },
-            {
-              "text": "من",
-              "startMs": 1960,
-              "endMs": 2040
-            },
-            {
-              "text": "قرارك،",
-              "startMs": 2120,
-              "endMs": 3000
-            },
-            {
-              "text": "مستعد",
-              "startMs": 3160,
-              "endMs": 3560
-            },
-            {
-              "text": "تسلّمه",
-              "startMs": 3640,
-              "endMs": 4040
-            },
-            {
-              "text": "لأداة",
-              "startMs": 4120,
-              "endMs": 4520
-            }
-          ],
-          "spoken": "فاسأل حالك: قديش من قرارك، مستعد تسلّمه لأداة؟"
         }
       ],
-      "estSeconds": 12.4,
+      "estSeconds": 7.6,
       "visual": {
         "type": "remotion",
         "component": "Character",
         "props": {
           "pose": "thoughtful-half-digital-cartoon-man",
-          "caption": "قديش من قرارك مستعد تسلّمه لأداة؟"
+          "caption": "هي ما عاشت اللي إنت عشته"
         }
       },
       "transition": "fade",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-11T12:35:00Z",
+          "what": "cut line c5-4 (repeat in the voice, Mahmoud's call)"
+        }
+      ]
     },
     {
       "id": "B27",
