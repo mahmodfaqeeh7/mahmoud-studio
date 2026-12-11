@@ -7,6 +7,7 @@ import {compIds, EPISODES} from './episodes';
 import {episodeFrames, INTRO_FRAMES, Manifest, OUTRO_FRAMES, sceneFrames, sliceManifest} from './lib/manifest';
 import {loadBrandFonts} from './lib/fonts';
 import {SceneGallery} from './SceneGallery';
+import {Thumbnail, ThumbnailProps} from './Thumbnail';
 import {shortFrames, ShortVideo} from './shorts/ShortVideo';
 
 loadBrandFonts();
@@ -26,6 +27,8 @@ export const Root: React.FC = () => (
       <Composition id="LowerThird" component={LowerThird} durationInFrames={150} fps={30} width={1920} height={1080}
         defaultProps={{title: 'كيف تم بيع الوهم؟ قصة ثيرانوس', badge: 'الحلقة ١'} satisfies LowerThirdProps} />
       <Composition id="SceneGallery" component={SceneGallery} durationInFrames={720} fps={30} width={1920} height={1080} />
+      <Composition id="Thumbnail" component={Thumbnail} durationInFrames={1} fps={30} width={1280} height={720}
+        defaultProps={{variant: 'A'} satisfies ThumbnailProps} />
     </Folder>
     {EPISODES.map((ep) => {
       const ids = compIds(ep.comp);
