@@ -24,3 +24,11 @@ Source: Gloria Mark (UC Irvine) — 2003: ~2.5 min on one screen; 2016–2020 st
 **[c0-6]** يعني لو إنت زي المعدّل… فإحنا هسا، تقريبًا، وصلنا للحد.
 **[c0-7]** والأغرب؟ بنص المرات، ما حدا بقاطعنا. إحنا اللي بنقاطع حالنا.
 **[c0-8]** اليوم رح نحكي مين سرق تركيزك… وكيف ترجّعه.
+
+## #5 — chapter outline (draft, 2026-12-12) — research notes
+- Gloria Mark (UC Irvine): 2003 ≈ 2.5 min on one screen → 2016–2020 avg 47 s; ~half of interruptions are self-interruptions; recovery from an interruption can take almost half an hour (UC Newsroom 2024 interview).
+- Goldfish "8 seconds" = myth: 2015 Microsoft Canada marketing report graphic sourced from "Statistics Brain"; WSJ 2017: not corroborated by science.
+- Infinite scroll: Aza Raskin, 2006; publicly regrets it (2019 on); his own estimate ≈ 200,000 human lifetimes/day (label as his estimate). NPR Planet Money Apr 2026; testified against Meta.
+- Nguyen et al. 2025, Psychological Bulletin 151(9): 71 studies, 98,299 people; more short-form video use ↔ poorer cognition r=−.34, attention −.38, inhibitory control −.41; stress −.34, anxiety −.33. Limits: correlational; cognition part = 14 studies (mostly China, mostly self-report); links tied to compulsive/"addictive" use more than time spent (Reason, Dec 2025).
+- "Brain drain" (phone on desk lowers capacity, Ward 2017): direct replications failed (Ruiz Pardo & Minda 2022).
+Chapters: c0 47 s (approved) · 1 السمكة الذهبية (myth) · 2 الإصبع اللي ما بيوقف (design) · 3 إحنا اللي بنقاطع حالنا · 4 شو بتقول الأبحاث · 5 الوجه التاني · 6 وأنا كمان بعمل Shorts (honesty) · 7 كيف ترجّع تركيزك · 8 ending callback
