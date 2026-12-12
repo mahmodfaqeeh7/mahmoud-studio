@@ -31,6 +31,8 @@ Every new episode follows this exactly unless Mahmoud asks otherwise. Settings l
 ## 4. Voice (ElevenLabs, Instant clone of Mahmoud)
 - **Chapter takes only:** `npm run voice:chapters -- --chapters=all` (one take per chapter keeps accent + feeling constant).
 - From episode 2 (new voice): preset **V4** (`eleven_v4`, stability 0.5, similarity 0.9, accent + tone tag), **seed 4242**.
+- Chapters are recorded in **small takes** (≤ ~380 chars / 3 lines) and every cut is snapped to a real pause; clips whose edges are loud are listed as ⚠️ at the end.
+- **No English tag with eleven_v4** (its timestamps count the tag as speech and shift every cut). v3 still uses it.
 - **Jordanian primer before EVERY take** (chapters and Short hooks): `config/voice.json` → `primer`. It is cut out automatically by the character timestamps.
 - Script for the voice: short sentences, one idea each; English words and numbers are converted by the pronunciation map; run `npm run voice:check` before recording.
 - Episode 1 (old voice) used preset **B** (`eleven_v3`, stability 1.0, similarity 0.6). Fallback for the new voice: **H** (`eleven_multilingual_v2`, similarity 1.0).
