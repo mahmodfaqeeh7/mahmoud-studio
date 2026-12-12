@@ -38,7 +38,7 @@ Every new episode follows this exactly unless Mahmoud asks otherwise. Settings l
 - Episode 1 (old voice) used preset **B** (`eleven_v3`, stability 1.0, similarity 0.6). Fallback for the new voice: **H** (`eleven_multilingual_v2`, similarity 1.0).
 - Accent tag on every take: `[Jordanian (Ammani) Levantine Arabic accent, consistent throughout, …]`. Tone per chapter: `config/voice.json → chapterTones`.
 - Numbers after بـ / و: add spelled-out forms to `pronunciation` (بـ34 → بأربعة وتلاتين). Do this **before** generating.
-- Review: listen to `out/voice-chapters/all.mp3`; redo one chapter with `--seed=<other>`.
+- Review: listen to `out/ep<N>/voice/all.mp3` (one folder per episode: `out/ep3/voice/c0.mp3`, `out/ep3/shorts/short1.mp4`); redo one chapter with `--seed=<other>`.
 - Cost ≈ 1 credit/char → ~9k credits per episode.
 
 ## 5. Music

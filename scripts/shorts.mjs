@@ -2,7 +2,7 @@
 // Usage: npm run shorts            · npm run shorts -- --only=2
 import fs from 'node:fs';
 import {spawnSync} from 'node:child_process';
-import {pickEpisode} from './lib/episode.mjs';
+import {pickEpisode, epOut} from './lib/episode.mjs';
 import {npx} from './lib/audio.mjs';
 
 const ep = pickEpisode();
@@ -10,12 +10,13 @@ const only = process.argv.find((a) => a.startsWith('--only='))?.split('=')[1];
 const sf = JSON.parse(fs.readFileSync(`episodes/${ep.id}/shorts.json`, 'utf8'));
 const prefix = ep.comp === 'Episode' ? '' : `${ep.comp}-`;
 const num = ep.out.match(/episode-(\d+)/)?.[1] ?? '000';
-fs.mkdirSync('out/shorts', {recursive: true});
+const SDIR = `${epOut(ep)}/shorts`;   // e.g. out/ep3/shorts/short1.mp4
+fs.mkdirSync(SDIR, {recursive: true});
 const notes = [];
 for (const sd of sf.shorts) {
   if (only && String(sd.n) !== only) continue;
   if (sd.lines.some((l) => 'hook' in l && !l.audio)) console.log(`⚠️  Short ${sd.n} has an unvoiced hook — run: npm run voice:shorts`);
-  const out = `out/shorts/episode-${num}-short${sd.n}.mp4`;
+  const out = `${SDIR}/short${sd.n}.mp4`;
   console.log(`\n🎬 Short ${sd.n} · ${sd.title} → ${out}`);
   const r = npx(['remotion', 'render', 'src/index.ts', `${prefix}Short${sd.n}`, out]);
   if (r.status !== 0) process.exit(r.status ?? 1);

@@ -9,3 +9,6 @@ export function pickEpisode(argv = process.argv) {
   if (!entry) throw new Error(`Episode ${id} is not in config/episodes.json`);
   return entry;
 }
+
+// Per-episode output folder: out/ep<N> (e.g. out/ep3). Everything a run makes for that episode goes under it.
+export const epOut = (ep) => `out/ep${Number(ep.id.match(/episode-(\d+)/)?.[1] ?? 0)}`;

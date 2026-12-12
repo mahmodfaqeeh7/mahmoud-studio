@@ -2,12 +2,12 @@
 // then cut each take into per-line clips: ElevenLabs character timings, snapped to real pauses (silencedetect) so no cut lands inside a word.
 // --chunk=500 → bigger takes · --reuse → re-cut saved takes for 0 credits
 // Usage:
-//   npm run voice:chapters -- --chapters=c1            test one chapter (saves out/voice-chapters/c1.mp3 to listen)
+//   npm run voice:chapters -- --chapters=c1            test one chapter (saves out/ep<N>/voice/c1.mp3 to listen)
 //   npm run voice:chapters -- --chapters=all           every chapter (needs a full render afterwards)
 //   --preset=B (default from presets.mjs) · --seed=1234 (same seed = same performance style)
 //   --tone="calm, mysterious documentary narrator"   one tone for this run (v3 audio tag)
 //   config/voice.json → chapterTones: {"c0": "mysterious, low", "c9": "serious"}   tone per chapter
-import {pickEpisode} from './lib/episode.mjs';
+import {pickEpisode, epOut} from './lib/episode.mjs';
 import {lufs} from './lib/audio.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -16,7 +16,9 @@ import {tts, forSpeech, forPace, voiceConfig} from './lib/eleven.mjs';
 import {PRESETS, DEFAULT_PRESET} from './lib/presets.mjs';
 
 const arg = (k) => process.argv.find((a) => a.startsWith(`--${k}`))?.split('=')[1];
-const EP = pickEpisode().id;
+const EPI = pickEpisode();
+const EP = EPI.id;
+const VDIR = `${epOut(EPI)}/voice`;   // e.g. out/ep3/voice/c0.mp3 (listen) · work/ = temp files
 const presetName = arg('preset') ?? DEFAULT_PRESET;
 const preset = PRESETS[presetName];
 const SEED = Number(arg('seed') ?? 4242);
@@ -25,7 +27,7 @@ const m = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
 const save = () => fs.writeFileSync(manifestPath, JSON.stringify(m, null, 2) + '\n');
 const pubDir = `public/episodes/${EP}/audio`;
 fs.mkdirSync(`${pubDir}/raw`, {recursive: true});
-fs.mkdirSync('out/voice-chapters', {recursive: true});
+fs.mkdirSync(`${VDIR}/work`, {recursive: true});
 
 // One chain for the whole chapter (no per-line loudnorm), then one static gain → identical tone for every line.
 const CLEAN = process.argv.find((a) => a.startsWith('--clean='))?.split('=')[1] ?? voiceConfig.cleanup ?? 'A';
@@ -133,10 +135,10 @@ for (const ch of want) {
                     : await tts(text, {model: preset.model, settings: preset.settings, seed: SEED});
     if (!reuse) { used += text.length; fs.writeFileSync(rawTake, r.audio); fs.writeFileSync(alFile, JSON.stringify(r.alignment)); }
     const al = r.alignment;
-    const cleanTake = `out/voice-chapters/${ch}_${k + 1}_clean.wav`;
+    const cleanTake = `${VDIR}/work/${ch}_${k + 1}_clean.wav`;
     sh('ffmpeg', ['-v', 'error', '-y', '-i', rawTake, '-af', CHAIN, '-ar', '44100', cleanTake]);
     const gain = TARGET_LUFS - measureLufs(cleanTake);
-    const levelled = `out/voice-chapters/${ch}_${k + 1}_level.wav`;
+    const levelled = `${VDIR}/work/${ch}_${k + 1}_level.wav`;
     sh('ffmpeg', ['-v', 'error', '-y', '-i', cleanTake, '-af', `volume=${gain.toFixed(2)}dB,alimiter=limit=0.89`, levelled]);
     const sil = silenceList(levelled);
     const st = al.character_start_times_seconds, en = al.character_end_times_seconds;
@@ -176,27 +178,27 @@ for (const ch of want) {
       if (warn) cutWarnings.push(line.id);
       console.log(`   ✂️  ${line.id} v${ver}: ${(to - from).toFixed(1)}s${warn}`);
     });
-    const partFile = `out/voice-chapters/${ch}_${k + 1}.wav`;
+    const partFile = `${VDIR}/work/${ch}_${k + 1}.wav`;
     sh('ffmpeg', ['-v', 'error', '-y', '-i', levelled, '-ss', partStart.toFixed(3), '-to', partEnd.toFixed(3), partFile]);
     chapterParts.push(partFile);
   }
   // the chapter as one file to listen to (parts joined with a short breath)
-  const listFile = `out/voice-chapters/${ch}_parts.txt`;
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '0.35', 'out/voice-chapters/_breath.wav']);
+  const listFile = `${VDIR}/work/${ch}_parts.txt`;
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '0.35', `${VDIR}/work/_breath.wav`]);
   fs.writeFileSync(listFile, chapterParts.flatMap((f, i) => [`file '${path.basename(f)}'`, ...(i < chapterParts.length - 1 ? ["file '_breath.wav'"] : [])]).join('\n') + '\n');
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', listFile, '-ac', '1', '-b:a', '192k', `out/voice-chapters/${ch}.mp3`]);
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', listFile, '-ac', '1', '-b:a', '192k', `${VDIR}/${ch}.mp3`]);
   m.needsFullRender = true;
   save();
-  console.log(`   🎧 whole chapter to listen to: out/voice-chapters/${ch}.mp3`);
+  console.log(`   🎧 whole chapter to listen to: ${VDIR}/${ch}.mp3`);
 }
 // One file with every chapter in order, for a quick accent check without rendering video.
-const order = chapters.filter((c) => fs.existsSync(`out/voice-chapters/${c}.mp3`));
+const order = chapters.filter((c) => fs.existsSync(`${VDIR}/${c}.mp3`));
 if (order.length) {
-  const list = 'out/voice-chapters/_list.txt';
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '1.2', '-b:a', '192k', 'out/voice-chapters/_gap.mp3']);
+  const list = `${VDIR}/_list.txt`;
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '1.2', '-b:a', '192k', `${VDIR}/_gap.mp3`]);
   fs.writeFileSync(list, order.flatMap((c) => [`file '${c}.mp3'`, `file '_gap.mp3'`]).join('\n') + '\n');
-  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, '-ac', '1', '-b:a', '192k', 'out/voice-chapters/all.mp3']);
-  console.log(`\n🎧 Review everything in one file: out/voice-chapters/all.mp3  (chapters in order: ${order.join(' → ')})`);
+  execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list, '-ac', '1', '-b:a', '192k', `${VDIR}/all.mp3`]);
+  console.log(`\n🎧 Review everything in one file: ${VDIR}/all.mp3  (chapters in order: ${order.join(' → ')})`);
   console.log('   Accent slipped in a chapter? Redo just that one:  npm run voice:chapters -- --chapters=c7 --seed=777');
 }
 if (cutWarnings.length) console.log(`\n⚠️  ${cutWarnings.length} line(s) may have a cut inside a word: ${cutWarnings.join(', ')}. Listen to them; send me the list.`);
