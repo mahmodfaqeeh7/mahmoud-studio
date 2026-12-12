@@ -21,11 +21,12 @@ export type ThumbnailWordProps = {
   subjectY?: number;          // bottom offset px
   wordY?: number;             // move the word up (−) / down (+), px
   wordX?: number;             // move the word left (−) / right (+), px
+  texts?: {text: string; x: number; y: number; size: number; color?: string; shadow?: string; rotate?: number}[];  // extra words placed by centre (px), in front
   stickers?: {src: string; x: number; y: number; size: number; rotate?: number}[];  // logos/objects placed by centre (px), in front
   host?: {src: string; height?: number; side?: 'left' | 'right'; flip?: boolean};  // the channel host as a second figure
 };
 
-export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg = 'paper', color, subjectHeight = 640, subjectX = 0, size = 300, badge = [], subjectRaw = false, subjectY = -10, host, wordY = 0, wordX = 0, stickers = []}) => {
+export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg = 'paper', color, subjectHeight = 640, subjectX = 0, size = 300, badge = [], subjectRaw = false, subjectY = -10, host, wordY = 0, wordX = 0, stickers = [], texts = []}) => {
   const word = color ?? (bg === 'paper' ? '#D8431B' : C.orange);
   const shadow = bg === 'paper' ? '#2a0d05' : '#000';
   return (
@@ -47,6 +48,10 @@ export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg 
           transform: host.flip ? 'scaleX(-1)' : undefined,
           filter: `grayscale(1) contrast(1.5) drop-shadow(0 0 3px ${bg === 'paper' ? '#fff' : '#000'}) drop-shadow(0 12px 20px rgba(0,0,0,.5))`}} />
       )}
+      {texts.map((t) => (
+        <div key={t.text + t.x} style={{position: 'absolute', left: t.x, top: t.y, transform: `translate(-50%, -50%) rotate(${t.rotate ?? 0}deg)`, direction: 'rtl', fontFamily: 'Lalezar',
+          fontSize: t.size, lineHeight: 1.1, whiteSpace: 'nowrap', color: t.color ?? word, textShadow: `${Math.round(t.size / 22)}px ${Math.round(t.size / 22)}px 0 ${t.shadow ?? shadow}`}}>{t.text}</div>
+      ))}
       {stickers.map((st) => (
         <Img key={st.src + st.x} src={staticFile(st.src)} style={{position: 'absolute', left: st.x - st.size / 2, top: st.y - st.size / 2, width: st.size,
           transform: `rotate(${st.rotate ?? 0}deg)`, filter: 'drop-shadow(0 10px 18px rgba(0,0,0,.45))'}} />
