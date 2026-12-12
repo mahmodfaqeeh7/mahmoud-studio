@@ -1,0 +1,46 @@
+import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {C} from './brand';
+import {loadBrandFonts} from './lib/fonts';
+
+loadBrandFonts();
+
+/** "One giant word" thumbnail style (learned from top Arabic essay channels):
+ *  ONE concept word, huge heavy Arabic letters stretched with tatweel (ـ) so a single high-contrast black-and-white
+ *  subject can stand IN the middle of the word, a hard drop shadow, plain background, nothing else.
+ *  Brand version: Lalezar, Orange word (or Paper on dark), host/object cut-out in B&W. */
+export type ThumbnailWordProps = {
+  lines: string[];            // 1–2 lines, use tatweel ـ to open a gap for the subject, e.g. ["الهـــــويّة"]
+  subject: string;            // staticFile path of a transparent PNG (host pose, object…)
+  bg?: 'paper' | 'night';
+  color?: string;             // word color
+  subjectHeight?: number;     // px
+  subjectX?: number;          // horizontal offset from centre, px
+  size?: number;              // font size px
+  badge?: string[];           // optional small logos (staticFile paths) bottom-left
+};
+
+export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg = 'paper', color, subjectHeight = 640, subjectX = 0, size = 300, badge = []}) => {
+  const word = color ?? (bg === 'paper' ? '#D8431B' : C.orange);
+  const shadow = bg === 'paper' ? '#2a0d05' : '#000';
+  return (
+    <AbsoluteFill style={{background: bg === 'paper' ? C.paper : C.night, overflow: 'hidden'}}>
+      {/* paper grain / vignette */}
+      <AbsoluteFill style={{background: bg === 'paper'
+        ? 'radial-gradient(circle at 50% 45%, rgba(255,255,255,.55), rgba(0,0,0,.10) 85%)'
+        : `radial-gradient(circle at 50% 40%, ${C.navy}, ${C.night} 75%)`}} />
+      <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 0}}>
+        {lines.map((l, i) => (
+          <div key={i} style={{direction: 'rtl', fontFamily: 'Lalezar', fontSize: size, lineHeight: lines.length > 1 ? 0.95 : 1.1, color: word,
+            whiteSpace: 'nowrap', textShadow: `14px 14px 0 ${shadow}`, marginTop: lines.length > 1 && i ? -10 : 0}}>{l}</div>
+        ))}
+      </AbsoluteFill>
+      <Img src={staticFile(subject)} style={{position: 'absolute', left: `calc(50% + ${subjectX}px)`, bottom: -10, height: subjectHeight,
+        transform: 'translateX(-50%)', filter: `grayscale(1) contrast(1.55) brightness(${bg === 'paper' ? 1.02 : 1.15}) drop-shadow(0 14px 24px rgba(0,0,0,.45))`}} />
+      {badge.length > 0 && (
+        <div style={{position: 'absolute', left: 30, bottom: 26, display: 'flex', gap: 14}}>
+          {badge.map((b) => <Img key={b} src={staticFile(b)} style={{height: 86, borderRadius: 18, boxShadow: '0 6px 16px rgba(0,0,0,.35)'}} />)}
+        </div>
+      )}
+    </AbsoluteFill>
+  );
+};

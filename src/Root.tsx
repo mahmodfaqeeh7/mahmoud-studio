@@ -9,6 +9,7 @@ import {loadBrandFonts} from './lib/fonts';
 import {SceneGallery} from './SceneGallery';
 import {Thumbnail, ThumbnailProps} from './Thumbnail';
 import {ThumbnailAI, ThumbnailAIProps} from './ThumbnailAI';
+import {ThumbnailWord, ThumbnailWordProps} from './ThumbnailWord';
 import {shortFrames, ShortVideo} from './shorts/ShortVideo';
 
 loadBrandFonts();
@@ -32,6 +33,8 @@ export const Root: React.FC = () => (
         defaultProps={{variant: 'A'} satisfies ThumbnailProps} />
       <Composition id="ThumbnailAI" component={ThumbnailAI} durationInFrames={1} fps={30} width={1376} height={768}
         defaultProps={{variant: 'A'} satisfies ThumbnailAIProps} />
+      <Composition id="ThumbnailWord" component={ThumbnailWord} durationInFrames={1} fps={30} width={1280} height={720}
+        defaultProps={{lines: ['الهـــــويّة'], subject: 'brand/poses/thoughtful-anime-avatar-in-black-hoodie.png'} satisfies ThumbnailWordProps} />
     </Folder>
     {EPISODES.map((ep) => {
       const ids = compIds(ep.comp);
