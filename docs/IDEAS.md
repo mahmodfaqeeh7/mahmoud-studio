@@ -13,3 +13,14 @@ When an idea is picked: `npm run new-episode`, then the `mahmoud-script` skill.
 
 Add your own ideas below:
 -
+
+## #5 — approved cold open (option A, Mahmoud liked it 2026-12-12)
+Source: Gloria Mark (UC Irvine) — 2003: ~2.5 min on one screen; 2016–2020 studies average 47 s; half the time we interrupt ourselves (UC Newsroom interview, 2024).
+**[c0-1]** أهلًا.
+**[c0-2]** قبل ما نبلّش، بدي منك إشي صغير: لاحظ إمتى أول مرة رح تفكّر تطلع من هالفيديو.
+**[c0-3]** في باحثة أمريكية، قضت أكتر من عشرين سنة تراقب الناس وهم قاعدين على الشاشات.
+**[c0-4]** سنة 2003، كان الواحد يضل على شاشة وحدة حوالي دقيقتين ونص، قبل ما ينقل لإشي تاني.
+**[c0-5]** بين 2016 و2020؟ نزل الرقم لـ 47 ثانية بس.
+**[c0-6]** يعني لو إنت زي المعدّل… فإحنا هسا، تقريبًا، وصلنا للحد.
+**[c0-7]** والأغرب؟ بنص المرات، ما حدا بقاطعنا. إحنا اللي بنقاطع حالنا.
+**[c0-8]** اليوم رح نحكي مين سرق تركيزك… وكيف ترجّعه.
