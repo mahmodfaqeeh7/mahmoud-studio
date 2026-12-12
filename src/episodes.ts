@@ -9,6 +9,9 @@ import ep001Shorts from '../episodes/episode-001-theranos/shorts.json';
 import ep002 from '../episodes/episode-002-identity/manifest.json';
 import ep002Music from '../episodes/episode-002-identity/music.json';
 import ep002Shorts from '../episodes/episode-002-identity/shorts.json';
+import ep003 from '../episodes/episode-003-attention/manifest.json';
+import ep003Music from '../episodes/episode-003-attention/music.json';
+import ep003Shorts from '../episodes/episode-003-attention/shorts.json';
 // </episodes-imports>
 
 export type EpisodeEntry = {id: string; comp: string; manifest: Manifest; music: MusicPlan; shorts?: ShortsFile};
@@ -17,6 +20,7 @@ export const EPISODES: EpisodeEntry[] = [
   // <episodes-list>
   {id: 'episode-001-theranos', comp: 'Episode', manifest: ep001 as unknown as Manifest, music: ep001Music as MusicPlan, shorts: ep001Shorts as ShortsFile},
   {id: 'episode-002-identity', comp: 'E002', manifest: ep002 as unknown as Manifest, music: ep002Music as MusicPlan, shorts: ep002Shorts as ShortsFile},
+  {id: 'episode-003-attention', comp: 'E003', manifest: ep003 as unknown as Manifest, music: ep003Music as MusicPlan, shorts: ep003Shorts as ShortsFile},
   // </episodes-list>
 ];
 
