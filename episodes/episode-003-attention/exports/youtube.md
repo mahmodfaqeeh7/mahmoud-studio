@@ -1,23 +1,25 @@
 # Episode 3 — YouTube package (مين سرق تركيزك؟)
 
 ## Titles (Test & Compare)
-1. مين سرق تركيزك؟ الشركات بتعرف… وإنت لأ
-2. ليش ما بتقدر توقف تقليب؟ | مين سرق تركيزك
-3. ٤٧ ثانية: كيف سرقت التطبيقات تركيزنا؟
+Upload #1 first: if the test is inconclusive, YouTube keeps the first one. Winner = watch time share, not CTR.
+1. ٤٧ ثانية: كيف سرقت التطبيقات تركيزنا؟
+2. مين سرق تركيزك؟ الشركات بتعرف… وإنت لأ
+3. نفس خطة شركات الدخان؟ | مين سرق تركيزك
 
 ## Thumbnails
-- `thumbnail_word_focus.jpg` — «التـركيز» on Paper + title 1
+- `thumbnail_word_focus.jpg` — «التـركيز» on Paper (pairs with title 2)
 - `thumbnail_word_focus_thief.jpg` — «التركيز» wide on Paper, thief left + host right
-- `thumbnail_word_stolen.jpg` (or `_dark`) — «مسروق» with the thief + host pointing + title 2
+- `thumbnail_word_stolen.jpg` (or `_dark`) — «مسروق» with the thief + host pointing (pairs with title 3)
 
 ## Description (paste as is)
-مين سرق تركيزك؟ بين 2016 و2020، صار الواحد يضل على شاشة وحدة 47 ثانية بس، قبل ما ينقل لإشي تاني.
+مين سرق تركيزك؟ مدى الانتباه نزل مع الفيديوهات القصيرة والتيك توك والريلز: بين 2016 و2020، صار الواحد يضل على شاشة وحدة 47 ثانية بس، قبل ما ينقل لإشي تاني.
 
 بهالحلقة منصحّح كذبة «السمكة الذهبية»، ومنحكي عن مخترع التمرير اللي ما إله نهاية اللي ندم عليه، وعن وثائق فيسبوك الداخلية، والحكم التاريخي ضد ميتا ويوتيوب سنة 2026… وليش القصة بتشبه قصة شركات الدخان. وبالآخر: كيف ترجّع تركيزك، من غير ما تهرب من العالم.
 
 بأي ثانية فكّرت تطلع من الفيديو؟ احكيلي بالتعليقات 👇
 
 ⏱️ الفصول
+0:00 افتتاحية
 0:44 السمكة الذهبية
 1:31 الإصبع اللي ما بيوقف
 2:41 ليش ما بيوقفوا؟
@@ -42,7 +44,13 @@
 #تركيز #السوشال_ميديا #الإدمان_الرقمي
 
 ## Tags
-تركيز, مدى الانتباه, السوشال ميديا, إدمان السوشال ميديا, التمرير اللا نهائي, infinite scroll, شورتس, تيك توك, ميتا, يوتيوب, Gloria Mark, attention span, محمود, Mahmoud.exe
+مين سرق تركيزك, مدى الانتباه, قلة التركيز, تشتت الانتباه, الفيديوهات القصيرة, إدمان السوشيال ميديا, ادمان السوشال ميديا, التمرير اللا نهائي, تيك توك, ريلز, شورتس, الدوبامين, خرافة السمكة الذهبية, كيف ترجع تركيزك, attention span, short form video, infinite scroll, doomscrolling, social media addiction, Mahmoud.exe
+
+(Tags matter little: they're for spelling variants. The title and the first 2 description lines carry the keywords.)
+
+## English (Studio → Languages → add translation)
+- Title: Who stole your focus? 47 seconds and the apps that took our attention
+- Description: Attention span, short-form video and infinite scroll: what the research really says, the goldfish myth, internal Facebook documents, the 2026 verdict against Meta and YouTube, why it looks like the tobacco playbook, and how to get your focus back. (Arabic, English subtitles.)
 
 ## Shorts (3) — `npm run voice:shorts` (2 hooks ≈ 100 credits) → `npm run shorts` → out/ep3/shorts/
 | # | Hook | From | Length | Title |
