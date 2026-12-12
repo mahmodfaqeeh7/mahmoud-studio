@@ -1,4 +1,8 @@
 import {AIChat} from './AIChat';
+import {MythStamp} from './MythStamp';
+import {PhoneFeed} from './PhoneFeed';
+import {Stopwatch} from './Stopwatch';
+import {WarningLabel} from './WarningLabel';
 import {BrainBars} from './BrainBars';
 import {Character} from './Character';
 import {DiversityCollapse} from './DiversityCollapse';
@@ -25,4 +29,5 @@ export const SCENES: Record<string, React.FC<any>> = {
   TitleCard, StatCounter, Timeline, Character, ImageScene, Viewfinder, Checklist, CycleDiagram, SplitVerdict,
   NameMorph, FactCard, NameWall, DocumentCard, Headline, VerdictBoard, MoodScene,
   AIChat, IdentityPrint, DiversityCollapse, FeedSameness, BrainBars,
+  MythStamp, PhoneFeed, WarningLabel, Stopwatch,
 };
