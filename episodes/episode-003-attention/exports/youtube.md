@@ -7,6 +7,7 @@
 
 ## Thumbnails
 - `thumbnail_word_focus.jpg` — «التـركيز» on Paper + title 1
+- `thumbnail_word_focus_thief.jpg` — «التركيز» wide on Paper, thief left + host right
 - `thumbnail_word_stolen.jpg` (or `_dark`) — «مسروق» with the thief + host pointing + title 2
 
 ## Description (paste as is)
