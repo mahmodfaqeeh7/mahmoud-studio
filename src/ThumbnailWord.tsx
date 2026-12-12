@@ -20,10 +20,11 @@ export type ThumbnailWordProps = {
   subjectRaw?: boolean;       // subject already prepared (e.g. B&W with one colour kept) → no CSS filter
   subjectY?: number;          // bottom offset px
   wordY?: number;             // move the word up (−) / down (+), px
+  stickers?: {src: string; x: number; y: number; size: number; rotate?: number}[];  // logos/objects placed by centre (px), in front
   host?: {src: string; height?: number; side?: 'left' | 'right'; flip?: boolean};  // the channel host as a second figure
 };
 
-export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg = 'paper', color, subjectHeight = 640, subjectX = 0, size = 300, badge = [], subjectRaw = false, subjectY = -10, host, wordY = 0}) => {
+export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg = 'paper', color, subjectHeight = 640, subjectX = 0, size = 300, badge = [], subjectRaw = false, subjectY = -10, host, wordY = 0, stickers = []}) => {
   const word = color ?? (bg === 'paper' ? '#D8431B' : C.orange);
   const shadow = bg === 'paper' ? '#2a0d05' : '#000';
   return (
@@ -45,6 +46,10 @@ export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg 
           transform: host.flip ? 'scaleX(-1)' : undefined,
           filter: `grayscale(1) contrast(1.5) drop-shadow(0 0 3px ${bg === 'paper' ? '#fff' : '#000'}) drop-shadow(0 12px 20px rgba(0,0,0,.5))`}} />
       )}
+      {stickers.map((st) => (
+        <Img key={st.src + st.x} src={staticFile(st.src)} style={{position: 'absolute', left: st.x - st.size / 2, top: st.y - st.size / 2, width: st.size,
+          transform: `rotate(${st.rotate ?? 0}deg)`, filter: 'drop-shadow(0 10px 18px rgba(0,0,0,.45))'}} />
+      ))}
       {badge.length > 0 && (
         <div style={{position: 'absolute', left: 30, bottom: 26, display: 'flex', gap: 14}}>
           {badge.map((b) => <Img key={b} src={staticFile(b)} style={{height: 86, borderRadius: 18, boxShadow: '0 6px 16px rgba(0,0,0,.35)'}} />)}
