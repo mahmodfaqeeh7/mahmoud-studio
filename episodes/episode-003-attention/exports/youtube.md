@@ -7,7 +7,7 @@
 
 ## Thumbnails
 - `thumbnail_word_focus.jpg` — «التـركيز» on Paper + title 1
-- `thumbnail_word_stolen_dark.jpg` — «مسـروق» on Night + title 2
+- `thumbnail_word_stolen.jpg` (or `_dark`) — «مسروق» with the thief + host pointing + title 2
 
 ## Description (paste as is)
 مين سرق تركيزك؟ بين 2016 و2020، صار الواحد يضل على شاشة وحدة 47 ثانية بس، قبل ما ينقل لإشي تاني.

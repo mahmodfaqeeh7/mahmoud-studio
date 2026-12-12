@@ -20,11 +20,12 @@ export type ThumbnailWordProps = {
   subjectRaw?: boolean;       // subject already prepared (e.g. B&W with one colour kept) → no CSS filter
   subjectY?: number;          // bottom offset px
   wordY?: number;             // move the word up (−) / down (+), px
+  wordX?: number;             // move the word left (−) / right (+), px
   stickers?: {src: string; x: number; y: number; size: number; rotate?: number}[];  // logos/objects placed by centre (px), in front
   host?: {src: string; height?: number; side?: 'left' | 'right'; flip?: boolean};  // the channel host as a second figure
 };
 
-export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg = 'paper', color, subjectHeight = 640, subjectX = 0, size = 300, badge = [], subjectRaw = false, subjectY = -10, host, wordY = 0, stickers = []}) => {
+export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg = 'paper', color, subjectHeight = 640, subjectX = 0, size = 300, badge = [], subjectRaw = false, subjectY = -10, host, wordY = 0, wordX = 0, stickers = []}) => {
   const word = color ?? (bg === 'paper' ? '#D8431B' : C.orange);
   const shadow = bg === 'paper' ? '#2a0d05' : '#000';
   return (
@@ -33,7 +34,7 @@ export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg 
       <AbsoluteFill style={{background: bg === 'paper'
         ? 'radial-gradient(circle at 50% 45%, rgba(255,255,255,.55), rgba(0,0,0,.10) 85%)'
         : `radial-gradient(circle at 50% 40%, ${C.navy}, ${C.night} 75%)`}} />
-      <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 0, transform: `translateY(${wordY}px)`}}>
+      <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 0, transform: `translate(${wordX}px, ${wordY}px)`}}>
         {lines.map((l, i) => (
           <div key={i} style={{direction: 'rtl', fontFamily: 'Lalezar', fontSize: size, lineHeight: lines.length > 1 ? 0.95 : 1.1, color: word,
             whiteSpace: 'nowrap', textShadow: `14px 14px 0 ${shadow}`, marginTop: lines.length > 1 && i ? -10 : 0}}>{l}</div>
