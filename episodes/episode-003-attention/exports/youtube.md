@@ -50,7 +50,7 @@ Upload #1 first: if the test is inconclusive, YouTube keeps the first one. Winne
 
 ## English (Studio → Languages → add translation)
 - Title: Who stole your focus? 47 seconds and the apps that took our attention
-- Description: Attention span, short-form video and infinite scroll: what the research really says, the goldfish myth, internal Facebook documents, the 2026 verdict against Meta and YouTube, why it looks like the tobacco playbook, and how to get your focus back. (Arabic, English subtitles.)
+- Description: Attention span, short-form video and infinite scroll: what the research really says, the goldfish myth, internal Facebook documents, the 2026 verdict against Meta and YouTube, why it looks like the tobacco playbook, and how to get your focus back. (In Arabic.)
 
 ## Shorts (3) — `npm run voice:shorts` (2 hooks ≈ 100 credits) → `npm run shorts` → out/ep3/shorts/
 | # | Hook | From | Length | Title |
