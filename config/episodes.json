@@ -12,6 +12,12 @@
       "comp": "E002",
       "out": "out/episode-002.mp4",
       "title": "أزمة الهوية | The Identity Crisis"
+    },
+    {
+      "id": "episode-003-attention",
+      "comp": "E003",
+      "out": "out/episode-003.mp4",
+      "title": "مين سرق تركيزك؟"
     }
   ]
 }
