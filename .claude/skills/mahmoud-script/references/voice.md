@@ -28,6 +28,6 @@ Jordanian humor is understated/deadpan ("يا زلمة… عادي"), never loud
 ## Style rules
 - Natural beats "correct": a sentence a real Ammani would say beats a perfect MSA one. But keep standard spelling of normal words (نتائج not نتايج, قرأوا not قروا, دقائق is fine as دقايق only if he'd say it).
 - Talk to one person: «إنت», «حالك», «تخيل». Use «إحنا» for shared experience.
-- Adapt, don't translate: no literal English idioms.
+- Adapt, don't translate: no literal English idioms or terms. «المعدّل» for "the average person" sounds translated → say «الأغلب» / «أغلب الناس» (Mahmoud's correction, ep3).
 - Rhetorical questions are his tool — but max one or two per line.
 - Mix in short personal moments ("أنا نفسي استعنت بالـ AI…") — they build trust.
