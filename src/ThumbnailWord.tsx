@@ -17,9 +17,12 @@ export type ThumbnailWordProps = {
   subjectX?: number;          // horizontal offset from centre, px
   size?: number;              // font size px
   badge?: string[];           // optional small logos (staticFile paths) bottom-left
+  subjectRaw?: boolean;       // subject already prepared (e.g. B&W with one colour kept) → no CSS filter
+  subjectY?: number;          // bottom offset px
+  host?: {src: string; height?: number; side?: 'left' | 'right'; flip?: boolean};  // the channel host as a second figure
 };
 
-export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg = 'paper', color, subjectHeight = 640, subjectX = 0, size = 300, badge = []}) => {
+export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg = 'paper', color, subjectHeight = 640, subjectX = 0, size = 300, badge = [], subjectRaw = false, subjectY = -10, host}) => {
   const word = color ?? (bg === 'paper' ? '#D8431B' : C.orange);
   const shadow = bg === 'paper' ? '#2a0d05' : '#000';
   return (
@@ -34,8 +37,13 @@ export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg 
             whiteSpace: 'nowrap', textShadow: `14px 14px 0 ${shadow}`, marginTop: lines.length > 1 && i ? -10 : 0}}>{l}</div>
         ))}
       </AbsoluteFill>
-      <Img src={staticFile(subject)} style={{position: 'absolute', left: `calc(50% + ${subjectX}px)`, bottom: -10, height: subjectHeight,
-        transform: 'translateX(-50%)', filter: `grayscale(1) contrast(1.55) brightness(${bg === 'paper' ? 1.02 : 1.15}) drop-shadow(0 14px 24px rgba(0,0,0,.45))`}} />
+      <Img src={staticFile(subject)} style={{position: 'absolute', left: `calc(50% + ${subjectX}px)`, bottom: subjectY, height: subjectHeight,
+        transform: 'translateX(-50%)', filter: `${subjectRaw ? '' : `grayscale(1) contrast(1.55) brightness(${bg === 'paper' ? 1.02 : 1.15}) `}drop-shadow(0 14px 24px rgba(0,0,0,.45))`}} />
+      {host && (
+        <Img src={staticFile(host.src)} style={{position: 'absolute', [host.side ?? 'right']: -20, bottom: -14, height: host.height ?? 360,
+          transform: host.flip ? 'scaleX(-1)' : undefined,
+          filter: `grayscale(1) contrast(1.5) drop-shadow(0 0 3px ${bg === 'paper' ? '#fff' : '#000'}) drop-shadow(0 12px 20px rgba(0,0,0,.5))`}} />
+      )}
       {badge.length > 0 && (
         <div style={{position: 'absolute', left: 30, bottom: 26, display: 'flex', gap: 14}}>
           {badge.map((b) => <Img key={b} src={staticFile(b)} style={{height: 86, borderRadius: 18, boxShadow: '0 6px 16px rgba(0,0,0,.35)'}} />)}
