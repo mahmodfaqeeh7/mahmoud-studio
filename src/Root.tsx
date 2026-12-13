@@ -11,6 +11,7 @@ import {Thumbnail, ThumbnailProps} from './Thumbnail';
 import {ThumbnailAI, ThumbnailAIProps} from './ThumbnailAI';
 import {ThumbnailWord, ThumbnailWordProps} from './ThumbnailWord';
 import {shortFrames, ShortVideo} from './shorts/ShortVideo';
+import {BoardTest, BoardTestProps, boardPlan} from './BoardTest';
 
 loadBrandFonts();
 
@@ -52,6 +53,11 @@ export const Root: React.FC = () => (
               const s = props.manifest.scenes.find((x) => x.id === props.beat) ?? props.manifest.scenes[0];
               return {durationInFrames: s ? sceneFrames(s, props.manifest.fps) : 30};
             }} />
+          {(['grid-beat', 'cork-beat', 'cork-chapter'] as const).map((v) => (
+            <Composition key={v} id={`${ids.main}-Board-${v}`} component={BoardTest} fps={30} width={1920} height={1080} durationInFrames={300}
+              defaultProps={{manifest: ep.manifest, beats: ep.manifest.scenes.slice(5, 13).map((x) => x.id), look: v.startsWith('grid') ? 'grid' : 'cork', dash: v.endsWith('chapter') ? 'chapter' : 'beat', capSec: 5} satisfies BoardTestProps}
+              calculateMetadata={({props}) => ({durationInFrames: boardPlan(props, props.manifest.fps).total})} />
+          ))}
           {ep.shorts?.shorts.map((sd) => (
             <Composition key={sd.n} id={ids.short(sd.n)} component={ShortVideo} fps={30} width={1080} height={1920} durationInFrames={300}
               defaultProps={{manifest: ep.manifest, shorts: ep.shorts!, n: sd.n}}
