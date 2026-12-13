@@ -1,0 +1,60 @@
+---
+name: mahmoud-board
+description: The "endless board" animation style for Mahmoud.exe episodes — one huge board, a camera smaller than it that shifts 25–50% of a screen to free space, and board-native content that draws itself in place while earlier content stays visible. Use when planning, storyboarding, building or reviewing board segments of an episode (Remotion), or when Mahmoud asks for "the board" / "director way".
+---
+
+# The endless board ("director way") — Mahmoud's accepted style, Dec 2026
+
+Prototype: `src/board/BoardDemo.tsx` (composition **BoardDemo**, rendered as `board_E_director_way.mp4`, accepted by Mahmoud).
+Older experiments kept for reference: `src/BoardTest.tsx` — `cork-beat` (Mahmoud liked it: "save for later", good for scam/investigation episodes), grid and full-screen canvas variants (rejected: they move from frame to frame).
+
+## When to use it
+- **3–4 minutes per episode in total**, split over the video (not the whole episode). Mahmoud: "3–4 min split over the video is more than ok".
+- Best for **explaining / building an argument**: a claim → evidence → twist → number → conclusion. Ideas that connect to each other with arrows.
+- Typical placement: one board run of 40–90 s per chapter that explains something; cold open and story/emotional beats stay cinematic (Veo, character, full-screen scenes).
+- A board run **ends with a zoom-out** showing everything written on it — a natural recap before the next chapter.
+
+## The rules (what makes it work)
+1. **One endless surface, no frames.** Night background `#070F26` with the faint cobalt dot grid (22 px). Never draw a border, card frame or screen-shaped box around a moment. Scene components that paint their own full-screen background do NOT belong on the board (full-screen scenes stay outside board runs).
+2. **The camera is smaller than the board and moves only 25–50% of a screen** (≈500–950 px at 1920 wide) per moment, to the free space next to what's already there. The previous content must stay partly visible at the edge — that is how the viewer feels the board.
+3. **Content is made for the board**, placed in board coordinates next to earlier content, never a full-screen layout.
+4. **Nothing is ready when the camera arrives.** Each moment builds itself after the move: words write in one by one, numbers count up, cards pop in, arrows draw themselves, stamps slam.
+5. **Arrows connect ideas** (old → new) and lead the eye in the direction of the next move.
+6. **Step back occasionally** (zoom 0.8–0.85) to frame two ideas together, e.g. to slam a «مش صحيح» stamp across both.
+7. **Move direction**: mostly forward along a loose path (right/down/left), never a straight conveyor. Vary 25 / 35 / 45 %.
+8. **Brand**: Cairo 900 Arabic text, Inter 800 for numbers; Paper `#F4EFE6`, Mist `#8A97B8` for secondary lines; **Orange `#FF7A00` = the one key thing on screen** (the number, the stamp, the key word). Host poses from `public/brand/poses/` can appear on the board with a speech bubble.
+9. **Ambient cobalt glow stays on the screen** (not on the board), so the light doesn't jump during moves.
+10. **Subtitles and voice live on the screen**, not on the board.
+
+## Timing
+- Camera move: **20 frames (0.67 s)**, ease-in-out `bezier(0.65, 0, 0.35, 1)`. Content of the new moment starts right as the move lands (+0.2–0.4 s).
+- A moment = one spoken line or two (≈3–6 s). Elements inside a moment are staggered 0.5–0.8 s apart, in the order the voice says them.
+- In episodes, moment start times come from the voice word timings (manifest `lines[].words`): an element appears when its key word is spoken.
+- Zoom-out recap at the end of a run: ≈1.6 s move + 1–2 s hold.
+
+## Building blocks (in `BoardDemo.tsx`)
+| Block | Use |
+|---|---|
+| `Write` | text that writes in word by word; `hi` = the one orange word |
+| `Pop` | anything that pops/slides in at a board position (`from="scale"` for slams) |
+| `Arrow` | curved arrow that draws itself from → to (`bend`, `color`) |
+| counter | big Inter number counting up (moment 1) |
+| document card | Paper card with a source line and a highlighted quote |
+| stamp | thick orange outline word, rotated −8…−14°, slammed with `Pop from="scale"` |
+| `Phone` | phone mock with an endless scrolling feed |
+| `Bars` | bar chart that grows, last/key bar orange |
+| host + bubble | pose PNG + Paper speech bubble |
+| `Fish` | example of a simple custom SVG drawn for one idea — make new ones per topic (no copyrighted characters) |
+
+New blocks are welcome (map pin, timeline, quote card, logo tile, photo with tape for Veo stills…) as long as they follow the rules.
+
+## How to plan a board run (storyboard step)
+1. In the approved script, mark explaining passages `[BOARD]` … `[/BOARD]` (aim 3–4 min total per episode).
+2. For each line in the run, write one **moment**: what appears (blocks + text, ≤ 2 text items), where it goes relative to the previous moment (direction + 25/35/45 %), what arrow links it, and the key word that triggers it.
+3. Keep on-screen text short: ≤ 7 words per line; numbers as digits.
+4. Veo clips inside a run: show them as a smaller "photo/window" on the board, or cut out of the board to full screen and come back (don't stretch them over the board).
+5. End every run with the zoom-out recap.
+
+## Status / next step
+- The demo is hand-placed (fixed frames, silent). **Next (episode 4):** turn it into a data-driven engine — a `board` visual type in the manifest (moments + items, positions relative to the previous moment, triggers from word timings) rendered by a `BoardRun` component, so Claude writes JSON per run instead of code.
+- Keep improving: Mahmoud wants it "better and better" — review each episode's board runs with him and update this skill with what he liked/disliked.

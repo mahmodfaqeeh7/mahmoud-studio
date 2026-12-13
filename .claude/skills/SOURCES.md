@@ -6,4 +6,5 @@
 - ffmpeg — github.com/digitalsamba/claude-code-video-toolkit (MIT)
 Reviewed before adding: instructions + reference docs; no install scripts were run.
 - mahmoud-script — ours (written from episodes 1–2; Jordanian notes partly informed by Arabic Content Creator, sanada123/openclaw-skills, MIT)
+- mahmoud-board — ours (endless board animation style, accepted Dec 2026; prototype src/board/BoardDemo.tsx)
 - mahmoud-thumbnail — ours (style learned from top Arabic essay channels' thumbnails; Lalezar font OFL)
