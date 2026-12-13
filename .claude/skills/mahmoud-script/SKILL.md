@@ -39,3 +39,6 @@ A script is good when it sounds like Mahmoud talking to a friend about something
 - Real people: tell their story fairly, no invented quotes, no mocking of private people.
 - No copyrighted lyrics, film quotes or clip dialogue in the script.
 - End every long episode with a callback to the cold open + one question for the comments.
+
+## Board runs
+Mark 3–4 min per episode of explaining passages with `[BOARD]` … `[/BOARD]` (runs of 40–90 s). Lines inside should build an argument step by step (claim → evidence → twist → number) so each line can become one board moment. Details: skill `mahmoud-board`.
