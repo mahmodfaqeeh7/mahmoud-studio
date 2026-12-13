@@ -1,9 +1,15 @@
+import React, {createContext, useContext} from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
+
+/** On the endless board the board draws the background, so scenes skip theirs. */
+export const BackdropOff = createContext(false);
 import {C} from '../brand';
 
 /** Night-navy backdrop: slow cobalt glow drift + faint dot grid at the edges. */
 export const Backdrop: React.FC<{glow?: number}> = ({glow = 0.45}) => {
   const f = useCurrentFrame();
+  const off = useContext(BackdropOff);
+  if (off) return null;
   const x = 50 + Math.sin(f / 90) * 6;
   const y = 50 + Math.cos(f / 110) * 5;
   return (

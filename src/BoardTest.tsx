@@ -4,6 +4,7 @@ import {SceneVisual} from './Episode';
 import {Subtitles} from './components/Subtitles';
 import {lineOffsets, Manifest, Scene, sceneFrames, TRANSITION_FRAMES} from './lib/manifest';
 import {C} from './brand';
+import {BackdropOff} from './components/Backdrop';
 
 /**
  * "Huge board" test: every beat lives on one giant board. The camera dashes
@@ -13,7 +14,7 @@ import {C} from './brand';
 export type BoardTestProps = {
   manifest: Manifest;
   beats: string[];
-  look: 'grid' | 'cork';
+  look: 'grid' | 'cork' | 'canvas';  // canvas = one endless surface, no frames: the camera slides to empty space
   dash: 'beat' | 'chapter';   // dash between every beat, or only between chapters
   capSec?: number;            // shorten beats for a quick test
   audio?: boolean;            // voice (needs the audio files locally); subtitles always on
@@ -54,15 +55,35 @@ export const boardPlan = (p: BoardTestProps, fps: number) => {
       rot: p.look === 'cork' ? (r() - 0.5) * 6 : 0,
     };
   });
-  const boardW = 1200 + cols * GX, boardH = 1200 + rows * GY;
+  let boardW = 1200 + cols * GX, boardH = 1200 + rows * GY;
+  if (p.look === 'canvas') {
+    // random walk: each new scene goes to an empty neighbouring screen
+    const seen = new Set(['0,0']);
+    const cells2: [number, number][] = [[0, 0]];
+    const dirs: [number, number][] = [[1, 0], [0, 1], [-1, 0], [0, -1]];
+    for (let k = 1; k < nTiles; k++) {
+      const [cx, cy] = cells2[k - 1];
+      const free = dirs.map(([dx, dy]) => [cx + dx, cy + dy] as [number, number]).filter(([x, y]) => !seen.has(`${x},${y}`));
+      const pick = free.length ? free[Math.floor(r() * free.length)] : [cx + 1, cy] as [number, number];
+      seen.add(`${pick[0]},${pick[1]}`); cells2.push(pick);
+    }
+    const minX = Math.min(...cells2.map((c) => c[0])), minY = Math.min(...cells2.map((c) => c[1]));
+    const maxX = Math.max(...cells2.map((c) => c[0])), maxY = Math.max(...cells2.map((c) => c[1]));
+    const M = 1400;
+    cells2.forEach(([x, y], k) => { pos[k] = {x: M + (x - minX) * TW, y: M + (y - minY) * TH, rot: 0}; });
+    boardW = 2 * M + (maxX - minX + 1) * TW; boardH = 2 * M + (maxY - minY + 1) * TH;
+  }
   const end = t;
   return {scenes, tileOf, nTiles, start, dur, pos, boardW, boardH, end, total: end + OVERVIEW + HOLD};
 };
 
 const ease = Easing.bezier(0.65, 0, 0.35, 1);
 
-const Board: React.FC<{look: 'grid' | 'cork'; w: number; h: number}> = ({look, w, h}) =>
-  look === 'grid' ? (
+const Board: React.FC<{look: 'grid' | 'cork' | 'canvas'; w: number; h: number}> = ({look, w, h}) =>
+  look === 'canvas' ? (
+    <div style={{position: 'absolute', width: w, height: h, background: C.night,
+      backgroundImage: 'radial-gradient(rgba(11,75,212,.30) 2px, transparent 2.4px)', backgroundSize: '22px 22px'}} />
+  ) : look !== 'cork' ? (
     <div style={{position: 'absolute', width: w, height: h, background: `radial-gradient(circle at 50% 50%, ${C.navy}, ${C.night} 70%)`}}>
       <div style={{position: 'absolute', inset: 0, opacity: 0.35,
         backgroundImage: `linear-gradient(${C.cobalt}55 2px, transparent 2px), linear-gradient(90deg, ${C.cobalt}55 2px, transparent 2px),
@@ -88,7 +109,7 @@ export const BoardTest: React.FC<BoardTestProps> = (props) => {
   const P = boardPlan(props, fps);
   const {look} = props;
   const center = (k: number) => ({x: P.pos[k].x + TW / 2, y: P.pos[k].y + TH / 2});
-  const fit = look === 'cork' ? 0.86 : 0.92;        // how much of the frame the scene fills when we arrive
+  const fit = look === 'cork' ? 0.86 : look === 'canvas' ? 1 : 0.92;        // how much of the frame the scene fills when we arrive
   const base = (width / TW) * fit;
 
   // ---- camera ----
@@ -98,7 +119,7 @@ export const BoardTest: React.FC<BoardTestProps> = (props) => {
     const a = P.start[i], b = a + P.dur[i];
     if (frame >= a && frame < b) {
       ({x: cx, y: cy} = center(P.tileOf[i]));
-      s = base * interpolate(frame - P.start[P.tileOf.indexOf(P.tileOf[i])], [0, 400], [1, 1.06], {extrapolateRight: 'clamp'});
+      s = base * (look === 'canvas' ? 1 : interpolate(frame - P.start[P.tileOf.indexOf(P.tileOf[i])], [0, 400], [1, 1.06], {extrapolateRight: 'clamp'}));
       break;
     }
     const next = P.start[i + 1];
@@ -107,8 +128,8 @@ export const BoardTest: React.FC<BoardTestProps> = (props) => {
       const A = center(P.tileOf[i]), B = center(P.tileOf[i + 1]);
       cx = A.x + (B.x - A.x) * p; cy = A.y + (B.y - A.y) * p;
       const dip = Math.sin(Math.PI * p);
-      s = base * (1 - 0.62 * dip);
-      blur = dip * 5;
+      s = base * (1 - (look === 'canvas' ? 0.12 : 0.62) * dip);
+      blur = dip * (look === 'canvas' ? 3 : 5);
       break;
     }
     if (i === last && frame >= b) {
@@ -148,6 +169,15 @@ export const BoardTest: React.FC<BoardTestProps> = (props) => {
       }
     }
     const {x, y, rot} = P.pos[k];
+    if (look === 'canvas') {
+      const feather = 'linear-gradient(to right, transparent, #000 9%, #000 91%, transparent), linear-gradient(to bottom, transparent, #000 12%, #000 88%, transparent)';
+      return (
+        <div key={k} style={{position: 'absolute', left: x, top: y, width: TW, height: TH, overflow: 'hidden',
+          maskImage: feather, WebkitMaskImage: feather, maskComposite: 'intersect', WebkitMaskComposite: 'source-in'}}>
+          <BackdropOff.Provider value>{content}</BackdropOff.Provider>
+        </div>
+      );
+    }
     const frameStyle: React.CSSProperties = look === 'cork'
       ? {background: '#f4efe6', padding: 22, boxShadow: '18px 26px 40px rgba(0,0,0,.55)'}
       : {borderRadius: 22, outline: `3px solid ${C.cobalt}`, boxShadow: `0 0 60px ${C.cobalt}66`};
@@ -189,6 +219,10 @@ export const BoardTest: React.FC<BoardTestProps> = (props) => {
         {tiles}
         {string}
       </div>
+      {look === 'canvas' && (
+        <AbsoluteFill style={{pointerEvents: 'none', background: `radial-gradient(ellipse 50% 45% at ${50 + Math.sin(frame / 90) * 6}% ${50 + Math.cos(frame / 110) * 5}%, rgba(11,75,212,.35), transparent 70%)`, mixBlendMode: 'screen',
+          opacity: interpolate(frame, [P.end, P.end + OVERVIEW / 2], [1, 0], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'})}} />
+      )}
       {/* voice + subtitles stay on the screen, not on the board */}
       {P.scenes.map((sc, i) => {
         const offs = lineOffsets(sc);

@@ -53,9 +53,9 @@ export const Root: React.FC = () => (
               const s = props.manifest.scenes.find((x) => x.id === props.beat) ?? props.manifest.scenes[0];
               return {durationInFrames: s ? sceneFrames(s, props.manifest.fps) : 30};
             }} />
-          {(['grid-beat', 'cork-beat', 'cork-chapter'] as const).map((v) => (
+          {(['grid-beat', 'cork-beat', 'cork-chapter', 'canvas-beat'] as const).map((v) => (
             <Composition key={v} id={`${ids.main}-Board-${v}`} component={BoardTest} fps={30} width={1920} height={1080} durationInFrames={300}
-              defaultProps={{manifest: ep.manifest, beats: ep.manifest.scenes.slice(5, 13).map((x) => x.id), look: v.startsWith('grid') ? 'grid' : 'cork', dash: v.endsWith('chapter') ? 'chapter' : 'beat', capSec: 5} satisfies BoardTestProps}
+              defaultProps={{manifest: ep.manifest, beats: ep.manifest.scenes.slice(5, 13).map((x) => x.id), look: v.startsWith('grid') ? 'grid' : v.startsWith('canvas') ? 'canvas' : 'cork', dash: v.endsWith('chapter') ? 'chapter' : 'beat', capSec: 5} satisfies BoardTestProps}
               calculateMetadata={({props}) => ({durationInFrames: boardPlan(props, props.manifest.fps).total})} />
           ))}
           {ep.shorts?.shorts.map((sd) => (
