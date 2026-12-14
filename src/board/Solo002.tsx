@@ -1,7 +1,7 @@
 // Standalone Short 002 — «مرض بينتقل من الشاشة» · vertical endless board (skills: mahmoud-board, mahmoud-short-standalone)
 // Respectful tone: about the power of the screen, not mocking Tourette syndrome. The YouTuber is drawn, never shown or named.
 import React from 'react';
-import {AbsoluteFill, Audio, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Audio, Img, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
 import {C, F} from '../brand';
 import {Subtitles} from '../components/Subtitles';
 import type {Manifest} from '../lib/manifest';
@@ -125,7 +125,12 @@ export const Solo002: React.FC<{manifest: Manifest}> = ({manifest}) => {
         <Write at={k(5, 0.6)} x={1050} y={4400} text="Mass Social Media-Induced Illness" size={40} font={F.en} weight={800} color={C.mist} ltr />
 
         {/* 7 · TikTok: 6 billion views */}
-        <Pop at={L[6].at + 6} x={1420} y={4730} from="scale">
+        <Pop at={L[6].at + 2} x={1190} y={4730} from="scale" rot={-6}>
+          <div style={{width: 150, height: 150, borderRadius: 34, background: C.paper, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 20px 40px rgba(0,0,0,.45)'}}>
+            <Img src={staticFile('thumbs/logo_tiktok.png')} style={{width: 132, height: 132}} />
+          </div>
+        </Pop>
+        <Pop at={L[6].at + 8} x={1490} y={4730} from="scale">
           <div style={{fontFamily: F.ar, fontWeight: 900, fontSize: 60, color: C.paper, background: C.navy, border: `4px solid ${C.cobalt}`, borderRadius: 50, padding: '6px 40px'}}>#توريت</div>
         </Pop>
         <Pop at={k(6, 0.3)} x={1420} y={4900}>
