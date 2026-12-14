@@ -1,6 +1,6 @@
 # Standalone Short 001 — ليش كل إشي بينتهي بـ 99؟
 
-File: `out/solo/solo-001-price99/short.mp4` · Cover: `cover.jpg` (= frame 0; upload from the YouTube mobile app)
+File: `out/solo/solo-001-price99/short.mp4` · Cover: `thumbnail.jpg` (custom cover, upload from the YouTube mobile app) — or `cover.jpg` (= frame 0)
 Post on an empty day (Dec 19).
 
 ## Title

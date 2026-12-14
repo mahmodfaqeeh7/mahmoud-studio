@@ -1,6 +1,6 @@
 # Standalone Short 002 — مرض بينتقل من الشاشة
 
-File: `out/solo/solo-002-screen-illness/short.mp4` · Cover: `cover.jpg` (= frame 0; upload from the YouTube mobile app)
+File: `out/solo/solo-002-screen-illness/short.mp4` · Cover: `thumbnail.jpg` (custom cover, upload from the YouTube mobile app) — or `cover.jpg` (= frame 0)
 Post on an empty day (Dec 21).
 
 ## Title
