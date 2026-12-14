@@ -38,6 +38,7 @@ If no row fits, use `find-skills` to look for one (review it before installing; 
 | Cutting, converting, compressing, extracting audio, splicing renders | `ffmpeg` |
 | Writing / rewriting / reviewing any episode or Short script | **`mahmoud-script`** (our own skill: voice, Jordanian forms, TTS rules, structure, checklist) + `claude-youtube` hook/script sub-skills for options |
 | Board segments: "endless board" / director-way animation, planning or building board runs | **`mahmoud-board`** (+ `remotion-best-practices`) |
+| Standalone Shorts (not cut from an episode), Shorts for empty calendar days | **`mahmoud-short-standalone`** (+ `mahmoud-board`, `mahmoud-script`) |
 | Thumbnails (design, A/B sets, review) | **`mahmoud-thumbnail`** (one-giant-word style + cinematic style) |
 | Episode ideas, research angles, hooks, scripts, titles, descriptions, tags, SEO, thumbnails, Shorts, analytics, channel audit, content calendar | `claude-youtube` (pick the sub-skill in `sub-skills/`: ideate, hook, script, metadata, seo, thumbnail, shorts, analyze, audit, calendar, strategy…) |
 | Looking for a capability we don't have | `find-skills` |

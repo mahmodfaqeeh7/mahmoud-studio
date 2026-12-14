@@ -11,4 +11,4 @@ export function pickEpisode(argv = process.argv) {
 }
 
 // Per-episode output folder: out/ep<N> (e.g. out/ep3). Everything a run makes for that episode goes under it.
-export const epOut = (ep) => `out/ep${Number(ep.id.match(/episode-(\d+)/)?.[1] ?? 0)}`;
+export const epOut = (ep) => ep.id.startsWith('solo-') ? `out/solo/${ep.id}` : `out/ep${Number(ep.id.match(/episode-(\d+)/)?.[1] ?? 0)}`;

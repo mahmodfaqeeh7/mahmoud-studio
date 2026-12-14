@@ -17,6 +17,10 @@
   "outputFormat": "mp3_44100_128",
   "generatePerScene": false,
   "pronunciation": {
+    "9.99": "تسعة وتسعة وتسعين",
+    "ولا 10؟": "ولا عشرة؟",
+    "لـ 9…": "لتسعة…",
+    "Left-Digit Bias": "ليفت ديجيت بايَس",
     "الـ infinite scroll": "الإنفِنِت سكرول",
     "infinite scroll": "إنفِنِت سكرول",
     "الـ Shorts": "الشورتس",

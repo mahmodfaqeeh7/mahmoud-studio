@@ -13,6 +13,7 @@ import {ThumbnailWord, ThumbnailWordProps} from './ThumbnailWord';
 import {shortFrames, ShortVideo} from './shorts/ShortVideo';
 import {BoardTest, BoardTestProps, boardPlan} from './BoardTest';
 import {BoardDemo, BOARD_DEMO_FRAMES} from './board/BoardDemo';
+import {Solo001, SOLO001, soloTimeline} from './board/Solo001';
 
 loadBrandFonts();
 
@@ -30,6 +31,10 @@ export const Root: React.FC = () => (
       <Composition id="Outro" component={Outro} durationInFrames={OUTRO_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="LowerThird" component={LowerThird} durationInFrames={150} fps={30} width={1920} height={1080}
         defaultProps={{title: 'كيف تم بيع الوهم؟ قصة ثيرانوس', badge: 'الحلقة ١'} satisfies LowerThirdProps} />
+      <Folder name="Solo">
+        <Composition id="Solo001" component={Solo001} fps={30} width={1080} height={1920} durationInFrames={300} defaultProps={{manifest: SOLO001}}
+          calculateMetadata={({props}) => ({durationInFrames: soloTimeline(props.manifest).totalFrames})} />
+      </Folder>
       <Composition id="BoardDemo" component={BoardDemo} durationInFrames={BOARD_DEMO_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="SceneGallery" component={SceneGallery} durationInFrames={720} fps={30} width={1920} height={1080} />
       <Composition id="Thumbnail" component={Thumbnail} durationInFrames={1} fps={30} width={1280} height={720}

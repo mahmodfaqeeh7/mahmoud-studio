@@ -27,6 +27,7 @@
     "exports": "node scripts/exports.mjs",
     "voice:shorts": "node --env-file=.env scripts/voice-shorts.mjs",
     "shorts": "node scripts/shorts.mjs",
+    "solo": "node scripts/solo.mjs",
     "transcribe": "node --env-file=.env scripts/transcribe.mjs",
     "credits": "node --env-file=.env scripts/credits.mjs",
     "script:load": "node scripts/script-to-manifest.mjs",

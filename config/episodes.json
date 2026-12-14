@@ -18,6 +18,13 @@
       "comp": "E003",
       "out": "out/episode-003.mp4",
       "title": "مين سرق تركيزك؟"
+    },
+    {
+      "id": "solo-001-price99",
+      "comp": "Solo001",
+      "out": "out/solo/solo-001-price99.mp4",
+      "title": "ليش كل إشي بينتهي بـ 99؟",
+      "solo": true
     }
   ]
 }

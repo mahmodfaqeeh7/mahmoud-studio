@@ -1,0 +1,130 @@
+{
+  "id": "solo-001-price99",
+  "title": "ليش كل إشي بينتهي بـ 99؟",
+  "status": "script",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "M01",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "lines": [
+        {
+          "id": "c0-1",
+          "text": "9.99… ولا 10؟ دماغك قرّر قبل ما تفكّر."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M02",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "lines": [
+        {
+          "id": "c0-2",
+          "text": "الدماغ بيقرا السعر من أول رقم… وبيوقف عنده."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M03",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "lines": [
+        {
+          "id": "c0-3",
+          "text": "فـ 9.99 بتنحفظ: «تسعة وشوية»… مش عشرة."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M04",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "lines": [
+        {
+          "id": "c1-1",
+          "text": "هاد اسمه «تحيّز الرقم الأول»… أو بالإنجليزي: Left-Digit Bias."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M05",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "lines": [
+        {
+          "id": "c1-2",
+          "text": "وبتجربة حقيقية على كتالوج ملابس، بس تغيير آخر رقم لـ 9… رفع المبيعات بالتجارب الثلاث كلها."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M06",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "lines": [
+        {
+          "id": "c2-1",
+          "text": "والمضحك؟ إحنا بنقرا عربي من اليمين… بس الأرقام بنقراها من الشمال."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M07",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "lines": [
+        {
+          "id": "c2-2",
+          "text": "يعني الخدعة شغّالة علينا كمان."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M08",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "lines": [
+        {
+          "id": "c2-3",
+          "text": "فالمرة الجاية لما تشوف 9.99… اقراها: عشرة."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    }
+  ]
+}
