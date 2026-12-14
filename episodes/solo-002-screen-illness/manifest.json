@@ -1,0 +1,154 @@
+{
+  "id": "solo-002-screen-illness",
+  "title": "مرض بينتقل من الشاشة",
+  "status": "script",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "M01",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-1",
+          "text": "مراهقين بألمانيا… صارت عندهم نفس الحركات، ونفس الكلمات. وما حدا فيهم شاف التاني."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M02",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-2",
+          "text": "الإشي الوحيد المشترك بينهم: قناة يوتيوب."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M03",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-3",
+          "text": "صاحبها يوتيوبر عنده متلازمة توريت، وفيديوهات قناته كانت من أشهر المحتوى بألمانيا."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M04",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c1-1",
+          "text": "الأطباء بجامعة هانوفر فحصوا المرضى… وكلهم كانوا يتفرجوا على فيديوهات هاليوتيوبر قبل ما تبلّش الأعراض."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M05",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c1-2",
+          "text": "بس اللي عندهم ما كان توريت… كانت حركات شبه توريت، الدماغ نسخها من الشاشة."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M06",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c1-3",
+          "text": "وسمّوها: «المرض الجماعي المنقول عبر السوشيال ميديا»… أو بالإنجليزي: Mass Social Media-Induced Illness."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M07",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c2-1",
+          "text": "وبعدها؟ تيك توك. هاشتاغ التوريت وصل لأكتر من ستة مليار مشاهدة."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M08",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c2-2",
+          "text": "وبعيادات بكذا دولة، نسبة هالحالات طلعت من خمسة بالمية… لخمسة وتلاتين."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M09",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c2-3",
+          "text": "حسب الباحثين، أول مرض بينتقل… بس من الشاشة."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    }
+  ]
+}

@@ -14,6 +14,7 @@ import {shortFrames, ShortVideo} from './shorts/ShortVideo';
 import {BoardTest, BoardTestProps, boardPlan} from './BoardTest';
 import {BoardDemo, BOARD_DEMO_FRAMES} from './board/BoardDemo';
 import {Solo001, SOLO001, soloTimeline} from './board/Solo001';
+import {Solo002, SOLO002} from './board/Solo002';
 
 loadBrandFonts();
 
@@ -33,6 +34,8 @@ export const Root: React.FC = () => (
         defaultProps={{title: 'كيف تم بيع الوهم؟ قصة ثيرانوس', badge: 'الحلقة ١'} satisfies LowerThirdProps} />
       <Folder name="Solo">
         <Composition id="Solo001" component={Solo001} fps={30} width={1080} height={1920} durationInFrames={300} defaultProps={{manifest: SOLO001}}
+          calculateMetadata={({props}) => ({durationInFrames: soloTimeline(props.manifest).totalFrames})} />
+        <Composition id="Solo002" component={Solo002} fps={30} width={1080} height={1920} durationInFrames={300} defaultProps={{manifest: SOLO002}}
           calculateMetadata={({props}) => ({durationInFrames: soloTimeline(props.manifest).totalFrames})} />
       </Folder>
       <Composition id="BoardDemo" component={BoardDemo} durationInFrames={BOARD_DEMO_FRAMES} fps={30} width={1920} height={1080} />
