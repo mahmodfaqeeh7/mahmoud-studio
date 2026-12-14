@@ -39,6 +39,11 @@ const Avatar: React.FC<{size?: number}> = ({size = 300}) => (
   </svg>
 );
 
+/** the YouTuber's profile picture (provided by Mahmoud; kept out of git) */
+const Pfp: React.FC<{size: number}> = ({size}) => (
+  <Img src={staticFile('thumbs/yt_tourette_pfp.png')} style={{width: size, height: size, borderRadius: '50%', boxShadow: `0 0 0 8px ${C.night}, 0 0 0 14px ${C.cobalt}`}} />
+);
+
 export const Solo002: React.FC<{manifest: Manifest}> = ({manifest}) => {
   const f = useCurrentFrame();
   const {lines, totalFrames} = soloTimeline(manifest);
@@ -51,10 +56,10 @@ export const Solo002: React.FC<{manifest: Manifest}> = ({manifest}) => {
     {at: L[1].at, x: 1000, y: 1650},                 // down ~36%
     {at: L[2].at, x: 1400, y: 2280},                 // right-down
     {at: L[3].at, x: 1050, y: 2930},                 // left-down
-    {at: L[4].at, x: 1450, y: 3580},                 // right-down
-    {at: L[5].at, x: 1050, y: 4230},                 // left-down
-    {at: L[6].at, x: 1420, y: 4880},                 // right-down
-    {at: L[7].at, x: 1050, y: 5500},                 // left-down
+    {at: L[4].at, x: 1450, y: 3600},                 // right-down
+    {at: L[5].at, x: 1050, y: 4420},                 // left-down
+    {at: L[6].at, x: 1420, y: 5000},                 // right-down
+    {at: L[7].at, x: 1050, y: 5620},                 // left-down
     {at: L[8].at, x: 1000, y: 960, s: 1, move: 36},  // fly back to the start (loop)
   ];
   const cam = camAt(f, stops);
@@ -89,7 +94,7 @@ export const Solo002: React.FC<{manifest: Manifest}> = ({manifest}) => {
 
         {/* 3 · the YouTuber (drawn, not named) */}
         <Arrow at={L[2].at} from={[1270, 1830]} to={[1330, 2050]} bend={-50} />
-        <Pop at={L[2].at + 4} x={1400} y={2210} from="scale"><Avatar /></Pop>
+        <Pop at={L[2].at + 4} x={1400} y={2210} from="scale"><Pfp size={300} /></Pop>
         <Write at={k(2, 0.25)} x={1400} y={2420} text="يوتيوبر عنده متلازمة توريت" size={58} />
         <Write at={k(2, 0.62)} x={1400} y={2520} text="+٢ مليون مشترك" size={48} color={C.mist} weight={700} />
 
@@ -110,36 +115,42 @@ export const Solo002: React.FC<{manifest: Manifest}> = ({manifest}) => {
           </div>
         </Pop>
 
-        {/* 5 · not Tourette: a copy */}
-        <Pop at={L[4].at + 3} x={1270} y={3520} from="scale"><Avatar size={220} /></Pop>
-        <Write at={L[4].at + 8} x={1270} y={3670} text="الأصل" size={44} color={C.mist} weight={700} />
-        <Write at={k(4, 0.3)} x={1450} y={3520} text="=" size={110} font={F.en} weight={800} ltr />
-        <Pop at={k(4, 0.35)} x={1630} y={3510} from="scale"><Head hair="#5a3a22" size={190} tilt={jerk(f)} /></Pop>
-        <Write at={k(4, 0.4)} x={1630} y={3670} text="النسخة" size={44} color={C.mist} weight={700} />
-        <Stamp at={k(4, 0.7)} x={1450} y={3790} text="من الشاشة" size={84} rot={-7} out={L[5].at + 6} />
+        {/* 5 · not Tourette: a copy (+ a similar US case on TV, 2012 — faces blurred) */}
+        <Pop at={L[4].at + 3} x={1450} y={3330} rot={-2}>
+          <div style={{width: 560, padding: 10, background: C.paper, borderRadius: 14, boxShadow: '0 30px 60px rgba(0,0,0,.5)'}}>
+            <Img src={staticFile('thumbs/news_leroy_blur.jpg')} style={{width: 540, height: 405, display: 'block', borderRadius: 6}} />
+          </div>
+        </Pop>
+        <Write at={L[4].at + 10} x={1450} y={3575} text="حالة مشابهة · أمريكا 2012" size={36} color={C.mist} weight={700} />
+        <Pop at={k(4, 0.5)} x={1270} y={3770} from="scale"><Pfp size={200} /></Pop>
+        <Write at={k(4, 0.52)} x={1270} y={3910} text="الأصل" size={44} color={C.mist} weight={700} />
+        <Write at={k(4, 0.56)} x={1450} y={3770} text="=" size={110} font={F.en} weight={800} ltr />
+        <Pop at={k(4, 0.6)} x={1630} y={3760} from="scale"><Head hair="#5a3a22" size={180} tilt={jerk(f)} /></Pop>
+        <Write at={k(4, 0.62)} x={1630} y={3910} text="النسخة" size={44} color={C.mist} weight={700} />
+        <Stamp at={k(4, 0.82)} x={1450} y={4015} text="من الشاشة" size={80} rot={-7} out={L[5].at + 6} />
 
         {/* 6 · the name, Arabic + English */}
-        <Arrow at={L[5].at} from={[1380, 3900]} to={[1200, 4060]} bend={40} />
-        <Write at={L[5].at + 6} x={1050} y={4170} text="المرض الجماعي" size={100} hi="الجماعي" />
-        <Write at={L[5].at + 14} x={1050} y={4290} text="المنقول عبر السوشيال ميديا" size={64} />
-        <Write at={k(5, 0.6)} x={1050} y={4400} text="Mass Social Media-Induced Illness" size={40} font={F.en} weight={800} color={C.mist} ltr />
+        <Arrow at={L[5].at} from={[1380, 4100]} to={[1200, 4250]} bend={40} />
+        <Write at={L[5].at + 6} x={1050} y={4340} text="المرض الجماعي" size={100} hi="الجماعي" />
+        <Write at={L[5].at + 14} x={1050} y={4460} text="المنقول عبر السوشيال ميديا" size={64} />
+        <Write at={k(5, 0.6)} x={1050} y={4570} text="Mass Social Media-Induced Illness" size={40} font={F.en} weight={800} color={C.mist} ltr />
 
         {/* 7 · TikTok: 6 billion views */}
-        <Pop at={L[6].at + 2} x={1190} y={4730} from="scale" rot={-6}>
+        <Pop at={L[6].at + 2} x={1190} y={4850} from="scale" rot={-6}>
           <div style={{width: 150, height: 150, borderRadius: 34, background: C.paper, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 20px 40px rgba(0,0,0,.45)'}}>
             <Img src={staticFile('thumbs/logo_tiktok.png')} style={{width: 132, height: 132}} />
           </div>
         </Pop>
-        <Pop at={L[6].at + 8} x={1490} y={4730} from="scale">
+        <Pop at={L[6].at + 8} x={1490} y={4850} from="scale">
           <div style={{fontFamily: F.ar, fontWeight: 900, fontSize: 60, color: C.paper, background: C.navy, border: `4px solid ${C.cobalt}`, borderRadius: 50, padding: '6px 40px'}}>#توريت</div>
         </Pop>
-        <Pop at={k(6, 0.3)} x={1420} y={4900}>
+        <Pop at={k(6, 0.3)} x={1420} y={5020}>
           <div style={{fontFamily: F.en, fontWeight: 800, fontSize: 210, color: C.orange, direction: 'ltr', lineHeight: 1}}>+{counter}B</div>
         </Pop>
-        <Write at={k(6, 0.55)} x={1420} y={5050} text="مشاهدة على تيك توك" size={56} />
+        <Write at={k(6, 0.55)} x={1420} y={5170} text="مشاهدة على تيك توك" size={56} />
 
         {/* 8 · clinics: 5% → 35% */}
-        <Arrow at={L[7].at} from={[1300, 5110]} to={[1150, 5290]} bend={-40} />
+        <Arrow at={L[7].at} from={[1580, 5240]} to={[1330, 5470]} bend={-40} />
         {[{l: 'قبل', v: 5, x: 900}, {l: 'بعد', v: 35, x: 1200}].map((b, i) => {
           const p = i === 0 ? ease(Math.min(1, Math.max(0, (f - k(7, 0.3)) / 16))) : bar;
           const h = b.v * 11 * p;
@@ -147,15 +158,15 @@ export const Solo002: React.FC<{manifest: Manifest}> = ({manifest}) => {
             <React.Fragment key={b.l}>
               {(i === 0 ? f >= k(7, 0.3) : f >= k(7, 0.55)) && (
                 <>
-                  <div style={{position: 'absolute', left: b.x - 75, top: 5760 - h, width: 150, height: h, borderRadius: 14, background: i ? C.orange : C.cobalt}} />
-                  <div style={{position: 'absolute', left: b.x - 120, top: 5760 - h - 100, width: 240, textAlign: 'center', fontFamily: F.en, fontWeight: 800, fontSize: 70, color: i ? C.orange : C.paper}}>{Math.round(b.v * p)}%</div>
-                  <div style={{position: 'absolute', left: b.x - 120, top: 5780, width: 240, textAlign: 'center', fontFamily: F.ar, fontWeight: 900, fontSize: 50, color: C.mist}}>{b.l}</div>
+                  <div style={{position: 'absolute', left: b.x - 75, top: 5880 - h, width: 150, height: h, borderRadius: 14, background: i ? C.orange : C.cobalt}} />
+                  <div style={{position: 'absolute', left: b.x - 120, top: 5880 - h - 100, width: 240, textAlign: 'center', fontFamily: F.en, fontWeight: 800, fontSize: 70, color: i ? C.orange : C.paper}}>{Math.round(b.v * p)}%</div>
+                  <div style={{position: 'absolute', left: b.x - 120, top: 5900, width: 240, textAlign: 'center', fontFamily: F.ar, fontWeight: 900, fontSize: 50, color: C.mist}}>{b.l}</div>
                 </>
               )}
             </React.Fragment>
           );
         })}
-        <Write at={k(7, 0.15)} x={1050} y={5250} text="الحالات بالعيادات" size={56} />
+        <Write at={k(7, 0.15)} x={1050} y={5370} text="الحالات بالعيادات" size={56} />
 
         {/* 9 · back to the start: "only from the screen" (fades so the last frame = the first) */}
         <Stamp at={k(8, 0.6)} x={1000} y={930} text="بس من الشاشة" size={96} rot={-8} out={END - 12} />
