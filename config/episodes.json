@@ -25,6 +25,13 @@
       "out": "out/solo/solo-001-price99.mp4",
       "title": "ليش كل إشي بينتهي بـ 99؟",
       "solo": true
+    },
+    {
+      "id": "solo-002-screen-illness",
+      "comp": "Solo002",
+      "out": "out/solo/solo-002-screen-illness.mp4",
+      "title": "مرض بينتقل من الشاشة",
+      "solo": true
     }
   ]
 }
