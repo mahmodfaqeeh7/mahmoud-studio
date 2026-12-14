@@ -21,7 +21,7 @@ export type ThumbnailWordProps = {
   subjectY?: number;          // bottom offset px
   wordY?: number;             // move the word up (−) / down (+), px
   wordX?: number;             // move the word left (−) / right (+), px
-  texts?: {text: string; x: number; y: number; size: number; color?: string; shadow?: string; rotate?: number}[];  // extra words placed by centre (px), in front
+  texts?: {text: string; x: number; y: number; size: number; color?: string; shadow?: string; rotate?: number; font?: string}[];  // extra words placed by centre (px), in front
   stickers?: {src: string; x: number; y: number; size: number; rotate?: number}[];  // logos/objects placed by centre (px), in front
   host?: {src: string; height?: number; side?: 'left' | 'right'; flip?: boolean};  // the channel host as a second figure
 };
@@ -49,7 +49,7 @@ export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg 
           filter: `grayscale(1) contrast(1.5) drop-shadow(0 0 3px ${bg === 'paper' ? '#fff' : '#000'}) drop-shadow(0 12px 20px rgba(0,0,0,.5))`}} />
       )}
       {texts.map((t) => (
-        <div key={t.text + t.x} style={{position: 'absolute', left: t.x, top: t.y, transform: `translate(-50%, -50%) rotate(${t.rotate ?? 0}deg)`, direction: 'rtl', fontFamily: 'Lalezar',
+        <div key={t.text + t.x} style={{position: 'absolute', left: t.x, top: t.y, transform: `translate(-50%, -50%) rotate(${t.rotate ?? 0}deg)`, direction: t.font ? 'ltr' : 'rtl', fontFamily: t.font ?? 'Lalezar', fontWeight: t.font ? 800 : undefined,
           fontSize: t.size, lineHeight: 1.1, whiteSpace: 'nowrap', color: t.color ?? word, textShadow: `${Math.round(t.size / 22)}px ${Math.round(t.size / 22)}px 0 ${t.shadow ?? shadow}`}}>{t.text}</div>
       ))}
       {stickers.map((st) => (
