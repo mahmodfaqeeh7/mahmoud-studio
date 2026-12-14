@@ -14,13 +14,80 @@
       "lines": [
         {
           "id": "c0-1",
-          "text": "9.99… ولا 10؟ دماغك قرّر قبل ما تفكّر."
+          "text": "9.99… ولا 10؟ دماغك قرّر قبل ما تفكّر.",
+          "audio": {
+            "file": "episodes/solo-001-price99/audio/c0-1_v1.mp3",
+            "durationMs": 4804
+          },
+          "words": [
+            {
+              "text": "تسعة",
+              "startMs": 269,
+              "endMs": 549
+            },
+            {
+              "text": "وتسعة",
+              "startMs": 629,
+              "endMs": 949
+            },
+            {
+              "text": "وتسعين…",
+              "startMs": 1069,
+              "endMs": 2069
+            },
+            {
+              "text": "ولا",
+              "startMs": 2189,
+              "endMs": 2309
+            },
+            {
+              "text": "عشرة؟",
+              "startMs": 2389,
+              "endMs": 3029
+            },
+            {
+              "text": "دماغك",
+              "startMs": 3109,
+              "endMs": 3509
+            },
+            {
+              "text": "قرّر",
+              "startMs": 3589,
+              "endMs": 3829
+            },
+            {
+              "text": "قبل",
+              "startMs": 3949,
+              "endMs": 4069
+            },
+            {
+              "text": "ما",
+              "startMs": 4109,
+              "endMs": 4149
+            },
+            {
+              "text": "تفكّر",
+              "startMs": 4309,
+              "endMs": 4629
+            }
+          ],
+          "spoken": "تسعة وتسعة وتسعين… ولا عشرة؟ دماغك قرّر قبل ما تفكّر."
         }
       ],
       "visual": {
         "type": "board"
       },
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T18:03:56.986Z",
+          "what": "voice-chapter",
+          "line": "c0-1",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c0_1"
+        }
+      ]
     },
     {
       "id": "M02",
@@ -30,13 +97,70 @@
       "lines": [
         {
           "id": "c0-2",
-          "text": "الدماغ بيقرا السعر من أول رقم… وبيوقف عنده."
+          "text": "الدماغ بيقرا السعر من أول رقم… وبيوقف عنده.",
+          "audio": {
+            "file": "episodes/solo-001-price99/audio/c0-2_v1.mp3",
+            "durationMs": 3122
+          },
+          "words": [
+            {
+              "text": "الدماغ",
+              "startMs": 146,
+              "endMs": 546
+            },
+            {
+              "text": "بيقرا",
+              "startMs": 666,
+              "endMs": 866
+            },
+            {
+              "text": "السعر",
+              "startMs": 906,
+              "endMs": 1186
+            },
+            {
+              "text": "من",
+              "startMs": 1266,
+              "endMs": 1426
+            },
+            {
+              "text": "أول",
+              "startMs": 1466,
+              "endMs": 1666
+            },
+            {
+              "text": "رقم…",
+              "startMs": 1746,
+              "endMs": 2226
+            },
+            {
+              "text": "وبيوقف",
+              "startMs": 2266,
+              "endMs": 2706
+            },
+            {
+              "text": "عنده",
+              "startMs": 2786,
+              "endMs": 3026
+            }
+          ],
+          "spoken": "الدماغ بيقرا السعر من أول رقم… وبيوقف عنده."
         }
       ],
       "visual": {
         "type": "board"
       },
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T18:03:57.096Z",
+          "what": "voice-chapter",
+          "line": "c0-2",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c0_1"
+        }
+      ]
     },
     {
       "id": "M03",
@@ -46,13 +170,75 @@
       "lines": [
         {
           "id": "c0-3",
-          "text": "فـ 9.99 بتنحفظ: «تسعة وشوية»… مش عشرة."
+          "text": "فـ 9.99 بتنحفظ: «تسعة وشوية»… مش عشرة.",
+          "audio": {
+            "file": "episodes/solo-001-price99/audio/c0-3_v1.mp3",
+            "durationMs": 4303
+          },
+          "words": [
+            {
+              "text": "فـ",
+              "startMs": 263,
+              "endMs": 383
+            },
+            {
+              "text": "تسعة",
+              "startMs": 463,
+              "endMs": 703
+            },
+            {
+              "text": "وتسعة",
+              "startMs": 783,
+              "endMs": 1023
+            },
+            {
+              "text": "وتسعين",
+              "startMs": 1143,
+              "endMs": 1423
+            },
+            {
+              "text": "بتنحفظ:",
+              "startMs": 1503,
+              "endMs": 2383
+            },
+            {
+              "text": "«تسعة",
+              "startMs": 2463,
+              "endMs": 2703
+            },
+            {
+              "text": "وشوية»…",
+              "startMs": 2783,
+              "endMs": 3583
+            },
+            {
+              "text": "مش",
+              "startMs": 3663,
+              "endMs": 3743
+            },
+            {
+              "text": "عشرة",
+              "startMs": 3823,
+              "endMs": 4183
+            }
+          ],
+          "spoken": "فـ تسعة وتسعة وتسعين بتنحفظ: «تسعة وشوية»… مش عشرة."
         }
       ],
       "visual": {
         "type": "board"
       },
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T18:03:57.208Z",
+          "what": "voice-chapter",
+          "line": "c0-3",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c0_1"
+        }
+      ]
     },
     {
       "id": "M04",
@@ -62,13 +248,80 @@
       "lines": [
         {
           "id": "c1-1",
-          "text": "هاد اسمه «تحيّز الرقم الأول»… أو بالإنجليزي: Left-Digit Bias."
+          "text": "هاد اسمه «تحيّز الرقم الأول»… أو بالإنجليزي: Left-Digit Bias.",
+          "audio": {
+            "file": "episodes/solo-001-price99/audio/c1-1_v1.mp3",
+            "durationMs": 4945
+          },
+          "words": [
+            {
+              "text": "هاد",
+              "startMs": 191,
+              "endMs": 351
+            },
+            {
+              "text": "اسمه",
+              "startMs": 431,
+              "endMs": 831
+            },
+            {
+              "text": "«تحيّز",
+              "startMs": 911,
+              "endMs": 1391
+            },
+            {
+              "text": "الرقم",
+              "startMs": 1431,
+              "endMs": 1711
+            },
+            {
+              "text": "الأول»…",
+              "startMs": 1791,
+              "endMs": 2511
+            },
+            {
+              "text": "أو",
+              "startMs": 2538,
+              "endMs": 2591
+            },
+            {
+              "text": "بالإنجليزي:",
+              "startMs": 2671,
+              "endMs": 3471
+            },
+            {
+              "text": "ليفت",
+              "startMs": 3551,
+              "endMs": 3791
+            },
+            {
+              "text": "ديجيت",
+              "startMs": 3951,
+              "endMs": 4191
+            },
+            {
+              "text": "بايَس",
+              "startMs": 4271,
+              "endMs": 4751
+            }
+          ],
+          "spoken": "هاد اسمه «تحيّز الرقم الأول»… أو بالإنجليزي: ليفت ديجيت بايَس."
         }
       ],
       "visual": {
         "type": "board"
       },
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T18:04:03.401Z",
+          "what": "voice-chapter",
+          "line": "c1-1",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c1_1"
+        }
+      ]
     },
     {
       "id": "M05",
@@ -78,13 +331,105 @@
       "lines": [
         {
           "id": "c1-2",
-          "text": "وبتجربة حقيقية على كتالوج ملابس، بس تغيير آخر رقم لـ 9… رفع المبيعات بالتجارب الثلاث كلها."
+          "text": "وبتجربة حقيقية على كتالوج ملابس، بس تغيير آخر رقم لـ 9… رفع المبيعات بالتجارب الثلاث كلها.",
+          "audio": {
+            "file": "episodes/solo-001-price99/audio/c1-2_v1.mp3",
+            "durationMs": 6925
+          },
+          "words": [
+            {
+              "text": "وبتجربة",
+              "startMs": 165,
+              "endMs": 645
+            },
+            {
+              "text": "حقيقية",
+              "startMs": 685,
+              "endMs": 1165
+            },
+            {
+              "text": "على",
+              "startMs": 1245,
+              "endMs": 1405
+            },
+            {
+              "text": "كتالوج",
+              "startMs": 1485,
+              "endMs": 1805
+            },
+            {
+              "text": "ملابس،",
+              "startMs": 2085,
+              "endMs": 2525
+            },
+            {
+              "text": "بس",
+              "startMs": 2645,
+              "endMs": 2765
+            },
+            {
+              "text": "تغيير",
+              "startMs": 2965,
+              "endMs": 3165
+            },
+            {
+              "text": "آخر",
+              "startMs": 3245,
+              "endMs": 3565
+            },
+            {
+              "text": "رقم",
+              "startMs": 3605,
+              "endMs": 3805
+            },
+            {
+              "text": "لتسعة،",
+              "startMs": 3885,
+              "endMs": 4525
+            },
+            {
+              "text": "رفع",
+              "startMs": 4645,
+              "endMs": 4765
+            },
+            {
+              "text": "المبيعات",
+              "startMs": 4845,
+              "endMs": 5325
+            },
+            {
+              "text": "بالتجارب",
+              "startMs": 5405,
+              "endMs": 5885
+            },
+            {
+              "text": "الثلاث",
+              "startMs": 5965,
+              "endMs": 6285
+            },
+            {
+              "text": "كلها",
+              "startMs": 6365,
+              "endMs": 6685
+            }
+          ],
+          "spoken": "وبتجربة حقيقية على كتالوج ملابس، بس تغيير آخر رقم لتسعة، رفع المبيعات بالتجارب الثلاث كلها."
         }
       ],
       "visual": {
         "type": "board"
       },
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T18:04:03.523Z",
+          "what": "voice-chapter",
+          "line": "c1-2",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c1_1"
+        }
+      ]
     },
     {
       "id": "M06",
@@ -94,13 +439,85 @@
       "lines": [
         {
           "id": "c2-1",
-          "text": "والمضحك؟ إحنا بنقرا عربي من اليمين… بس الأرقام بنقراها من الشمال."
+          "text": "والمضحك؟ إحنا بنقرا عربي من اليمين… بس الأرقام بنقراها من الشمال.",
+          "audio": {
+            "file": "episodes/solo-001-price99/audio/c2-1_v1.mp3",
+            "durationMs": 4552
+          },
+          "words": [
+            {
+              "text": "والمضحك؟",
+              "startMs": 143,
+              "endMs": 983
+            },
+            {
+              "text": "إحنا",
+              "startMs": 1023,
+              "endMs": 1223
+            },
+            {
+              "text": "بنقرا",
+              "startMs": 1303,
+              "endMs": 1543
+            },
+            {
+              "text": "عربي",
+              "startMs": 1623,
+              "endMs": 1863
+            },
+            {
+              "text": "من",
+              "startMs": 1943,
+              "endMs": 2023
+            },
+            {
+              "text": "اليمين،",
+              "startMs": 2063,
+              "endMs": 2663
+            },
+            {
+              "text": "بس",
+              "startMs": 2743,
+              "endMs": 2823
+            },
+            {
+              "text": "الأرقام",
+              "startMs": 2903,
+              "endMs": 3383
+            },
+            {
+              "text": "بنقراها",
+              "startMs": 3463,
+              "endMs": 3863
+            },
+            {
+              "text": "من",
+              "startMs": 3943,
+              "endMs": 4023
+            },
+            {
+              "text": "الشمال",
+              "startMs": 4050,
+              "endMs": 4423
+            }
+          ],
+          "spoken": "والمضحك؟ إحنا بنقرا عربي من اليمين، بس الأرقام بنقراها من الشمال."
         }
       ],
       "visual": {
         "type": "board"
       },
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T18:04:09.505Z",
+          "what": "voice-chapter",
+          "line": "c2-1",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c2_1"
+        }
+      ]
     },
     {
       "id": "M07",
@@ -110,13 +527,55 @@
       "lines": [
         {
           "id": "c2-2",
-          "text": "يعني الخدعة شغّالة علينا كمان."
+          "text": "يعني الخدعة شغّالة علينا كمان.",
+          "audio": {
+            "file": "episodes/solo-001-price99/audio/c2-2_v1.mp3",
+            "durationMs": 1991
+          },
+          "words": [
+            {
+              "text": "يعني",
+              "startMs": 151,
+              "endMs": 271
+            },
+            {
+              "text": "الخدعة",
+              "startMs": 351,
+              "endMs": 671
+            },
+            {
+              "text": "شغّالة",
+              "startMs": 751,
+              "endMs": 1151
+            },
+            {
+              "text": "علينا",
+              "startMs": 1191,
+              "endMs": 1471
+            },
+            {
+              "text": "كمان",
+              "startMs": 1551,
+              "endMs": 1871
+            }
+          ],
+          "spoken": "يعني الخدعة شغّالة علينا كمان."
         }
       ],
       "visual": {
         "type": "board"
       },
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T18:04:09.607Z",
+          "what": "voice-chapter",
+          "line": "c2-2",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c2_1"
+        }
+      ]
     },
     {
       "id": "M08",
@@ -126,13 +585,76 @@
       "lines": [
         {
           "id": "c2-3",
-          "text": "فالمرة الجاية لما تشوف 9.99… اقراها: عشرة."
+          "text": "فالمرة الجاية لما تشوف 9.99… اقراها: عشرة.",
+          "audio": {
+            "file": "episodes/solo-001-price99/audio/c2-3_v1.mp3",
+            "durationMs": 4659
+          },
+          "words": [
+            {
+              "text": "فالمرة",
+              "startMs": 199,
+              "endMs": 439
+            },
+            {
+              "text": "الجاية",
+              "startMs": 519,
+              "endMs": 839
+            },
+            {
+              "text": "لما",
+              "startMs": 919,
+              "endMs": 1079
+            },
+            {
+              "text": "تشوف",
+              "startMs": 1159,
+              "endMs": 1399
+            },
+            {
+              "text": "تسعة",
+              "startMs": 1519,
+              "endMs": 1799
+            },
+            {
+              "text": "وتسعة",
+              "startMs": 1879,
+              "endMs": 2119
+            },
+            {
+              "text": "وتسعين…",
+              "startMs": 2239,
+              "endMs": 3079
+            },
+            {
+              "text": "اقراها:",
+              "startMs": 3159,
+              "endMs": 3959
+            },
+            {
+              "text": "عشرة",
+              "startMs": 4039,
+              "endMs": 4359
+            }
+          ],
+          "spoken": "فالمرة الجاية لما تشوف تسعة وتسعة وتسعين… اقراها: عشرة."
         }
       ],
       "visual": {
         "type": "board"
       },
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-14T18:04:09.718Z",
+          "what": "voice-chapter",
+          "line": "c2-3",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c2_1"
+        }
+      ]
     }
-  ]
+  ],
+  "needsFullRender": true
 }
