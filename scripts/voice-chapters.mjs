@@ -172,7 +172,7 @@ for (const ch of want) {
       line.audio = {file: rel, durationMs: Math.round((to - from) * 1000)};
       line.words = words;
       line.spoken = spoken[j];
-      scene.history.push({at: new Date().toISOString(), what: 'voice-chapter', line: line.id, version: ver, preset: presetName, seed: SEED, take: `${ch}_${k + 1}`});
+      (scene.history ??= []).push({at: new Date().toISOString(), what: 'voice-chapter', line: line.id, version: ver, preset: presetName, seed: SEED, take: `${ch}_${k + 1}`});
       const edge = edgeLevels(`public/${rel}`);
       const warn = edge.head > -34 || edge.tail > -34 ? `  ⚠️ cut may be inside a word (start ${edge.head.toFixed(0)} dB, end ${edge.tail.toFixed(0)} dB)` : '';
       if (warn) cutWarnings.push(line.id);

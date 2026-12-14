@@ -19,7 +19,8 @@
       ],
       "visual": {
         "type": "board"
-      }
+      },
+      "history": []
     },
     {
       "id": "M02",
@@ -34,7 +35,8 @@
       ],
       "visual": {
         "type": "board"
-      }
+      },
+      "history": []
     },
     {
       "id": "M03",
@@ -49,7 +51,8 @@
       ],
       "visual": {
         "type": "board"
-      }
+      },
+      "history": []
     },
     {
       "id": "M04",
@@ -64,7 +67,8 @@
       ],
       "visual": {
         "type": "board"
-      }
+      },
+      "history": []
     },
     {
       "id": "M05",
@@ -79,7 +83,8 @@
       ],
       "visual": {
         "type": "board"
-      }
+      },
+      "history": []
     },
     {
       "id": "M06",
@@ -94,7 +99,8 @@
       ],
       "visual": {
         "type": "board"
-      }
+      },
+      "history": []
     },
     {
       "id": "M07",
@@ -109,7 +115,8 @@
       ],
       "visual": {
         "type": "board"
-      }
+      },
+      "history": []
     },
     {
       "id": "M08",
@@ -124,7 +131,8 @@
       ],
       "visual": {
         "type": "board"
-      }
+      },
+      "history": []
     }
   ]
 }
