@@ -43,5 +43,9 @@ A script is good when it sounds like Mahmoud talking to a friend about something
 ## Board runs
 Mark 3–4 min per episode of explaining passages with `[BOARD]` … `[/BOARD]` (runs of 40–90 s). Lines inside should build an argument step by step (claim → evidence → twist → number) so each line can become one board moment. Details: skill `mahmoud-board`.
 
-## Naming a phenomenon (Mahmoud, Dec 2026)
-The first time a syndrome, bias or scientific term is named, say it in Arabic and then in English: «تحيّز الرقم الأول»… أو بالإنجليزي: Left-Digit Bias. Write the English in Latin letters in the script and add its Arabic-letter spelling to `config/voice.json` pronunciation (the voice reads Arabic letters; subtitles show the English). After the first time, Arabic only.
+## Naming a phenomenon or an abbreviation (Mahmoud, Dec 2026)
+The first time a syndrome, bias, scientific term **or abbreviation** (NSA, NIST, AI, BIP, RSA…) is named, say it in Arabic and then in English: «تحيّز الرقم الأول»… أو بالإنجليزي: Left-Digit Bias. Write the English in Latin letters in the script and add its Arabic-letter spelling to `config/voice.json` pronunciation (the voice reads Arabic letters; subtitles show the English). After the first time, Arabic only (an abbreviation may stay as the short form after that). Example: «وكالة الأمن القومي الأمريكية… أو بالإنجليزي: NSA».
+
+## Words Mahmoud corrected
+- «هسا», never «هلأ / هلّق» (also in chat replies to Mahmoud).
+- «الأغلب», never «المعدّل» for "most people".

@@ -9,7 +9,8 @@
 - [ ] Length: 1,150–1,400 words (count only the `[cX-n]` lines). Never under 1,050.
 
 ## Voice (Mahmoud)
-- [ ] Only Jordanian forms (رح، شو، مش، هاد، بدنا، هسا) — none from the "Not" column in voice.md.
+- [ ] Only Jordanian forms (رح، شو، مش، هاد، بدنا، هسا) — none from the "Not" column in voice.md (no «هلأ»).
+- [ ] Every scientific term / abbreviation: Arabic then English the first time, English spelling in config/voice.json.
 - [ ] Sounds like a person talking, not an article (read each line out loud in your head).
 - [ ] At least two of his own phrases appear naturally (not forced).
 

@@ -19,7 +19,7 @@ Jordanian humor is understated/deadpan ("يا زلمة… عادي"), never loud
 | شو / ليش / وين / قديش | ايه / ليه / فين / كام (Egyptian) |
 | هاد / هاي / هدول | هيدا / هيدي (Lebanese), ده / دي (Egyptian), هذا (MSA, avoid in narration) |
 | بدّي / بدنا | عايز / عاوز / أبغى / أبي |
-| هسا | دلوقتي / الحين / هلّق |
+| هسا | دلوقتي / الحين / هلّق / هلأ (Mahmoud: «أنا بحكيها هسا») |
 | كتير / منيح | قوي / كويس / وايد / زين |
 | تبعي / تبعتنا | بتاعي / تاعيت / مالي |
 | عم + verb for "now/ongoing" (عم بصير) is OK, but don't overuse | قاعد بـ (OK sparingly) |
