@@ -36,6 +36,7 @@ const credits = () => {
 };
 
 let lastExit = 0;
+const sleep = (sec) => Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, sec * 1000);
 const gflow = (args) => {
   console.log(`   $ gflow ${args.map((a) => (a.includes(' ') ? JSON.stringify(a.slice(0, 60) + '…') : a)).join(' ')}`);
   if (dry) return true;
@@ -68,8 +69,12 @@ async function videos() {
     const ver = (Number(s.visual.asset?.match(/_v(\d+)\.mp4$/)?.[1] ?? 0)) + 1;
     const rel = `episodes/${EP}/visuals/${s.id}_v${ver}.mp4`;
     console.log(`\n🎬 ${s.id} (v${ver})`);
-    const ok = gflow(['video', 't2v', s.visual.prompt, '--aspect', '16:9', '--model', VIDEO_MODEL,
-      '--max-credits', String(CREDITS_PER_CLIP), '--out-file', `public/${rel}`]);
+    const args = ['video', 't2v', s.visual.prompt, '--aspect', '16:9', '--model', VIDEO_MODEL,
+      '--max-credits', String(CREDITS_PER_CLIP), '--out-file', `public/${rel}`];
+    let ok = gflow(args);
+    // Flow refuses submits that come too fast ("UNUSUAL_ACTIVITY", nothing charged): wait and try once more.
+    if (!ok && !dry && lastExit === 10) { console.log('   ⏳ Flow asked to slow down — waiting 90 s, then one retry…'); sleep(90); ok = gflow(args); }
+    if (!dry) sleep(30);   // breathing room between clips
     if (dry) { left -= CREDITS_PER_CLIP; continue; }
     if (!ok && lastExit === 11) { console.log('\n🛑 Configuration error (nothing charged). Stopping so it does not repeat for every beat.'); break; }
     const now = credits() ?? left - CREDITS_PER_CLIP;
