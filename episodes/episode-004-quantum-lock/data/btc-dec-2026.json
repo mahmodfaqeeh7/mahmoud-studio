@@ -1,0 +1,35 @@
+{
+  "title": "سعر البيتكوين",
+  "unit": "$",
+  "focus": 4,
+  "source": "CoinGecko · Binance · Euronews · NBC",
+  "points": [
+    {
+      "label": "أكتوبر 2025",
+      "value": 126200,
+      "note": "أعلى سعر"
+    },
+    {
+      "label": "4 نوفمبر",
+      "value": 77385
+    },
+    {
+      "label": "2 ديسمبر",
+      "value": 59000,
+      "note": "تحذير NSA"
+    },
+    {
+      "label": "3 ديسمبر",
+      "value": 51600
+    },
+    {
+      "label": "5 ديسمبر",
+      "value": 40833,
+      "note": "أقل سعر من 2024"
+    },
+    {
+      "label": "7 ديسمبر",
+      "value": 48200
+    }
+  ]
+}

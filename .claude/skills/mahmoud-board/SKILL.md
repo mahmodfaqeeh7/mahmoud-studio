@@ -46,6 +46,8 @@ Older experiments kept for reference: `src/BoardTest.tsx` — `cork-beat` (Mahmo
 | host + bubble | pose PNG + Paper speech bubble |
 | `Fish` | example of a simple custom SVG drawn for one idea — make new ones per topic (no copyrighted characters) |
 
+**Prices / money over time → always draw a chart** (Mahmoud, Dec 2026): `PriceChart` scene (`src/scenes/PriceChart.tsx`) with real, sourced points in `episodes/<id>/data/*.json`; red line when falling, orange = the key point, notes under dates (e.g. «تحذير NSA»).
+
 New blocks are welcome (map pin, timeline, quote card, logo tile, photo with tape for Veo stills…) as long as they follow the rules.
 
 ## How to plan a board run (storyboard step)
