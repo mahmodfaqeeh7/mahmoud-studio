@@ -9,7 +9,7 @@ const title = arg('title') ?? slug;
 if (!slug) { console.log('Usage: npm run new-episode -- --slug=madoff --title="..."'); process.exit(1); }
 
 const cfg = episodesConfig();
-const n = cfg.episodes.length + 1;
+const n = cfg.episodes.filter((e) => !e.solo).length + 1;   // standalone Shorts don't count
 const num = String(n).padStart(3, '0');
 const id = `episode-${num}-${slug}`;
 const comp = `E${num}`;

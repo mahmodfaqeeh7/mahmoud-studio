@@ -1,5 +1,5 @@
 {
-  "current": "episode-003-attention",
+  "current": "episode-004-quantum-lock",
   "episodes": [
     {
       "id": "episode-001-theranos",
@@ -32,6 +32,12 @@
       "out": "out/solo/solo-002-screen-illness.mp4",
       "title": "مرض بينتقل من الشاشة",
       "solo": true
+    },
+    {
+      "id": "episode-004-quantum-lock",
+      "comp": "E004",
+      "out": "out/episode-004.mp4",
+      "title": "القفل اللي حامي الإنترنت"
     }
   ]
 }

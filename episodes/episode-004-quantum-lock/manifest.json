@@ -1,0 +1,2061 @@
+{
+  "id": "episode-004-quantum-lock",
+  "title": "القفل اللي حامي الإنترنت",
+  "status": "script",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "introAfter": null,
+  "music": null,
+  "script": "script/script.md",
+  "videoPriority": [],
+  "scenes": [
+    {
+      "id": "B01",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-1",
+          "text": "بثلاثة ديسمبر 2026، البيتكوين خسر 12% من سعره… بيوم واحد."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B02",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-2",
+          "text": "مش بسبب فضيحة، ولا بسبب شركة انهارت."
+        }
+      ],
+      "estSeconds": 3.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B03",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-3",
+          "text": "بسبب رسالة من وكالة الأمن القومي الأمريكية… أو بالإنجليزي: NSA. رسالة عن إشي ما حدا فينا بيشوفه."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B04",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-4",
+          "text": "عن القفل اللي حامي الإنترنت كله. حسابك بالبنك، رسايلك، كلمات السر تبعتك."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B05",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-5",
+          "text": "وخلال يومين، صار الكل يسأل نفس السؤال: هل القفل انكسر؟"
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B06",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-6",
+          "text": "اليوم رح نحكي عن الحاسوب الكمّي، والذكاء الاصطناعي، وليش فجأة الإنترنت كله صار خايف."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B07",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-1",
+          "text": "خلينا نرجع أسبوع لورا. تلاتين نوفمبر."
+        }
+      ],
+      "estSeconds": 3,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B08",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-2",
+          "text": "شركة Anthropic، اللي بتعمل نماذج Claude، نشرت أربع أوراق بحثية."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B09",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-3",
+          "text": "نموذج ذكاء اصطناعي داخلي عندهم لقى طريقة نظرية لمهاجمة رياضيات التشفير الجديد، التشفير اللي انعمل أصلاً عشان يصمد قدام الحواسيب الكمّية."
+        }
+      ],
+      "estSeconds": 10.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B10",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-4",
+          "text": "وخلينا دقيقين: الشركة نفسها قالت إنه النتائج ما إلها أي أثر عملي على أنظمة الأمان اليوم."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B11",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-5",
+          "text": "بس بعدها بيومين، الـ NSA طلّعت تحذير رسمي."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B12",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-6",
+          "text": "قالت إنه شركات ذكاء اصطناعي كبيرة أبلغت عن اكتشافات بتأثر على أمان بعض أنظمة التشفير المستعملة اليوم."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B13",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-7",
+          "text": "وطلبت من أنظمة الأمن القومي الأمريكية إنها تسرّع فوراً انتقالها لتشفير جديد."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B14",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-8",
+          "text": "وبنفس اليوم، تمان شركات من أكبر شركات العالم وقّعت بيان مشترك: أمازون، أبل، جوجل، مايكروسوفت، OpenAI، Anthropic، Cloudflare، وأوراكل."
+        }
+      ],
+      "estSeconds": 9.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B15",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-9",
+          "text": "كلهم حكوا نفس الجملة تقريباً: انتقلوا للتشفير الجديد… بأسرع وقت."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B16",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-10",
+          "text": "السوق ما استنّى يفهم. البيتكوين نزل، وبعد يومين وصل لقريب من أربعين ألف دولار، أقل سعر إله من يناير 2024."
+        }
+      ],
+      "estSeconds": 10,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B17",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-11",
+          "text": "يعني خلال شهر واحد، البيتكوين خسر تقريباً نص قيمته. والناس صارت تبيع بخسارة، بس عشان تهرب."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B18",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-12",
+          "text": "وبعدها طلعت إشاعة: ساتوشي ناكاموتو، مخترع البيتكوين، صحي بعد سبعتعش سنة وبلّش يبيع."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B19",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-13",
+          "text": "الصحيح إنه في خمسين بيتكوين من سنة 2009 تحرّكوا فعلاً. بس شركات التحليل قالت إنهم على الأغلب لمعدّن قديم تاني، مش لساتوشي."
+        }
+      ],
+      "estSeconds": 11,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B20",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-14",
+          "text": "وإيلون ماسك كتب: بيتكوينك آمن… وبين قوسين: لهسا."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B21",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت",
+      "lines": [
+        {
+          "id": "c1-15",
+          "text": "طيب. شو هاد القفل؟ وليش الكل خايف عليه؟"
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B22",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · القفل اللي ما بتشوفه",
+      "lines": [
+        {
+          "id": "c2-1",
+          "text": "كل مرة بتفتح تطبيق البنك، أو بتبعت رسالة، في قفل رياضي بيشتغل بالخلفية."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B23",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · القفل اللي ما بتشوفه",
+      "lines": [
+        {
+          "id": "c2-2",
+          "text": "اسمه التشفير بالمفتاح العام… أو بالإنجليزي: Public-Key Cryptography."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B24",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · القفل اللي ما بتشوفه",
+      "lines": [
+        {
+          "id": "c2-3",
+          "text": "الفكرة بسيطة: في عمليات رياضية سهلة بإتجاه… ومستحيلة تقريباً بالإتجاه التاني."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B25",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · القفل اللي ما بتشوفه",
+      "lines": [
+        {
+          "id": "c2-4",
+          "text": "مثلاً: اضرب رقمين أوليين كبار ببعض. أي حاسوب بيعملها بجزء من الثانية."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B26",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · القفل اللي ما بتشوفه",
+      "lines": [
+        {
+          "id": "c2-5",
+          "text": "بس اعطيه النتيجة، واطلب منه يرجّعلك الرقمين… بدها آلاف السنين."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B27",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · القفل اللي ما بتشوفه",
+      "lines": [
+        {
+          "id": "c2-6",
+          "text": "هاد هو القفل. الإشي اللي بيسكّر سهل، وبيفتح بس مع المفتاح."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B28",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · القفل اللي ما بتشوفه",
+      "lines": [
+        {
+          "id": "c2-7",
+          "text": "تخيّلها زي صندوق بريد. أي حدا بيقدر يرمي رسالة من الفتحة. بس اللي معه المفتاح، هو بس اللي بيفتح الصندوق."
+        }
+      ],
+      "estSeconds": 10,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B29",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · القفل اللي ما بتشوفه",
+      "lines": [
+        {
+          "id": "c2-8",
+          "text": "الفتحة هي المفتاح العام، وبتعطيه للكل. والمفتاح اللي بجيبتك هو المفتاح السري، وما بتعطيه لحدا."
+        }
+      ],
+      "estSeconds": 7.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B30",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · القفل اللي ما بتشوفه",
+      "lines": [
+        {
+          "id": "c2-9",
+          "text": "والبيتكوين نفس الفكرة: عندك مفتاح سري، ومنه بيطلع عنوانك العام."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B31",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · القفل اللي ما بتشوفه",
+      "lines": [
+        {
+          "id": "c2-10",
+          "text": "من السري للعام سهل. من العام للسري… مستحيل. لهسا."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B32",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح",
+      "lines": [
+        {
+          "id": "c3-1",
+          "text": "هون بيجي الحاسوب الكمّي."
+        }
+      ],
+      "estSeconds": 2,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B33",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح",
+      "lines": [
+        {
+          "id": "c3-2",
+          "text": "الحاسوب العادي بيشتغل على بِتّات: يا صفر، يا واحد."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B34",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح",
+      "lines": [
+        {
+          "id": "c3-3",
+          "text": "الحاسوب الكمّي بيشتغل على كيوبتات… أو بالإنجليزي: Qubits."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B35",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح",
+      "lines": [
+        {
+          "id": "c3-4",
+          "text": "وبدون ما نغرق بالفيزياء: الكيوبت بيقدر يحمل أكتر من احتمال بنفس اللحظة."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B36",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح",
+      "lines": [
+        {
+          "id": "c3-5",
+          "text": "هاد ما بيعني إنه أسرع بكل إشي. ما رح يشغّل ألعابك أحسن."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B37",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح",
+      "lines": [
+        {
+          "id": "c3-6",
+          "text": "بس في مسائل معينة… هو مش أسرع شوي. هو من عالم تاني."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B38",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح",
+      "lines": [
+        {
+          "id": "c3-7",
+          "text": "تخيّل متاهة. الحاسوب العادي بيجرّب طريق ورا طريق."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B39",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح",
+      "lines": [
+        {
+          "id": "c3-8",
+          "text": "الحاسوب الكمّي ما بيمشي بكل الطرق مرة وحدة زي ما بيحكوا. هو بيلاقي النمط اللي بيدلّه على المخرج."
+        }
+      ],
+      "estSeconds": 9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B40",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح",
+      "lines": [
+        {
+          "id": "c3-9",
+          "text": "سنة 1994، عالم رياضيات اسمه بيتر شور كتب خوارزمية… بنسمّيها خوارزمية شور، أو بالإنجليزي: Shor's Algorithm."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B41",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح",
+      "lines": [
+        {
+          "id": "c3-10",
+          "text": "الخوارزمية هاي، على حاسوب كمّي كبير كفاية، بتفك نفس الأقفال اللي حامية البنوك والبيتكوين."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B42",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح",
+      "lines": [
+        {
+          "id": "c3-11",
+          "text": "يعني الحرامي ما بيجرّب كل المفاتيح. هو بيعرف شكل المفتاح… من شكل القفل."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B43",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · قديش لازم يكون كبير؟",
+      "lines": [
+        {
+          "id": "c4-1",
+          "text": "طيب، وين صرنا؟ هل في جهاز هيك اليوم؟"
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B44",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · قديش لازم يكون كبير؟",
+      "lines": [
+        {
+          "id": "c4-2",
+          "text": "الحواسيب الكمّية موجودة، عند IBM وجوجل وغيرهم. بس الجهاز اللي بيكسر القفل… لسا ما انبنى."
+        }
+      ],
+      "estSeconds": 7.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B45",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · قديش لازم يكون كبير؟",
+      "lines": [
+        {
+          "id": "c4-3",
+          "text": "بآذار 2026، جوجل نشرت حساب جديد: كسر تشفير البيتكوين بدّه أقل من نص مليون كيوبت."
+        }
+      ],
+      "estSeconds": 7.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B46",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · قديش لازم يكون كبير؟",
+      "lines": [
+        {
+          "id": "c4-4",
+          "text": "وأقوى الأجهزة اليوم فيها حوالي ألف ومية كيوبت بس."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B47",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · قديش لازم يكون كبير؟",
+      "lines": [
+        {
+          "id": "c4-5",
+          "text": "يعني بدنا جهاز أكبر بمئات المرات من أقوى جهاز موجود. ومش أكبر بس، أدق بكتير كمان."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B48",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · قديش لازم يكون كبير؟",
+      "lines": [
+        {
+          "id": "c4-6",
+          "text": "بس هون المفاجأة: نفس الحساب كان قبل سنين أصعب بعشرين ضعف."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B49",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · قديش لازم يكون كبير؟",
+      "lines": [
+        {
+          "id": "c4-7",
+          "text": "الأجهزة ما كبرت كتير. اللي تغيّر هو الرياضيات… الطريقة صارت أذكى."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B50",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · قديش لازم يكون كبير؟",
+      "lines": [
+        {
+          "id": "c4-8",
+          "text": "وهون بيدخل الذكاء الاصطناعي. صار يلاقي طرق رياضية جديدة، زي ما شفنا مع Anthropic."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B51",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · قديش لازم يكون كبير؟",
+      "lines": [
+        {
+          "id": "c4-9",
+          "text": "يعني الخوف مش من جهاز موجود اليوم. الخوف إنه المسافة عم تقصر، من الإتجاهين."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B52",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · قديش لازم يكون كبير؟",
+      "lines": [
+        {
+          "id": "c4-10",
+          "text": "ولا حدا بيعرف التاريخ بالزبط. حتى الدراسات اللي حاولت تتنبأ، طلّعت احتمالات واسعة كتير."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B53",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · قديش لازم يكون كبير؟",
+      "lines": [
+        {
+          "id": "c4-11",
+          "text": "بس جوجل نفسها ما استنّت: حطّت هدف إنها تنتقل للتشفير الجديد قبل 2029."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B54",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · اجمع هسا… افكّ بعدين",
+      "lines": [
+        {
+          "id": "c5-1",
+          "text": "وفي إشي أخطر من إنه الجهاز ييجي بكرا."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B55",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · اجمع هسا… افكّ بعدين",
+      "lines": [
+        {
+          "id": "c5-2",
+          "text": "اسمه: اجمع هسا، وفكّ بعدين… أو بالإنجليزي: Harvest Now, Decrypt Later."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B56",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · اجمع هسا… افكّ بعدين",
+      "lines": [
+        {
+          "id": "c5-3",
+          "text": "جهات كتير عم تخزّن بيانات مشفّرة اليوم، وهي مش قادرة تقراها."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B57",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · اجمع هسا… افكّ بعدين",
+      "lines": [
+        {
+          "id": "c5-4",
+          "text": "ليش؟ عشان لما ييجي الحاسوب الكمّي، تفتحها كلها مرة وحدة."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B58",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · اجمع هسا… افكّ بعدين",
+      "lines": [
+        {
+          "id": "c5-5",
+          "text": "تخيّل حدا بيصوّر كل رسالة مقفولة بتمرق من قدامه، وبيحطها بمخزن… ومستنّي يوم يلاقي فيه المفتاح."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B59",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · اجمع هسا… افكّ بعدين",
+      "lines": [
+        {
+          "id": "c5-6",
+          "text": "والـ NSA نفسها حذّرت إنه هاد عم بصير هسا."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B60",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · اجمع هسا… افكّ بعدين",
+      "lines": [
+        {
+          "id": "c5-7",
+          "text": "يعني رسالة بعتها اليوم، ممكن حدا يقراها بعد عشر سنين."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B61",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · اجمع هسا… افكّ بعدين",
+      "lines": [
+        {
+          "id": "c5-8",
+          "text": "لرسالة عادية، ما في مشكلة. بس لأسرار دول، وملفات طبية، وأسرار شركات… هاي قصة تانية."
+        }
+      ],
+      "estSeconds": 7.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B62",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟",
+      "lines": [
+        {
+          "id": "c6-1",
+          "text": "طيب ليش البيتكوين بالذات انضرب أكتر من غيره؟"
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B63",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟",
+      "lines": [
+        {
+          "id": "c6-2",
+          "text": "البنك عنده إدارة بتقرر تغيّر القفل. البيتكوين ما إله مدير."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B64",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟",
+      "lines": [
+        {
+          "id": "c6-3",
+          "text": "أي تغيير لازم يوافق عليه آلاف الناس حول العالم."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B65",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟",
+      "lines": [
+        {
+          "id": "c6-4",
+          "text": "والمشكلة الحقيقية: في حوالي سبعة ملايين بيتكوين، مفاتيحهم العامة ظاهرة على الشبكة."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B66",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟",
+      "lines": [
+        {
+          "id": "c6-5",
+          "text": "منهم عناوين قديمة من أيام البداية، ومنهم ناس استعملوا نفس العنوان أكتر من مرة."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B67",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟",
+      "lines": [
+        {
+          "id": "c6-6",
+          "text": "لما تبعت بيتكوين من عنوان، مفتاحه العام بيبيّن للكل. فإذا رجعت استعملت نفس العنوان، إنت تاركه مكشوف."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B68",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟",
+      "lines": [
+        {
+          "id": "c6-7",
+          "text": "وخلينا دقيقين: هاي العملات مش ممكن تنسرق اليوم. بس هي أول هدف، إذا إجا يوم وانكسر القفل."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B69",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟",
+      "lines": [
+        {
+          "id": "c6-8",
+          "text": "وهون الخبر المنيح: تسعة من مطوري البيتكوين قدّموا اقتراحات لتشفير جديد، والهدف آخر يناير 2027."
+        }
+      ],
+      "estSeconds": 7.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B70",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟",
+      "lines": [
+        {
+          "id": "c6-9",
+          "text": "وشركات كبيرة تعهّدت تموّل وتجرّب التحديث، وفي شركة طلّعت طريقة مفتوحة تخلّيك تقفل عملاتك بقفل جديد من هسا."
+        }
+      ],
+      "estSeconds": 9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B71",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · الوجه التاني للقصة",
+      "lines": [
+        {
+          "id": "c7-1",
+          "text": "بس خلينا نكون منصفين. لأنه القصة مش بس خوف."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · الوجه التاني للقصة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B72",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · الوجه التاني للقصة",
+      "lines": [
+        {
+          "id": "c7-2",
+          "text": "الحكومة الأمريكية نفسها، بنفس البيان، قالت إنه هاي التطورات ما بتشكّل تهديد فوري وواسع."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · الوجه التاني للقصة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B73",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · الوجه التاني للقصة",
+      "lines": [
+        {
+          "id": "c7-3",
+          "text": "والبحث اللي حرّك كل هاد، أصحابه قالوا إنه التشفير الجديد لسا من أقوى الموجود."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · الوجه التاني للقصة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B74",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · الوجه التاني للقصة",
+      "lines": [
+        {
+          "id": "c7-4",
+          "text": "والتشفير الجديد مش فكرة على ورق. المعهد الوطني للمعايير والتقنية الأمريكي… أو بالإنجليزي: NIST… اعتمد أول معاييره سنة 2024."
+        }
+      ],
+      "estSeconds": 9.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · الوجه التاني للقصة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B75",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · الوجه التاني للقصة",
+      "lines": [
+        {
+          "id": "c7-5",
+          "text": "وسيجنال حدّثت رسايلها من سنة 2023. وأبل حطّت قفل جديد على iMessage سنة 2024."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · الوجه التاني للقصة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B76",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · الوجه التاني للقصة",
+      "lines": [
+        {
+          "id": "c7-6",
+          "text": "وأبل عملته بطريقة ذكية: القفل الجديد فوق القديم. يعني ما في يوم بيصير أضعف من قبل."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · الوجه التاني للقصة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B77",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · الوجه التاني للقصة",
+      "lines": [
+        {
+          "id": "c7-7",
+          "text": "وحتى X Money، منصة الدفع تبعت إيلون ماسك، أعلنت بستة ديسمبر إنها صارت تستعمل تشفير مقاوم للكمّ."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · الوجه التاني للقصة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B78",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · الوجه التاني للقصة",
+      "lines": [
+        {
+          "id": "c7-8",
+          "text": "يعني العالم مش قاعد يستنّى. السباق بلّش من سنين، والأسبوع هاد بس خلّاه أسرع."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · الوجه التاني للقصة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B79",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · شو بتعمل إنت؟",
+      "lines": [
+        {
+          "id": "c8-1",
+          "text": "طيب، إنت كشخص عادي، شو بتعمل؟"
+        }
+      ],
+      "estSeconds": 3,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · شو بتعمل إنت؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B80",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · شو بتعمل إنت؟",
+      "lines": [
+        {
+          "id": "c8-2",
+          "text": "أول إشي: حدّث تلفونك، ومتصفحك، وتطبيقاتك. التشفير الجديد بيوصلك من خلال التحديثات."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · شو بتعمل إنت؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B81",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · شو بتعمل إنت؟",
+      "lines": [
+        {
+          "id": "c8-3",
+          "text": "تاني إشي: لا تصدّق أول خبر. إشاعة ساتوشي كانت أكبر مثال: الكل صرخ… وطلع مش هو."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · شو بتعمل إنت؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B82",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · شو بتعمل إنت؟",
+      "lines": [
+        {
+          "id": "c8-4",
+          "text": "تالت إشي: إذا عندك عملات رقمية، لا تستعمل نفس العنوان أكتر من مرة، وتابع شو المحفظة تبعتك عم تعمل بموضوع التشفير الجديد."
+        }
+      ],
+      "estSeconds": 11,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · شو بتعمل إنت؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B83",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · شو بتعمل إنت؟",
+      "lines": [
+        {
+          "id": "c8-5",
+          "text": "وإذا شركة حكتلك إنه عندها حماية من الكمّ، اسأل سؤال واحد: حسب أي معيار؟ المعايير المعروفة هي معايير NIST."
+        }
+      ],
+      "estSeconds": 9.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · شو بتعمل إنت؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B84",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · شو بتعمل إنت؟",
+      "lines": [
+        {
+          "id": "c8-6",
+          "text": "وهاي مش نصيحة مالية. أنا بحكيلك كيف تفكّر، مش وين تحط مصاريك."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · شو بتعمل إنت؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B85",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · شو بتعمل إنت؟",
+      "lines": [
+        {
+          "id": "c8-7",
+          "text": "ورابع إشي: الذعر بيكلّف أكتر من الخطر نفسه. اللي باعوا بأقل سعر، باعوا قبل ما يفهموا."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · شو بتعمل إنت؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B86",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٩ · القفل عم يتبدّل",
+      "lines": [
+        {
+          "id": "c9-1",
+          "text": "بالآخر، القصة مش إنه القفل انكسر."
+        }
+      ],
+      "estSeconds": 3,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٩ · القفل عم يتبدّل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B87",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٩ · القفل عم يتبدّل",
+      "lines": [
+        {
+          "id": "c9-2",
+          "text": "تذكّر الرسالة اللي بلّشنا فيها؟ ما كانت إعلان إنه القفل انكسر."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٩ · القفل عم يتبدّل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B88",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٩ · القفل عم يتبدّل",
+      "lines": [
+        {
+          "id": "c9-3",
+          "text": "كانت إنذار حريق… قبل ما تشبّ النار."
+        }
+      ],
+      "estSeconds": 3.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٩ · القفل عم يتبدّل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B89",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٩ · القفل عم يتبدّل",
+      "lines": [
+        {
+          "id": "c9-4",
+          "text": "القصة إنه لأول مرة، صار في حرامي ممكن… والكل عرف إنه لازم نغيّر القفل."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٩ · القفل عم يتبدّل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B90",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٩ · القفل عم يتبدّل",
+      "lines": [
+        {
+          "id": "c9-5",
+          "text": "والذكاء الاصطناعي هون بيلعب الدورين: هو اللي بيلاقي الثغرات… وهو اللي بيساعد نسكّرها."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٩ · القفل عم يتبدّل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B91",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٩ · القفل عم يتبدّل",
+      "lines": [
+        {
+          "id": "c9-6",
+          "text": "فالقفل اللي حامي الإنترنت… عم يتبدّل، قبل ما الحرامي يوصل للباب."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٩ · القفل عم يتبدّل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B92",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٩ · القفل عم يتبدّل",
+      "lines": [
+        {
+          "id": "c9-7",
+          "text": "والسؤال إلك: إنت بتثق بالبيتكوين بعد هالأسبوع؟ ولا صار عندك شك؟ احكيلي بالتعليقات."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٩ · القفل عم يتبدّل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B93",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٩ · القفل عم يتبدّل",
+      "lines": [
+        {
+          "id": "c9-8",
+          "text": "Peace."
+        }
+      ],
+      "estSeconds": 0.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٩ · القفل عم يتبدّل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    }
+  ],
+  "shorts": []
+}
