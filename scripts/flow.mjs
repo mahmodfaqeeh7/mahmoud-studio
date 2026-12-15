@@ -61,7 +61,9 @@ async function videos() {
   if (left === null) { console.log('Could not read credits. Run: gflow auth status'); return; }
   const queue = (onlyBeats ?? VIDEO_PRIORITY).map((id) => byId[id]).filter((s) => s?.visual.type === 'veo' && (force || !s.visual.asset));
   console.log(`${queue.length} clip(s) waiting; today's credits cover ${Math.floor(left / CREDITS_PER_CLIP)}.`);
+  let fails = 0;
   for (const s of queue) {
+    if (fails >= 2) { console.log('\n🛑 Two clips failed in a row without spending credits — Flow\'s page or login probably changed. Stopping (see the fix in the error above).'); break; }
     if (left < CREDITS_PER_CLIP) { console.log(`\n⏸  Out of free credits. Run again tomorrow to continue (${queue.indexOf(s)} done this run).`); break; }
     const ver = (Number(s.visual.asset?.match(/_v(\d+)\.mp4$/)?.[1] ?? 0)) + 1;
     const rel = `episodes/${EP}/visuals/${s.id}_v${ver}.mp4`;
@@ -71,6 +73,7 @@ async function videos() {
     if (dry) { left -= CREDITS_PER_CLIP; continue; }
     if (!ok && lastExit === 11) { console.log('\n🛑 Configuration error (nothing charged). Stopping so it does not repeat for every beat.'); break; }
     const now = credits() ?? left - CREDITS_PER_CLIP;
+    fails = ok ? 0 : (now >= left ? fails + 1 : 0);
     if (ok && fs.existsSync(`public/${rel}`)) {
       s.visual.asset = rel;
       s.visual.assetMs = ms(`public/${rel}`);
