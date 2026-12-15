@@ -46,6 +46,10 @@ Older experiments kept for reference: `src/BoardTest.tsx` — `cork-beat` (Mahmo
 | host + bubble | pose PNG + Paper speech bubble |
 | `Fish` | example of a simple custom SVG drawn for one idea — make new ones per topic (no copyrighted characters) |
 
+**Real media = "Vox style"** (`src/board/vox.tsx`, demo `VoxDemo`): photos/screenshots as paper cut-outs (white border, tilt, hard shadow, grain, B&W for old/official photos), marker `Highlight` on the key words of a screenshot, hand-drawn `Circle` on the key detail, logos on Paper `LogoTile`s (black logos stay readable). Credit line small under the photo when needed.
+
+**Pacing (Mahmoud, Dec 2026):** something new on screen every 2–4 s in the cold open and news moments (logos pop 0.2 s apart), every 4–6 s in explanations; one held "breath" moment (2–3 s, no new element) after each big reveal. Calm voice + fast visuals.
+
 **Prices / money over time → always draw a chart** (Mahmoud, Dec 2026): `PriceChart` scene (`src/scenes/PriceChart.tsx`) with real, sourced points in `episodes/<id>/data/*.json`; red line when falling, orange = the key point, notes under dates (e.g. «تحذير NSA»).
 
 New blocks are welcome (map pin, timeline, quote card, logo tile, photo with tape for Veo stills…) as long as they follow the rules.
