@@ -1,14 +1,25 @@
 {
   "id": "episode-004-quantum-lock",
   "title": "القفل اللي حامي الإنترنت",
-  "status": "script",
+  "status": "approved-script",
   "fps": 30,
   "width": 1920,
   "height": 1080,
   "introAfter": null,
   "music": null,
   "script": "script/script.md",
-  "videoPriority": [],
+  "videoPriority": [
+    "B33",
+    "B57",
+    "B90",
+    "B04",
+    "B01",
+    "B41",
+    "B45",
+    "B17",
+    "B65",
+    "B23"
+  ],
   "scenes": [
     {
       "id": "B01",
@@ -23,10 +34,10 @@
       ],
       "estSeconds": 5,
       "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "افتتاحية"
+        "type": "veo",
+        "prompt": "A dark trading room at night, wall of screens glowing with falling red candlestick charts, reflections on a glass desk, one golden coin on the desk slowly tipping over. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
+        "fallback": {
+          "text": "بيوم واحد"
         }
       },
       "transition": "fade",
@@ -89,10 +100,10 @@
       ],
       "estSeconds": 6,
       "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "افتتاحية"
+        "type": "veo",
+        "prompt": "A giant translucent padlock made of light floating above a night city, thin glowing data lines from buildings flowing into it, then a hairline crack of light appears on the lock. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
+        "fallback": {
+          "text": "القفل اللي حامي الإنترنت"
         }
       },
       "transition": "fade",
@@ -375,10 +386,10 @@
       ],
       "estSeconds": 8,
       "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+        "type": "veo",
+        "prompt": "An old dusty hard drive in a dark basement suddenly lights up after years, dust drifting in a beam of light, a small orange LED blinking. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
+        "fallback": {
+          "text": "صحي بعد سبعتعش سنة؟"
         }
       },
       "transition": "fade",
@@ -507,10 +518,10 @@
       ],
       "estSeconds": 6.5,
       "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+        "type": "veo",
+        "prompt": "Over-the-shoulder close-up of a hand holding a smartphone in a dark room, the screen glow reflecting faint moving lock shapes, no readable screen content. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
+        "fallback": {
+          "text": "قفل بالخلفية"
         }
       },
       "transition": "fade",
@@ -727,10 +738,10 @@
       ],
       "estSeconds": 2,
       "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        "type": "veo",
+        "prompt": "A golden quantum computer dilution refrigerator, the 'chandelier' of copper plates and coiled cables, hanging in a dark lab, faint cold mist, slow orbit around it. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
+        "fallback": {
+          "text": "الحاسوب الكمّي"
         }
       },
       "transition": "fade",
@@ -903,10 +914,10 @@
       ],
       "estSeconds": 8,
       "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+        "type": "veo",
+        "prompt": "A shadowy thief in a dark room studies a glowing padlock under a lamp; a key made of light slowly forms in his hand matching the lock's shape. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
+        "fallback": {
+          "text": "بيعرف شكل المفتاح"
         }
       },
       "transition": "fade",
@@ -991,10 +1002,10 @@
       ],
       "estSeconds": 7.5,
       "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+        "type": "veo",
+        "prompt": "A colossal unfinished machine under construction in a dark hangar, scaffolding and cables, sparks from distant welding, the machine is clearly incomplete. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
+        "fallback": {
+          "text": "لسا ما انبنى"
         }
       },
       "transition": "fade",
@@ -1255,10 +1266,10 @@
       ],
       "estSeconds": 5.5,
       "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+        "type": "veo",
+        "prompt": "An endless dark data warehouse, robotic arms quietly stacking thousands of small glowing locked boxes onto infinite shelves, waiting. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
+        "fallback": {
+          "text": "اجمع هسا… افكّ بعدين"
         }
       },
       "transition": "fade",
@@ -1431,10 +1442,10 @@
       ],
       "estSeconds": 4.5,
       "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+        "type": "veo",
+        "prompt": "A night globe of the Earth seen from space, thousands of tiny lights in cities connecting with thin lines as if voting together. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
+        "fallback": {
+          "text": "آلاف الناس لازم يوافقوا"
         }
       },
       "transition": "fade",
@@ -1981,10 +1992,10 @@
       ],
       "estSeconds": 7,
       "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٩ · القفل عم يتبدّل"
+        "type": "veo",
+        "prompt": "Close-up of hands replacing an old glowing padlock on a heavy door with a new one made of light, while far down a dark corridor a shadowy figure slowly approaches. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
+        "fallback": {
+          "text": "القفل عم يتبدّل"
         }
       },
       "transition": "fade",
