@@ -3,6 +3,8 @@ import {MythStamp} from './MythStamp';
 import {PhoneFeed} from './PhoneFeed';
 import {Stopwatch} from './Stopwatch';
 import {PriceChart} from './PriceChart';
+import {VoxScene, LogoScene} from './VoxScene';
+import {BoardRun} from '../board/Ep4Runs';
 import {WarningLabel} from './WarningLabel';
 import {BrainBars} from './BrainBars';
 import {Character} from './Character';
@@ -27,7 +29,7 @@ import {Viewfinder} from './Viewfinder';
 
 // Components the manifest can name in `visual.component`.
 export const SCENES: Record<string, React.FC<any>> = {
-  PriceChart, TitleCard, StatCounter, Timeline, Character, ImageScene, Viewfinder, Checklist, CycleDiagram, SplitVerdict,
+  PriceChart, VoxScene, LogoScene, BoardRun, TitleCard, StatCounter, Timeline, Character, ImageScene, Viewfinder, Checklist, CycleDiagram, SplitVerdict,
   NameMorph, FactCard, NameWall, DocumentCard, Headline, VerdictBoard, MoodScene,
   AIChat, IdentityPrint, DiversityCollapse, FeedSameness, BrainBars,
   MythStamp, PhoneFeed, WarningLabel, Stopwatch,

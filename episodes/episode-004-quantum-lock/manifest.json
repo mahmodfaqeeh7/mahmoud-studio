@@ -1,11 +1,11 @@
 {
   "id": "episode-004-quantum-lock",
   "title": "القفل اللي حامي الإنترنت",
-  "status": "approved-script",
+  "status": "storyboard",
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "introAfter": null,
+  "introAfter": "B06",
   "music": null,
   "script": "script/script.md",
   "videoPriority": [
@@ -183,7 +183,7 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "افتتاحية"
+          "line": "مش فضيحة… ولا شركة انهارت"
         }
       },
       "transition": "fade",
@@ -315,9 +315,15 @@
       "estSeconds": 8.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
         "props": {
-          "title": "افتتاحية"
+          "src": "thumbs/photo_nsa_hq.jpg",
+          "bw": true,
+          "w": 860,
+          "credit": "NSA · public domain",
+          "title": "وكالة الأمن القومي",
+          "sub": "NSA",
+          "subLatin": true
         }
       },
       "transition": "fade",
@@ -512,7 +518,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "افتتاحية"
+          "line": "هل القفل انكسر؟",
+          "highlight": "انكسر"
         }
       },
       "transition": "fade",
@@ -621,7 +628,9 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "افتتاحية"
+          "line": "الحاسوب الكمّي + الذكاء الاصطناعي",
+          "highlight": "الكمّي",
+          "kicker": "اليوم"
         }
       },
       "transition": "fade",
@@ -688,9 +697,27 @@
       "estSeconds": 3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Timeline",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "items": [
+            {
+              "year": "30 نوفمبر",
+              "label": "بحث Anthropic"
+            },
+            {
+              "year": "2 ديسمبر",
+              "label": "تحذير NSA"
+            },
+            {
+              "year": "3 ديسمبر",
+              "label": "البيتكوين ينهار"
+            },
+            {
+              "year": "5 ديسمبر",
+              "label": "إشاعة ساتوشي"
+            }
+          ],
+          "activeIndex": 0
         }
       },
       "transition": "fade",
@@ -777,9 +804,17 @@
       "estSeconds": 5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "LogoScene",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "logos": [
+            "anthropic",
+            "claude"
+          ],
+          "cues": [
+            40,
+            40
+          ],
+          "caption": "4 أوراق بحثية"
         }
       },
       "transition": "fade",
@@ -921,9 +956,14 @@
       "estSeconds": 10.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "DocumentCard",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "header": "Anthropic · 30 نوفمبر 2026",
+          "lines": [
+            "هجوم نظري على رياضيات التشفير الجديد",
+            "ML-KEM · ML-DSA (NIST)",
+            "لقاه نموذج Claude داخلي"
+          ]
         }
       },
       "transition": "fade",
@@ -1040,9 +1080,12 @@
       "estSeconds": 8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MythStamp",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "claim": "أثر عملي على الأمان اليوم؟",
+          "big": "لأ",
+          "stamp": "نظري",
+          "source": "Anthropic"
         }
       },
       "transition": "fade",
@@ -1129,9 +1172,11 @@
       "estSeconds": 4,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Headline",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "date": "2 ديسمبر 2026",
+          "headline": "تحذير رسمي من الـ NSA",
+          "kicker": "NSA"
         }
       },
       "transition": "fade",
@@ -1253,9 +1298,14 @@
       "estSeconds": 8.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "DocumentCard",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "header": "NSA · Cybersecurity Advisory",
+          "lines": [
+            "شركات ذكاء اصطناعي أبلغت عن اكتشافات",
+            "بتأثر على أمان بعض أنظمة التشفير اليوم"
+          ],
+          "stamp": "عاجل"
         }
       },
       "transition": "fade",
@@ -1354,7 +1404,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "line": "سرّعوا الانتقال… فوراً",
+          "highlight": "فوراً"
         }
       },
       "transition": "fade",
@@ -1496,9 +1547,29 @@
       "estSeconds": 9.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "LogoScene",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "logos": [
+            "amazon",
+            "apple",
+            "google",
+            "microsoft",
+            "openai",
+            "anthropic",
+            "cloudflare",
+            "oracle"
+          ],
+          "cues": [
+            159,
+            180,
+            198,
+            214,
+            40,
+            40,
+            40,
+            310
+          ],
+          "caption": "بيان مشترك… تمان شركات"
         }
       },
       "transition": "fade",
@@ -1587,7 +1658,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "line": "انتقلوا للتشفير الجديد… بأسرع وقت",
+          "highlight": "بأسرع"
         }
       },
       "transition": "fade",
@@ -1734,9 +1806,41 @@
       "estSeconds": 10,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "PriceChart",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "title": "سعر البيتكوين",
+          "unit": "$",
+          "focus": 4,
+          "source": "CoinGecko · Binance · Euronews · NBC",
+          "points": [
+            {
+              "label": "أكتوبر 2025",
+              "value": 126200,
+              "note": "أعلى سعر"
+            },
+            {
+              "label": "4 نوفمبر",
+              "value": 77385
+            },
+            {
+              "label": "2 ديسمبر",
+              "value": 59000,
+              "note": "تحذير NSA"
+            },
+            {
+              "label": "3 ديسمبر",
+              "value": 51600
+            },
+            {
+              "label": "5 ديسمبر",
+              "value": 40833,
+              "note": "أقل سعر من 2024"
+            },
+            {
+              "label": "7 ديسمبر",
+              "value": 48200
+            }
+          ]
         }
       },
       "transition": "fade",
@@ -1852,13 +1956,14 @@
       ],
       "estSeconds": 8,
       "visual": {
-        "type": "veo",
-        "prompt": "An old dusty hard drive in a dark basement suddenly lights up after years, dust drifting in a beam of light, a small orange LED blinking. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
-        "fallback": {
-          "text": "صحي بعد سبعتعش سنة؟"
-        },
-        "asset": "episodes/episode-004-quantum-lock/visuals/B17_v1.mp4",
-        "assetMs": 8000
+        "type": "remotion",
+        "component": "StatCounter",
+        "props": {
+          "value": 47,
+          "prefix": "-",
+          "suffix": "%",
+          "label": "البيتكوين خلال شهر"
+        }
       },
       "transition": "fade",
       "history": [
@@ -1963,11 +2068,13 @@
       ],
       "estSeconds": 6.5,
       "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
-        }
+        "type": "veo",
+        "prompt": "An old dusty hard drive in a dark basement suddenly lights up after years, dust drifting in a beam of light, a small orange LED blinking. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
+        "fallback": {
+          "text": "صحي بعد سبعتعش سنة؟"
+        },
+        "asset": "episodes/episode-004-quantum-lock/visuals/B17_v1.mp4",
+        "assetMs": 8000
       },
       "transition": "fade",
       "history": [
@@ -2118,9 +2225,14 @@
       "estSeconds": 11,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "DocumentCard",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "header": "Arkham · 5 ديسمبر 2026",
+          "lines": [
+            "50 بيتكوين من 2009 تحرّكوا ✓",
+            "ساتوشي؟ على الأغلب معدّن قديم تاني"
+          ],
+          "stamp": "إشاعة"
         }
       },
       "transition": "fade",
@@ -2197,9 +2309,13 @@
       "estSeconds": 4,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "src": "thumbs/tweet_musk_dec3.png",
+          "w": 1000,
+          "rot": 2,
+          "title": "3 ديسمبر",
+          "from": "slide-left"
         }
       },
       "transition": "fade",
@@ -2306,9 +2422,13 @@
       "estSeconds": 7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "src": "thumbs/tweet_musk_dec6.png",
+          "w": 1000,
+          "rot": -2,
+          "title": "6 ديسمبر",
+          "from": "slide-left"
         }
       },
       "transition": "fade",
@@ -2387,7 +2507,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ١ · الأسبوع اللي خاف فيه الإنترنت"
+          "line": "شو هاد القفل؟",
+          "highlight": "القفل"
         }
       },
       "transition": "fade",
@@ -2573,9 +2694,17 @@
       "estSeconds": 4,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+          "run": "keys",
+          "step": 0,
+          "cues": [
+            [
+              30,
+              62,
+              40
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -2667,9 +2796,19 @@
       "estSeconds": 5.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+          "run": "keys",
+          "step": 1,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              89,
+              122
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -2766,9 +2905,22 @@
       "estSeconds": 6,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+          "run": "keys",
+          "step": 2,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              42,
+              118
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -2855,9 +3007,25 @@
       "estSeconds": 5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+          "run": "keys",
+          "step": 3,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              30,
+              118
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -2949,9 +3117,28 @@
       "estSeconds": 5.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+          "run": "keys",
+          "step": 4,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              30,
+              92
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -3088,9 +3275,32 @@
       "estSeconds": 10,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+          "run": "keys",
+          "step": 5,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              41,
+              101,
+              139
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -3202,9 +3412,34 @@
       "estSeconds": 7.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+          "run": "keys",
+          "step": 6,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              30,
+              99
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -3291,9 +3526,38 @@
       "estSeconds": 5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+          "run": "keys",
+          "step": 7,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              30,
+              71,
+              122
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -3375,9 +3639,41 @@
       "estSeconds": 4.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٢ · القفل اللي ما بتشوفه"
+          "run": "keys",
+          "step": 8,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              30,
+              85,
+              157
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -3518,9 +3814,16 @@
       "estSeconds": 4.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+          "run": "quantum",
+          "step": 0,
+          "cues": [
+            [
+              59,
+              111
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -3597,9 +3900,20 @@
       "estSeconds": 4,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+          "run": "quantum",
+          "step": 1,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              64,
+              97,
+              40
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -3696,9 +4010,22 @@
       "estSeconds": 6,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+          "run": "quantum",
+          "step": 2,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              66,
+              123
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -3795,9 +4122,25 @@
       "estSeconds": 6,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+          "run": "quantum",
+          "step": 3,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              47,
+              99
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -3894,9 +4237,28 @@
       "estSeconds": 6,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+          "run": "quantum",
+          "step": 4,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              39,
+              111
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -3973,9 +4335,31 @@
       "estSeconds": 4,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+          "run": "quantum",
+          "step": 5,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              31,
+              97
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -4102,9 +4486,34 @@
       "estSeconds": 9,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+          "run": "quantum",
+          "step": 6,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              30,
+              138
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -4235,13 +4644,24 @@
       ],
       "estSeconds": 8,
       "visual": {
-        "type": "veo",
-        "prompt": "A shadowy thief in a dark room studies a glowing padlock under a lamp; a key made of light slowly forms in his hand matching the lock's shape. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
-        "fallback": {
-          "text": "بيعرف شكل المفتاح"
-        },
-        "asset": "episodes/episode-004-quantum-lock/visuals/B41_v1.mp4",
-        "assetMs": 8000
+        "type": "remotion",
+        "component": "VoxScene",
+        "props": {
+          "src": "thumbs/photo_peter_shor.jpg",
+          "w": 520,
+          "bw": true,
+          "credit": "ICTP / Wikimedia",
+          "title": "بيتر شور · 1994",
+          "sub": "Shor's Algorithm",
+          "subLatin": true,
+          "circle": {
+            "x": 230,
+            "y": 30,
+            "w": 260,
+            "h": 290,
+            "at": 50
+          }
+        }
       },
       "transition": "fade",
       "history": [
@@ -4354,7 +4774,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
+          "line": "نفس الأقفال… تبعت البنوك والبيتكوين",
+          "highlight": "البيتكوين"
         }
       },
       "transition": "fade",
@@ -4455,11 +4876,13 @@
       ],
       "estSeconds": 6.5,
       "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح"
-        }
+        "type": "veo",
+        "prompt": "A shadowy thief in a dark room studies a glowing padlock under a lamp; a key made of light slowly forms in his hand matching the lock's shape. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
+        "fallback": {
+          "text": "بيعرف شكل المفتاح"
+        },
+        "asset": "episodes/episode-004-quantum-lock/visuals/B41_v1.mp4",
+        "assetMs": 8000
       },
       "transition": "fade",
       "history": [
@@ -4537,7 +4960,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+          "line": "هل في جهاز هيك اليوم؟",
+          "highlight": "اليوم"
         }
       },
       "transition": "fade",
@@ -4790,9 +5214,11 @@
       "estSeconds": 7.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Headline",
         "props": {
-          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+          "date": "آذار 2026",
+          "headline": "أقل من نص مليون كيوبت",
+          "kicker": "Google Quantum AI"
         }
       },
       "transition": "fade",
@@ -4874,9 +5300,10 @@
       "estSeconds": 4.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "StatCounter",
         "props": {
-          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+          "value": 1121,
+          "label": "كيوبت بأقوى الأجهزة (IBM)"
         }
       },
       "transition": "fade",
@@ -4995,7 +5422,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+          "line": "أكبر بمئات المرات… وأدق بكتير",
+          "highlight": "بمئات"
         }
       },
       "transition": "fade",
@@ -5087,9 +5515,11 @@
       "estSeconds": 5.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "StatCounter",
         "props": {
-          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+          "value": 20,
+          "suffix": "×",
+          "label": "الحساب صار أسهل"
         }
       },
       "transition": "fade",
@@ -5183,7 +5613,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+          "line": "الطريقة صارت أذكى",
+          "highlight": "أذكى"
         }
       },
       "transition": "fade",
@@ -5290,9 +5721,12 @@
       "estSeconds": 7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "LogoScene",
         "props": {
-          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+          "logos": [
+            "anthropic"
+          ],
+          "caption": "الذكاء الاصطناعي بيلاقي طرق جديدة"
         }
       },
       "transition": "fade",
@@ -5401,7 +5835,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+          "line": "المسافة عم تقصر… من الإتجاهين",
+          "highlight": "تقصر"
         }
       },
       "transition": "fade",
@@ -5508,9 +5943,10 @@
       "estSeconds": 7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+          "text": "ولا حدا بيعرف التاريخ",
+          "sub": "بالزبط"
         }
       },
       "transition": "fade",
@@ -5622,9 +6058,11 @@
       "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Headline",
         "props": {
-          "title": "الفصل ٤ · قديش لازم يكون كبير؟"
+          "date": "قبل 2029",
+          "headline": "جوجل: انتقال كامل للتشفير الجديد",
+          "kicker": "Google"
         }
       },
       "transition": "fade",
@@ -5701,9 +6139,9 @@
       "estSeconds": 4,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+          "text": "في إشي أخطر"
         }
       },
       "transition": "fade",
@@ -5797,7 +6235,9 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+          "line": "اجمع هسا… وفكّ بعدين",
+          "highlight": "وفكّ",
+          "kicker": "Harvest Now, Decrypt Later"
         }
       },
       "transition": "fade",
@@ -5987,7 +6427,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+          "line": "تفتحها كلها… مرة وحدة",
+          "highlight": "مرة"
         }
       },
       "transition": "fade",
@@ -6104,9 +6545,10 @@
       "estSeconds": 8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+          "text": "رسالة مقفولة… بالمخزن",
+          "sub": "ومستنّي المفتاح"
         }
       },
       "transition": "fade",
@@ -6198,9 +6640,13 @@
       "estSeconds": 4.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
         "props": {
-          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+          "src": "thumbs/photo_nsa_hq.jpg",
+          "bw": true,
+          "w": 860,
+          "credit": "NSA · public domain",
+          "title": "«عم بصير هسا»"
         }
       },
       "transition": "fade",
@@ -6287,9 +6733,11 @@
       "estSeconds": 5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "StatCounter",
         "props": {
-          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+          "value": 10,
+          "suffix": " سنين",
+          "label": "رسالة اليوم… ممكن تنقرا بعد"
         }
       },
       "transition": "fade",
@@ -6401,9 +6849,14 @@
       "estSeconds": 7.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "NameWall",
         "props": {
-          "title": "الفصل ٥ · اجمع هسا… افكّ بعدين"
+          "names": [
+            "أسرار دول",
+            "ملفات طبية",
+            "أسرار شركات"
+          ],
+          "title": "مش رسالة عادية"
         }
       },
       "transition": "fade",
@@ -6480,9 +6933,12 @@
       "estSeconds": 4,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "LogoScene",
         "props": {
-          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+          "logos": [
+            "bitcoin"
+          ],
+          "caption": "ليش البيتكوين بالذات؟"
         }
       },
       "transition": "fade",
@@ -6571,7 +7027,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+          "line": "البيتكوين ما إله مدير",
+          "highlight": "مدير"
         }
       },
       "transition": "fade",
@@ -6752,9 +7209,17 @@
       "estSeconds": 6,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+          "run": "exposed",
+          "step": 0,
+          "cues": [
+            [
+              81,
+              93,
+              161
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -6861,9 +7326,19 @@
       "estSeconds": 7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+          "run": "exposed",
+          "step": 1,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              30,
+              121
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -6985,9 +7460,22 @@
       "estSeconds": 8.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+          "run": "exposed",
+          "step": 2,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              50,
+              202
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -7109,9 +7597,25 @@
       "estSeconds": 8.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+          "run": "exposed",
+          "step": 3,
+          "cues": [
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              -9999
+            ],
+            [
+              94,
+              148
+            ]
+          ]
         }
       },
       "transition": "fade",
@@ -7233,9 +7737,11 @@
       "estSeconds": 7.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Headline",
         "props": {
-          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+          "date": "هدف: آخر يناير 2027",
+          "headline": "BIP-360 · BIP-361",
+          "kicker": "9 مطورين"
         }
       },
       "transition": "fade",
@@ -7362,9 +7868,14 @@
       "estSeconds": 9,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Checklist",
         "props": {
-          "title": "الفصل ٦ · ليش البيتكوين أول واحد بيرجف؟"
+          "title": "الحل جاي",
+          "items": [
+            "تمويل وتجارب: BlackRock · Fidelity · Coinbase",
+            "Fireblocks: قفل جديد من هسا"
+          ],
+          "checked": true
         }
       },
       "transition": "fade",
@@ -7448,7 +7959,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٧ · الوجه التاني للقصة"
+          "line": "خلينا نكون منصفين",
+          "highlight": "منصفين"
         }
       },
       "transition": "fade",
@@ -7555,9 +8067,12 @@
       "estSeconds": 7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MythStamp",
         "props": {
-          "title": "الفصل ٧ · الوجه التاني للقصة"
+          "claim": "تهديد فوري وواسع؟",
+          "big": "لأ",
+          "stamp": "رسمي",
+          "source": "NSA · ONCD · CISA"
         }
       },
       "transition": "fade",
@@ -7666,7 +8181,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٧ · الوجه التاني للقصة"
+          "line": "التشفير الجديد… لسا من أقوى الموجود",
+          "highlight": "أقوى"
         }
       },
       "transition": "fade",
@@ -7808,9 +8324,13 @@
       "estSeconds": 9.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "LogoScene",
         "props": {
-          "title": "الفصل ٧ · الوجه التاني للقصة"
+          "logos": [
+            "nist"
+          ],
+          "caption": "أول معايير التشفير الجديد · 2024",
+          "size": 360
         }
       },
       "transition": "fade",
@@ -7942,9 +8462,17 @@
       "estSeconds": 7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "LogoScene",
         "props": {
-          "title": "الفصل ٧ · الوجه التاني للقصة"
+          "logos": [
+            "signal",
+            "imessage"
+          ],
+          "cues": [
+            30,
+            40
+          ],
+          "caption": "سيجنال 2023 و أبل 2024"
         }
       },
       "transition": "fade",
@@ -8063,7 +8591,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٧ · الوجه التاني للقصة"
+          "line": "القفل الجديد فوق القديم",
+          "highlight": "فوق"
         }
       },
       "transition": "fade",
@@ -8185,9 +8714,11 @@
       "estSeconds": 8.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Headline",
         "props": {
-          "title": "الفصل ٧ · الوجه التاني للقصة"
+          "date": "6 ديسمبر 2026",
+          "headline": "X Money: تشفير مقاوم للكمّ",
+          "kicker": "X"
         }
       },
       "transition": "fade",
@@ -8296,7 +8827,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٧ · الوجه التاني للقصة"
+          "line": "السباق بلّش من سنين",
+          "highlight": "سنين"
         }
       },
       "transition": "fade",
@@ -8365,7 +8897,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٨ · شو بتعمل إنت؟"
+          "line": "شو بتعمل إنت؟",
+          "highlight": "إنت"
         }
       },
       "transition": "fade",
@@ -8462,9 +8995,13 @@
       "estSeconds": 6,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Checklist",
         "props": {
-          "title": "الفصل ٨ · شو بتعمل إنت؟"
+          "title": "شو بتعمل إنت؟",
+          "items": [
+            "حدّث تلفونك ومتصفحك وتطبيقاتك"
+          ],
+          "pose": "expressive-cartoon-avatar-explaining-with-open-hands"
         }
       },
       "transition": "fade",
@@ -8581,9 +9118,14 @@
       "estSeconds": 8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Checklist",
         "props": {
-          "title": "الفصل ٨ · شو بتعمل إنت؟"
+          "title": "شو بتعمل إنت؟",
+          "items": [
+            "حدّث تلفونك ومتصفحك وتطبيقاتك",
+            "لا تصدّق أول خبر"
+          ],
+          "pose": "expressive-cartoon-avatar-explaining-with-open-hands"
         }
       },
       "transition": "fade",
@@ -8730,9 +9272,15 @@
       "estSeconds": 11,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Checklist",
         "props": {
-          "title": "الفصل ٨ · شو بتعمل إنت؟"
+          "title": "شو بتعمل إنت؟",
+          "items": [
+            "حدّث تلفونك ومتصفحك وتطبيقاتك",
+            "لا تصدّق أول خبر",
+            "لا تستعمل نفس العنوان مرتين"
+          ],
+          "pose": "expressive-cartoon-avatar-explaining-with-open-hands"
         }
       },
       "transition": "fade",
@@ -8864,9 +9412,16 @@
       "estSeconds": 9.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Checklist",
         "props": {
-          "title": "الفصل ٨ · شو بتعمل إنت؟"
+          "title": "شو بتعمل إنت؟",
+          "items": [
+            "حدّث تلفونك ومتصفحك وتطبيقاتك",
+            "لا تصدّق أول خبر",
+            "لا تستعمل نفس العنوان مرتين",
+            "اسأل: حسب أي معيار؟"
+          ],
+          "pose": "expressive-cartoon-avatar-explaining-with-open-hands"
         }
       },
       "transition": "fade",
@@ -8965,7 +9520,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٨ · شو بتعمل إنت؟"
+          "line": "مش نصيحة مالية",
+          "highlight": "مالية"
         }
       },
       "transition": "fade",
@@ -9082,9 +9638,18 @@
       "estSeconds": 8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Checklist",
         "props": {
-          "title": "الفصل ٨ · شو بتعمل إنت؟"
+          "title": "شو بتعمل إنت؟",
+          "items": [
+            "حدّث تلفونك ومتصفحك وتطبيقاتك",
+            "لا تصدّق أول خبر",
+            "لا تستعمل نفس العنوان مرتين",
+            "اسأل: حسب أي معيار؟",
+            "الذعر بيكلّف أكتر من الخطر"
+          ],
+          "pose": "expressive-cartoon-avatar-explaining-with-open-hands",
+          "checked": true
         }
       },
       "transition": "fade",
@@ -9153,7 +9718,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٩ · القفل عم يتبدّل"
+          "line": "القصة مش إنه القفل انكسر",
+          "highlight": "انكسر"
         }
       },
       "transition": "fade",
@@ -9245,9 +9811,13 @@
       "estSeconds": 5.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
         "props": {
-          "title": "الفصل ٩ · القفل عم يتبدّل"
+          "src": "thumbs/photo_nsa_hq.jpg",
+          "bw": true,
+          "w": 860,
+          "credit": "NSA · public domain",
+          "title": "تذكّر الرسالة؟"
         }
       },
       "transition": "fade",
@@ -9319,9 +9889,10 @@
       "estSeconds": 3.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ٩ · القفل عم يتبدّل"
+          "text": "إنذار حريق",
+          "sub": "قبل ما تشبّ النار"
         }
       },
       "transition": "fade",
@@ -9534,7 +10105,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٩ · القفل عم يتبدّل"
+          "line": "بيلاقي الثغرات… وبيسكّرها",
+          "highlight": "بيسكّرها"
         }
       },
       "transition": "fade",
@@ -9628,7 +10200,8 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٩ · القفل عم يتبدّل"
+          "line": "القفل عم يتبدّل… قبل ما الحرامي يوصل",
+          "highlight": "يتبدّل"
         }
       },
       "transition": "fade",
@@ -9732,7 +10305,9 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٩ · القفل عم يتبدّل"
+          "line": "إنت بتثق بالبيتكوين؟",
+          "highlight": "بتثق",
+          "kicker": "احكيلي بالتعليقات"
         }
       },
       "transition": "fade",
@@ -9776,7 +10351,7 @@
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٩ · القفل عم يتبدّل"
+          "line": "Peace."
         }
       },
       "transition": "fade",
