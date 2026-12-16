@@ -31,7 +31,8 @@ const ms = (f) => Math.round(Number(execFileSync('ffprobe', ['-v', 'error', '-sh
 
 const credits = () => {
   const r = spawnSync('gflow', ['credits', 'user'], {encoding: 'utf8'});
-  const n = (r.stdout + r.stderr).match(/Credits:\s*(\d+)/);
+  if (r.error) { console.log(`   ⚠️  could not start gflow: ${r.error.message}`); return null; }
+  const n = `${r.stdout ?? ''}${r.stderr ?? ''}`.match(/Credits:\s*(\d+)/);
   return n ? Number(n[1]) : null;
 };
 
@@ -41,6 +42,7 @@ const gflow = (args) => {
   console.log(`   $ gflow ${args.map((a) => (a.includes(' ') ? JSON.stringify(a.slice(0, 60) + '…') : a)).join(' ')}`);
   if (dry) return true;
   const r = spawnSync('gflow', args, {encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe']});
+  if (r.error) { console.log(`   ⚠️  could not start gflow: ${r.error.message}`); lastExit = 11; return false; }
   lastExit = r.status;
   if (r.status !== 0) {
     const out = (r.stderr || r.stdout).trim();
