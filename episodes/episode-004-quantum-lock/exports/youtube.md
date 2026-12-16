@@ -8,8 +8,8 @@ Video: `out/episode-004.mp4` (9:35) · Subtitles: `subtitles.ar.srt` · Chapters
 3. ليش البيتكوين خسر نص قيمته بشهر؟
 
 ## Thumbnails (Test & Compare)
-- `thumbnail_quantum_night_side.jpg` / `_night_center` / `_paper_side` / `_paper_center` — NSA building behind «الكمّي» (variants)
-- **`thumbnail_word_quantum.jpg` — «الحاسوب / الكمّي» + NSA building + the 8 companies (Mahmoud's pick, upload first)**
+- **`thumbnail_quantum_computer_night.jpg` — «الحاسوب / الكمّي» (90% width) + quantum computer hanging from the top + 8 logos (OpenAI/Anthropic big). Upload first**
+- `thumbnail_quantum_computer_paper.jpg` — same on paper
 - `thumbnail_word_lock.jpg` — «القفل» + Bitcoin in the gap + host (paper) → pairs with title 1
 - `thumbnail_word_broken_dark.jpg` — «انكسر؟» + Bitcoin + surprised host (night) → pairs with title 2/3
 

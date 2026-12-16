@@ -22,11 +22,12 @@ export type ThumbnailWordProps = {
   wordY?: number;             // move the word up (−) / down (+), px
   wordX?: number;             // move the word left (−) / right (+), px
   texts?: {text: string; x: number; y: number; size: number; color?: string; shadow?: string; rotate?: number; font?: string}[];  // extra words placed by centre (px), in front
+  lineGap?: number;           // px between lines (negative = tighter)
   stickers?: {src: string; x: number; y: number; size: number; rotate?: number; behind?: boolean}[];  // logos/objects placed by centre (px), in front (behind: true → under the words)
   host?: {src: string; height?: number; side?: 'left' | 'right'; flip?: boolean};  // the channel host as a second figure
 };
 
-export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg = 'paper', color, subjectHeight = 640, subjectX = 0, size = 300, badge = [], subjectRaw = false, subjectY = -10, host, wordY = 0, wordX = 0, stickers = [], texts = []}) => {
+export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg = 'paper', color, subjectHeight = 640, subjectX = 0, size = 300, badge = [], subjectRaw = false, subjectY = -10, host, wordY = 0, wordX = 0, stickers = [], texts = [], lineGap = -10}) => {
   const word = color ?? (bg === 'paper' ? '#D8431B' : C.orange);
   const shadow = bg === 'paper' ? '#2a0d05' : '#000';
   return (
@@ -42,7 +43,7 @@ export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg 
       <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 0, transform: `translate(${wordX}px, ${wordY}px)`}}>
         {lines.map((l, i) => (
           <div key={i} style={{direction: 'rtl', fontFamily: 'Lalezar', fontSize: size, lineHeight: lines.length > 1 ? 0.95 : 1.1, color: word,
-            whiteSpace: 'nowrap', textShadow: `14px 14px 0 ${shadow}`, marginTop: lines.length > 1 && i ? -10 : 0}}>{l}</div>
+            whiteSpace: 'nowrap', textShadow: `14px 14px 0 ${shadow}`, marginTop: lines.length > 1 && i ? lineGap : 0}}>{l}</div>
         ))}
       </AbsoluteFill>
       <Img src={staticFile(subject)} style={{position: 'absolute', left: `calc(50% + ${subjectX}px)`, bottom: subjectY, height: subjectHeight,
