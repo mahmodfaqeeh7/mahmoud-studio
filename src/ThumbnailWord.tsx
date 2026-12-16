@@ -22,7 +22,7 @@ export type ThumbnailWordProps = {
   wordY?: number;             // move the word up (−) / down (+), px
   wordX?: number;             // move the word left (−) / right (+), px
   texts?: {text: string; x: number; y: number; size: number; color?: string; shadow?: string; rotate?: number; font?: string}[];  // extra words placed by centre (px), in front
-  stickers?: {src: string; x: number; y: number; size: number; rotate?: number}[];  // logos/objects placed by centre (px), in front
+  stickers?: {src: string; x: number; y: number; size: number; rotate?: number; behind?: boolean}[];  // logos/objects placed by centre (px), in front (behind: true → under the words)
   host?: {src: string; height?: number; side?: 'left' | 'right'; flip?: boolean};  // the channel host as a second figure
 };
 
@@ -35,6 +35,10 @@ export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg 
       <AbsoluteFill style={{background: bg === 'paper'
         ? 'radial-gradient(circle at 50% 45%, rgba(255,255,255,.55), rgba(0,0,0,.10) 85%)'
         : `radial-gradient(circle at 50% 40%, ${C.navy}, ${C.night} 75%)`}} />
+      {stickers.filter((st) => st.behind).map((st) => (
+        <Img key={st.src + st.x} src={staticFile(st.src)} style={{position: 'absolute', left: st.x - st.size / 2, top: st.y - st.size / 2, width: st.size,
+          transform: `rotate(${st.rotate ?? 0}deg)`, filter: 'drop-shadow(0 10px 18px rgba(0,0,0,.45))'}} />
+      ))}
       <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', flexDirection: 'column', gap: 0, transform: `translate(${wordX}px, ${wordY}px)`}}>
         {lines.map((l, i) => (
           <div key={i} style={{direction: 'rtl', fontFamily: 'Lalezar', fontSize: size, lineHeight: lines.length > 1 ? 0.95 : 1.1, color: word,
@@ -52,7 +56,7 @@ export const ThumbnailWord: React.FC<ThumbnailWordProps> = ({lines, subject, bg 
         <div key={t.text + t.x} style={{position: 'absolute', left: t.x, top: t.y, transform: `translate(-50%, -50%) rotate(${t.rotate ?? 0}deg)`, direction: t.font ? 'ltr' : 'rtl', fontFamily: t.font ?? 'Lalezar', fontWeight: t.font ? 800 : undefined,
           fontSize: t.size, lineHeight: 1.1, whiteSpace: 'nowrap', color: t.color ?? word, textShadow: `${Math.round(t.size / 22)}px ${Math.round(t.size / 22)}px 0 ${t.shadow ?? shadow}`}}>{t.text}</div>
       ))}
-      {stickers.map((st) => (
+      {stickers.filter((st) => !st.behind).map((st) => (
         <Img key={st.src + st.x} src={staticFile(st.src)} style={{position: 'absolute', left: st.x - st.size / 2, top: st.y - st.size / 2, width: st.size,
           transform: `rotate(${st.rotate ?? 0}deg)`, filter: 'drop-shadow(0 10px 18px rgba(0,0,0,.45))'}} />
       ))}
