@@ -110,7 +110,9 @@
         "prompt": "A dark trading room at night, wall of screens glowing with falling red candlestick charts, reflections on a glass desk, one golden coin on the desk slowly tipping over. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
         "fallback": {
           "text": "بيوم واحد"
-        }
+        },
+        "asset": "episodes/episode-004-quantum-lock/visuals/B01_v1.mp4",
+        "assetMs": 8000
       },
       "transition": "fade",
       "history": [
@@ -122,6 +124,11 @@
           "preset": "V4",
           "seed": 4242,
           "take": "c0_1"
+        },
+        {
+          "at": "2026-12-16T19:11:37.012Z",
+          "what": "veo",
+          "file": "episodes/episode-004-quantum-lock/visuals/B01_v1.mp4"
         }
       ]
     },
@@ -2613,7 +2620,9 @@
         "prompt": "Over-the-shoulder close-up of a hand holding a smartphone in a dark room, the screen glow reflecting faint moving lock shapes, no readable screen content. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
         "fallback": {
           "text": "قفل بالخلفية"
-        }
+        },
+        "asset": "episodes/episode-004-quantum-lock/visuals/B23_v1.mp4",
+        "assetMs": 8000
       },
       "transition": "fade",
       "history": [
@@ -2625,6 +2634,11 @@
           "preset": "V4",
           "seed": 4242,
           "take": "c2_1"
+        },
+        {
+          "at": "2026-12-16T19:24:14.299Z",
+          "what": "veo",
+          "file": "episodes/episode-004-quantum-lock/visuals/B23_v1.mp4"
         }
       ]
     },
@@ -3733,7 +3747,9 @@
         "prompt": "A golden quantum computer dilution refrigerator, the 'chandelier' of copper plates and coiled cables, hanging in a dark lab, faint cold mist, slow orbit around it. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
         "fallback": {
           "text": "الحاسوب الكمّي"
-        }
+        },
+        "asset": "episodes/episode-004-quantum-lock/visuals/B33_v1.mp4",
+        "assetMs": 8000
       },
       "transition": "fade",
       "history": [
@@ -3745,6 +3761,11 @@
           "preset": "V4",
           "seed": 4242,
           "take": "c3_1"
+        },
+        {
+          "at": "2026-12-16T19:07:51.517Z",
+          "what": "veo",
+          "file": "episodes/episode-004-quantum-lock/visuals/B33_v1.mp4"
         }
       ]
     },
@@ -7113,7 +7134,9 @@
         "prompt": "A night globe of the Earth seen from space, thousands of tiny lights in cities connecting with thin lines as if voting together. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
         "fallback": {
           "text": "آلاف الناس لازم يوافقوا"
-        }
+        },
+        "asset": "episodes/episode-004-quantum-lock/visuals/B65_v1.mp4",
+        "assetMs": 8000
       },
       "transition": "fade",
       "history": [
@@ -7125,6 +7148,11 @@
           "preset": "V4",
           "seed": 4242,
           "take": "c6_1"
+        },
+        {
+          "at": "2026-12-16T19:26:29.352Z",
+          "what": "veo",
+          "file": "episodes/episode-004-quantum-lock/visuals/B65_v1.mp4"
         }
       ]
     },
@@ -10002,7 +10030,9 @@
         "prompt": "Close-up of hands replacing an old glowing padlock on a heavy door with a new one made of light, while far down a dark corridor a shadowy figure slowly approaches. Cinematic shot, dark navy color grade, cobalt blue light with one warm orange accent, shallow depth of field, slow camera move, 16:9, no text, no logos, no recognizable faces.",
         "fallback": {
           "text": "القفل عم يتبدّل"
-        }
+        },
+        "asset": "episodes/episode-004-quantum-lock/visuals/B90_v1.mp4",
+        "assetMs": 8000
       },
       "transition": "fade",
       "history": [
@@ -10014,6 +10044,11 @@
           "preset": "V4",
           "seed": 4242,
           "take": "c9_2"
+        },
+        {
+          "at": "2026-12-16T19:09:40.307Z",
+          "what": "veo",
+          "file": "episodes/episode-004-quantum-lock/visuals/B90_v1.mp4"
         }
       ]
     },
@@ -10369,12 +10404,5 @@
     }
   ],
   "shorts": [],
-  "pendingPatch": [
-    "B57",
-    "B04",
-    "B41",
-    "B45",
-    "B17"
-  ],
-  "needsFullRender": true
+  "pendingPatch": []
 }
