@@ -1,11 +1,11 @@
 ---
-
-> **Rule (Mahmoud, Dec 2026): the host character is NOT the default.** The channel isn't a known brand yet, so his face doesn't make people click. Use the SUBJECT instead: a real object/photo/logo the story is about (goldfish bowl, cigarette + tobacco brands, phones + app logos, a quantum computer…). Use the character only when Mahmoud asks for it.
 name: mahmoud-thumbnail
 description: Design and render YouTube thumbnails for the channel "Mahmoud.exe | محمود" — the "one giant word" style (huge heavy Arabic word, B&W subject standing inside it) plus the cinematic AI-background style. Use for any thumbnail request, A/B thumbnail sets, or reviewing a thumbnail idea.
 ---
 
 # Mahmoud.exe thumbnails
+
+> **Rule (Mahmoud, Dec 2026): the host character is NOT the default.** The channel isn't a known brand yet, so his face doesn't make people click. Use the SUBJECT instead: a real object/photo/logo the story is about (goldfish bowl, cigarette + tobacco brands, phones + app logos, a quantum computer…). Use the character only when Mahmoud asks for it.
 
 Two styles. Default to **A (one giant word)**; use **B** when a strong cinematic image is the whole idea.
 Make 2–3 options per episode for YouTube Test & Compare (it picks the winner by watch time share). Each option must be a different idea, not a small tweak.
