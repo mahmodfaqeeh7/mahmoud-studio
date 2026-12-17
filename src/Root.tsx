@@ -16,6 +16,7 @@ import {BoardDemo, BOARD_DEMO_FRAMES} from './board/BoardDemo';
 import {PriceChart} from './scenes/PriceChart';
 import {VoxDemo, VOX_DEMO_FRAMES} from './board/VoxDemo';
 import {BubbleDemo, BUBBLE_DEMO_FRAMES} from './board/BubbleDemo';
+import {RevealsDemo, REVEALS_DEMO_FRAMES} from './board/RevealsDemo';
 import btcDec2026 from '../episodes/episode-004-quantum-lock/data/btc-dec-2026.json';
 import {Solo001, SOLO001, soloTimeline} from './board/Solo001';
 import {Solo002, SOLO002} from './board/Solo002';
@@ -43,6 +44,7 @@ export const Root: React.FC = () => (
           calculateMetadata={({props}) => ({durationInFrames: soloTimeline(props.manifest).totalFrames})} />
       </Folder>
       <Composition id="PriceChartPreview" component={PriceChart} durationInFrames={240} fps={30} width={1920} height={1080} defaultProps={btcDec2026} />
+      <Composition id="RevealsDemo" component={RevealsDemo} durationInFrames={REVEALS_DEMO_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="BubbleDemo" component={BubbleDemo} durationInFrames={BUBBLE_DEMO_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="VoxDemo" component={VoxDemo} durationInFrames={VOX_DEMO_FRAMES} fps={30} width={1920} height={1080} />
       <Composition id="BoardDemo" component={BoardDemo} durationInFrames={BOARD_DEMO_FRAMES} fps={30} width={1920} height={1080} />
