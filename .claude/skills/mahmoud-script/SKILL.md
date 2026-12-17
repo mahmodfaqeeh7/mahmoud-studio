@@ -39,6 +39,9 @@ A script is good when it sounds like Mahmoud talking to a friend about something
 - Real people: tell their story fairly, no invented quotes, no mocking of private people.
 - No copyrighted lyrics, film quotes or clip dialogue in the script.
 - End every long episode with a callback to the cold open + one question for the comments.
+- **Channel intro line (every long episode, Mahmoud Dec 2026):** right after the cold open, one line spoken over the channel intro animation, e.g. «أنا محمود. وهون، كل أسبوع، بنفكّك قصة من عالم التكنولوجيا والذكاء الاصطناعي… وعقل الإنسان.» (vary the wording a little per episode; keep it ≤ 7 s). In the manifest it is its own beat right after `introAfter` with `visual.component: "Intro"` (Episode then skips the silent intro).
+- **Two subscribe asks (every long episode):** (1) mid-video, right after a payoff moment at ~35–45 %, tied to what's coming next («إذا فهمت … لهون، اشترك بالقناة. لأنه الجاي…»); (2) at the end, after the comment question and before «Peace.». One sentence each, never begging, never at the very start. Visual: `Character` pointing/waving with caption «اشترك بالقناة».
+- Use line ids `cx-1/2/3` for these when adding them to a finished episode, so only they get voiced (0 re-takes of approved chapters).
 
 ## Board runs
 Mark 3–4 min per episode of explaining passages with `[BOARD]` … `[/BOARD]` (runs of 40–90 s). Lines inside should build an argument step by step (claim → evidence → twist → number) so each line can become one board moment. Details: skill `mahmoud-board`.

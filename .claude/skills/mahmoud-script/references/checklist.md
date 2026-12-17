@@ -5,6 +5,8 @@
 - [ ] Every fact has a line in `research/sources.md` (link + what it says). No `[VERIFY]` left in lines that will be voiced.
 - [ ] Studies: sample size, what was measured, and limits are stated correctly.
 - [ ] There is an "other side" chapter and a practical chapter.
+- [ ] Channel intro line about Mahmoud right after the cold open (over the Intro animation).
+- [ ] Subscribe ask #1 mid-video (~35–45 %, after a payoff) and #2 at the end before «Peace.».
 - [ ] Ending calls back the cold open + asks one comment question + «Peace.»
 - [ ] Length: 1,150–1,400 words (count only the `[cX-n]` lines). Never under 1,050.
 

@@ -654,6 +654,26 @@
       ]
     },
     {
+      "id": "B06i",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "cx-1",
+          "text": "أنا محمود. وهون، كل أسبوع، بنفكّك قصة من عالم التكنولوجيا والذكاء الاصطناعي… وعقل الإنسان."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "Intro",
+        "props": {}
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
       "id": "B07",
       "version": 1,
       "status": "script",
@@ -4917,6 +4937,29 @@
           "take": "c3_4"
         }
       ]
+    },
+    {
+      "id": "B43s",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الحرامي اللي ما بيجرّب كل المفاتيح",
+      "lines": [
+        {
+          "id": "cx-2",
+          "text": "إذا فهمت القفل والحرامي لهون، اشترك بالقناة. لأنه الجاي… بيخصّك إنت."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "Character",
+        "props": {
+          "pose": "confident-anime-presenter-pointing-right",
+          "caption": "اشترك بالقناة"
+        }
+      },
+      "transition": "fade",
+      "history": []
     },
     {
       "id": "B44",
@@ -10357,6 +10400,29 @@
           "take": "c9_3"
         }
       ]
+    },
+    {
+      "id": "B93s",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٩ · القفل عم يتبدّل",
+      "lines": [
+        {
+          "id": "cx-3",
+          "text": "وإذا بدك تضل فاهم شو عم يصير بهالسباق، اشترك. لأنه القصة هاي… لسا ما خلصت."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "Character",
+        "props": {
+          "pose": "friendly-waving-anime-avatar",
+          "caption": "اشترك بالقناة"
+        }
+      },
+      "transition": "fade",
+      "history": []
     },
     {
       "id": "B94",

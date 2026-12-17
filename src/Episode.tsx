@@ -86,20 +86,22 @@ export const Episode: React.FC<EpisodeProps> = ({manifest: full, subtitles = tru
       <Intro />
     </TransitionSeries.Sequence>
   );
+  // A scene whose visual is the channel Intro carries the "who am I" line → no separate silent intro.
+  const introScene = manifest.scenes.some((s) => s.visual?.type === 'remotion' && s.visual.component === 'Intro');
   return (
     <AbsoluteFill style={{background: C.night}}>
       <TransitionSeries>
         {manifest.scenes.flatMap((s, i) => {
           const prev = manifest.scenes[i - 1];
           const items = [];
-          if (i === 0 && !manifest.introAfter) items.push(introSeq('intro-first'), transition(`${s.id}-t`, s.transition));
+          if (i === 0 && !manifest.introAfter && !introScene) items.push(introSeq('intro-first'), transition(`${s.id}-t`, s.transition));
           else if (i > 0) items.push(transition(`${s.id}-t`, s.transition));
           items.push(
             <TransitionSeries.Sequence key={s.id} durationInFrames={sceneFrames(s, manifest.fps)}>
               <SceneBlock scene={s} showSubs={subtitles} newChapter={!prev || prev.chapter !== s.chapter} episodeId={manifest.id} />
             </TransitionSeries.Sequence>,
           );
-          if (manifest.introAfter === s.id) items.push(transition('intro-t', 'fade'), introSeq('intro-after'));
+          if (manifest.introAfter === s.id && !introScene) items.push(transition('intro-t', 'fade'), introSeq('intro-after'));
           return items;
         })}
         {outro && transition('outro-t', 'fade')}

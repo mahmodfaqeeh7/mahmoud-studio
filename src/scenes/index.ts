@@ -26,10 +26,11 @@ import {Timeline} from './Timeline';
 import {TitleCard} from './TitleCard';
 import {VerdictBoard} from './VerdictBoard';
 import {Viewfinder} from './Viewfinder';
+import {Intro} from '../components/Intro';
 
 // Components the manifest can name in `visual.component`.
 export const SCENES: Record<string, React.FC<any>> = {
-  PriceChart, VoxScene, LogoScene, BoardRun, TitleCard, StatCounter, Timeline, Character, ImageScene, Viewfinder, Checklist, CycleDiagram, SplitVerdict,
+  Intro, PriceChart, VoxScene, LogoScene, BoardRun, TitleCard, StatCounter, Timeline, Character, ImageScene, Viewfinder, Checklist, CycleDiagram, SplitVerdict,
   NameMorph, FactCard, NameWall, DocumentCard, Headline, VerdictBoard, MoodScene,
   AIChat, IdentityPrint, DiversityCollapse, FeedSameness, BrainBars,
   MythStamp, PhoneFeed, WarningLabel, Stopwatch,
