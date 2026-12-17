@@ -6,16 +6,17 @@ You are the production director for my NEW YouTube channel. I'm the creative dir
 We already built a full AI production studio for my first channel (Mahmoud.exe | محمود). Reuse its engine, NOT its identity.
 
 **Source repo (read-only reference):** `mahmodfaqeeh7/mahmoud-studio` (public)
-**New repo (we work here):** `<OWNER>/<NEW-REPO>` (private)
-**Channel name:** `<NAME>` · **Language:** `<Arabic (Jordanian/Levantine) | English>` · **Audience:** teens 13+ (NOT "Made for Kids")
+**New repo (we work here):** `mahmodfaqeeh7/funwithumhum` (private)
+**Channel name:** `Humhum family` · **Language:** `<Arabic (Jordanian/Levantine) | English>` · **Audience:** teens 13+ (NOT "Made for Kids")
 
 ## 0. First steps in this session
 1. Attach both repos. Read the source repo's `CLAUDE.md`, `docs/PLAYBOOK.md`, and the skills listed in §3 before writing anything.
-2. Ask me only what you can't decide: channel name, language, the 2–3 recurring original characters, the look (palette + fonts).
+2. Ask me only what you can't decide: language, the family members around Humhum, the look (palette + fonts).
 3. Scaffold the new repo (§2), make it build (`npm run typecheck`, one still, one 10-s test render), then write `CLAUDE.md` for the new channel.
 4. Propose 10 story ideas (5 «In this town», 5 «What if») + 2 original characters, then wait for my pick.
 
 ## 1. What the channel is
+**Main character: Humhum** — a little chubby, funny, lovable and smart. He's the one who gets himself into problems and then solves them (often with a clever idea, and a lesson the viewer feels, not a lecture). Every story centres on him; the rest of the **Humhum family** (and a few town characters) are the recurring cast. Design Humhum first: a strong simple silhouette, readable at thumbnail size, expressive face, 10+ poses/expressions (worried, «aha!», proud, scared, laughing, thinking), in BOTH styles (cartoon + blocky). He is the channel's brand — unlike the first channel, here the character IS the thumbnail subject.
 - Story channel for teens 13+: **«In this town…»** (a town with one strange rule → escalating consequences → twist/meaning at the end) and **«What if…»** (what if the sun disappeared / phones stopped / everyone could read minds… told as a story, grounded in real science/psychology where possible).
 - **Formats:** Shorts (25–55 s, hook in the first 1–2 s, loop ending) + long videos (8–12 min story episodes). Both.
 - **Two visual styles, alternating per episode:** (A) your own cartoon drawings (original characters, SVG/React in Remotion), (B) **blocky / voxel-style original characters** (our own design; NO Roblox logo, avatar, UI or game footage).
@@ -72,12 +73,12 @@ We already built a full AI production studio for my first channel (Mahmoud.exe |
 
 **Thumbnails & metadata**
 - One giant heavy word (Lalezar — no Latin glyphs; use `font: "Inter"` in `texts` for digits/Latin), hook question small on top + answer big (Shorts covers).
-- **No host/character face by default**: use the story's subject/object. (Here: the story's own original character can be the subject, but the idea/object must read first.)
+- First channel rule was "no host face" — here it's the opposite: **Humhum's expression + the problem object** is the thumbnail (e.g. Humhum panicking next to the strange thing of the town).
 - Title ≠ thumbnail text; A/B 2–3 thumbnails (Test & Compare).
 - Metadata per video: 3 title options, description with chapters (0:00 first), search terms in the first lines, tags, pinned comment, Altered content = Yes when synthetic voice/visuals look realistic.
 - Shorts: "Related video" link to the long episode; post Shorts on the days between long episodes. Consistency > frequency; 1 long/week to start.
 
 ## 4. Deliverables of the first session
 - New repo scaffolded, building, pushed; `CLAUDE.md` + `docs/PLAYBOOK.md` for this channel; house skills: `<channel>-script`, `<channel>-board` (two styles: cartoon + blocky), `<channel>-short`, `<channel>-thumbnail`.
-- Brand: name, palette, fonts, intro/outro, 2–3 original characters (cartoon + blocky versions) as reusable React components with poses.
+- Brand: palette, fonts, intro/outro, **Humhum** + 2–3 family members (cartoon + blocky versions) as reusable React components with poses and expressions.
 - 10 ideas → I pick → script for the first Short + first long episode → my approval → voice → render.
