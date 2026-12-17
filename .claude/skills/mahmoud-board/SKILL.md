@@ -64,3 +64,7 @@ New blocks are welcome (map pin, timeline, quote card, logo tile, photo with tap
 ## Status / next step
 - The demo is hand-placed (fixed frames, silent). **Next (episode 4):** turn it into a data-driven engine — a `board` visual type in the manifest (moments + items, positions relative to the previous moment, triggers from word timings) rendered by a `BoardRun` component, so Claude writes JSON per run instead of code.
 - Keep improving: Mahmoud wants it "better and better" — review each episode's board runs with him and update this skill with what he liked/disliked.
+
+## Bubble reveal + pop SFX (Mahmoud, Dec 2026)
+`src/board/bubble.tsx`: `<Bubble at x y w sfx out>` / `<BubbleImg src card|round>` — the thing appears suddenly with an elastic overshoot (0→1.22→.92→1), a ring burst and flying dots, synced to a sound; `out` pops it away (pop_low). Works inside a board run (logos, photos, a stamp-like label) or alone on the cinematic background (cut-out object in the centre, small cards popping around it). Sounds (free, generated locally): `public/sfx/pop, pop_hi, pop_low, bubble, whoosh_soft, click`.
+Rules: one pop per item, items 4–6 frames apart in a series (alternate pop / pop_hi), the hero item gets `bubble`; numbers use `click` and no ring; keep SFX volume ≈ 0.5–0.8 under the voice; don't bubble everything — use it for lists of things, real media and reveals, while explanations keep the board's draw-in. Demo: composition `BubbleDemo`.
