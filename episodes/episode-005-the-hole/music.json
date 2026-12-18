@@ -1,0 +1,11 @@
+{
+  "note": "Fill chapters (c0, c1, …) with: mystery | tension | pulse | reflective. Silence ≈5% mid (the twist) + the last lines.",
+  "chapters": {},
+  "intro": "mystery",
+  "outro": "reflective",
+  "silence": [],
+  "volume": {
+    "underVoice": 0.22,
+    "inPauses": 0.5
+  }
+}

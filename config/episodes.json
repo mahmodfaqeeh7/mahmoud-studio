@@ -45,6 +45,12 @@
       "out": "out/solo/solo-003-paper-world.mp4",
       "title": "العالم بعد ما انكسر كل قفل",
       "solo": true
+    },
+    {
+      "id": "episode-005-the-hole",
+      "comp": "E005",
+      "out": "out/episode-005.mp4",
+      "title": "الحفرة | The Platform"
     }
   ]
 }

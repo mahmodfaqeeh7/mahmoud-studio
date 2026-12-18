@@ -1,0 +1,14 @@
+{
+  "id": "episode-005-the-hole",
+  "title": "الحفرة | The Platform",
+  "status": "research",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "introAfter": null,
+  "music": null,
+  "script": "script/script.md",
+  "videoPriority": [],
+  "scenes": [],
+  "shorts": []
+}
