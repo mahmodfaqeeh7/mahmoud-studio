@@ -1,0 +1,11 @@
+«العالم بعد ما انكسر كل قفل» — Mahmoud.exe | محمود
+
+Narration: Mahmoud (his own voice clone, ElevenLabs).
+Picture: drawn entirely in code (three.js 0.170, Canvas2D paper layers). Engine modules paper.js / stage.js / post.js / lib.js
+  adapted from Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar), code under the MIT License.
+Fonts: Amiri (SIL Open Font License 1.1), via Fontsource.
+Music: original score, sampled instruments:
+  VSCO 2 Community Edition (Versilian Studios) — CC0 1.0: cellos, violas, violins, violins tremolo, contrabass, flute, upright piano
+  VCSL (Versilian Community Sample Library) — CC0 1.0: glockenspiel, harp
+  music box: modal synthesis (Lemo-Opuscar pluck.py, MIT).
+Foley: synthesised procedurally (numpy).
