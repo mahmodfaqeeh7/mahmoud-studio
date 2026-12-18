@@ -47,3 +47,36 @@ Video: `out/episode-004.mp4` (9:35) · Subtitles: `subtitles.ar.srt` · Chapters
 ## Settings
 - Altered/synthetic content: **Yes** (realistic AI video clips from Flow/Veo).
 - Shorts (`shorts.json`): post 25, 27, 29 Dec; Related video = this episode.
+
+
+## Shorts (render: `npm run shorts`) — Related video = this episode
+
+### Short 1 · 25 Dec · cover `short1_cover_nsa.jpg`
+**Title:** ليش البيتكوين خسر نص قيمته بشهر؟ 📉
+
+**Description:**
+```
+مش فضيحة… رسالة من وكالة الأمن القومي الأمريكية (NSA) عن الحاسوب الكمّي والتشفير. والقصة كاملة على القناة: «القفل اللي حامي الإنترنت».
+#بيتكوين #الحاسوب_الكمي #shorts
+```
+**Tags:** بيتكوين, سعر البيتكوين, انهيار البيتكوين, الحاسوب الكمي, الكمبيوتر الكمي, وكالة الأمن القومي, NSA, التشفير, bitcoin crash, quantum computer, Mahmoud.exe
+
+### Short 2 · 27 Dec · cover `short2_cover_harvest.jpg`
+**Title:** رسايلك اليوم… ممكن تنقرا بعد 10 سنين 🔐
+
+**Description:**
+```
+Harvest Now, Decrypt Later: ليش جهات بتخزّن بيانات مشفّرة ما بتقدر تقراها؟ القصة كاملة على القناة.
+#التشفير #الحاسوب_الكمي #shorts
+```
+**Tags:** التشفير, الحاسوب الكمي, اجمع هسا وفك بعدين, Harvest Now Decrypt Later, خصوصية, رسائل مشفرة, أمن المعلومات, الأمن السيبراني, quantum computing, encryption, Mahmoud.exe
+
+### Short 3 · 29 Dec · cover `short3_cover_qubits.jpg`
+**Title:** قديش لازم يكون الحاسوب الكمّي كبير؟ ⚛️
+
+**Description:**
+```
+لكسر تشفير البيتكوين بدنا أقل من نص مليون كيوبت… وأقوى جهاز اليوم فيه حوالي 1100. بس المسافة عم تقصر. القصة كاملة على القناة.
+#الحاسوب_الكمي #بيتكوين #shorts
+```
+**Tags:** الحاسوب الكمي, كيوبت, qubits, كسر التشفير, بيتكوين, IBM, حوسبة كمية, quantum computer, Shor algorithm, Mahmoud.exe
