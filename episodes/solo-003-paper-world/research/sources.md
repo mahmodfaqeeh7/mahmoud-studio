@@ -1,0 +1,2 @@
+- Post-quantum cryptography standards published by NIST (FIPS 203/204/205, Aug 2024) — same source as episode-004-quantum-lock/research/sources.md.
+- Everything set in 2035 is explicitly imagined (said on screen and in the voice: «هاد طبعاً تخيّل»).

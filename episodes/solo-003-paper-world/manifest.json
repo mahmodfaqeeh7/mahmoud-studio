@@ -1,0 +1,234 @@
+{
+  "id": "solo-003-paper-world",
+  "title": "العالم بعد ما انكسر كل قفل",
+  "status": "script",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "M01",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-1",
+          "text": "تخيّل تصحى الصبح… وما في ولا قفل بالعالم شغّال."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M02",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-2",
+          "text": "سنة ألفين وخمسة وتلاتين، الحاسوب الكمّي، Quantum Computer، فتح كل تشفير على الإنترنت… مرة وحدة."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M03",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-3",
+          "text": "حسابك بالبنك. كلمات السر. الرسايل. الصور. كله صار مكشوف."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M04",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-4",
+          "text": "البنوك سكّرت أبوابها، والإنترنت… صار مكان ما حدا بيأمنه."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M05",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-5",
+          "text": "أول أسبوع، الناس خافت."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M06",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-6",
+          "text": "بعدين… صار إشي غريب."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M07",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-7",
+          "text": "الناس رجعت للورق."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M08",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-8",
+          "text": "المصاري صارت بالإيد، والرسالة صارت بظرف وطابع."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M09",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-9",
+          "text": "والدكانة رجعت تكتب الدَّين على دفتر."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M10",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-10",
+          "text": "وأبوك رجع يحفظ أرقام التلفونات… براسه."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M11",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-11",
+          "text": "والسر؟ صرت تحكيه وجهاً لوجه… وبس."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M12",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-12",
+          "text": "الحياة صارت أبطأ… بس أهدى. لا إشعارات، ولا سكرين تايم."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M13",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-13",
+          "text": "هاد طبعاً تخيّل. هسا العلماء عم يبنوا أقفال جديدة بتتحمّل الحاسوب الكمّي."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M14",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-14",
+          "text": "بس قلّي إنت: لو صار هيك… رح تزعل؟ ولا ترتاح؟"
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    }
+  ]
+}

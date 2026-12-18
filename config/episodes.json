@@ -38,6 +38,13 @@
       "comp": "E004",
       "out": "out/episode-004.mp4",
       "title": "القفل اللي حامي الإنترنت"
+    },
+    {
+      "id": "solo-003-paper-world",
+      "comp": "Solo003",
+      "out": "out/solo/solo-003-paper-world.mp4",
+      "title": "العالم بعد ما انكسر كل قفل",
+      "solo": true
     }
   ]
 }
