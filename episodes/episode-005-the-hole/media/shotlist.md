@@ -45,3 +45,8 @@ Sources (best → fallback):
 
 ## Our board covers the rest
 Rules/levels diagram (c1-4…c1-7), the descent plan (c4-3…c4-6), Stanford hook (c0-*) = our drawings + archive (Stanford stays our own art).
+
+## Collected so far
+- 17 TMDB stills/posters → `inbox/ep5/stills/tmdb_*.jpg` (Goreng, Trimagasi, Miharu, admin/panna cotta, platform, wise man).
+- 50 IMDb stills listed in `media/imdb_stills.txt` (id|character) → need host `m.media-amazon.com` allowed. Covers Imoguiri, Baharat, Miharu, Mali.
+- Official trailers on YouTube: `Ez0rXJfjnsc` (Trailer), `RlfooqeZcdY` (Main Trailer).
