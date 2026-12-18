@@ -14,4 +14,5 @@ Reviewed before adding: instructions + reference docs; no install scripts were r
 - `lemo-opuscar` — github.com/lemomo-ai/lemo-opuscar · code MIT, docs CC BY-NC 4.0 with a film-making exception ("films you make with the library are yours, commercial films included, and need no credit"). Installed per machine (user-level plugin), not committed: the repo is public.
 - `video-shotcraft` — github.com/Vincentwei1021/video-shotcraft · Apache-2.0 · Remotion shot cards. Installed per machine (100 MB).
 - librosa (ISC) — `tools/beats.py` beat maps.
-- Kept for the Humhum channel: pixelfx (MIT, pixel effects), Blender MCP (MIT, needs Blender), React Three Rapier (MIT, 3D physics), Manim (MIT, math/science animation).
+- pixelfx (MIT) — sprite sheets in public/pixelfx, player src/board/pixel.tsx. Also for the Humhum channel.
+- Kept for the Humhum channel: Blender MCP (MIT, needs Blender), React Three Rapier (MIT, 3D physics), Manim (MIT, math/science animation).

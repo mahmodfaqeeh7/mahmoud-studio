@@ -78,3 +78,6 @@ Rules: one pop per item, items 4–6 frames apart in a series (alternate pop / p
 | **TapeSlap** (scrapbook / Johnny Harris) | photo slapped down by hand (stepped 12 fps), tape on corners, small shake | evidence: tweets, screenshots, headlines, people's photos | paper_slap + tape |
 | ~~ScanReveal~~ (ours, on hold) | orange viewfinder corners, scan line draws the image with RGB split, file-name label types | tech objects, AI, data, anything "digital" | scan |
 Rules: one reveal style per beat (don't mix two on the same item); ~4–5 reveals per minute max; voice stays on top (SFX 0.5–0.7).
+
+## Pixel FX (PixelFX, MIT — github.com/patch-gg/pixelfx)
+`<PixelSprite name at x y scale loop />` (`src/board/pixel.tsx`) plays a PixelFX sprite sheet crisp (nearest-neighbour). Sheets in `public/pixelfx/` (glitch-act, coin-collect, time-stop, ice-shatter (brand blue), emp-blast (brand orange), cartoon-pow). New ones: in a pixelfx checkout `node tools/render.mjs <id> --sheet [--opts '{"palette":[…]}']` (or `node tools/act.mjs <id> --sheet` for effects with the stock character), copy the .png + .json here. 244 effects: `node tools/list.mjs <words>`. Use as small accents (a glitch on a screen, coins for money, time stopping, a lock shattering), integer scales 4–9, not as the main look of the channel. Demo: `PixelDemo`.
