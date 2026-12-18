@@ -81,7 +81,7 @@ We already built a full AI production studio for my first channel (Mahmoud.exe |
 ## 3b. Extra free tools to set up for this channel (reviewed on the first channel)
 - `lemo-opuscar` styles that fit Humhum: brick-toy, crayon-world, isometric-picture-book, rubber-hose, midcentury-toon, paper-popup, lowpoly-island, pixel-rpg, scifi-toon, crayon-book. (Docs CC BY-NC with a film exception: use them to make our films; keep them out of git.)
 - `video-shotcraft` (Apache-2.0) shot cards for camera moves.
-- `pixelfx` (MIT): 244 pixel effects (fire, magic, explosions, UI) — great for the blocky episodes.
+- `pixelfx` (MIT): 244 pixel effects (fire, magic, explosions, UI) — a main ingredient of the blocky episodes (Mahmoud approved). Copy `src/board/pixel.tsx` (`<PixelSprite>` player) and `public/pixelfx/` from mahmoud-studio; render more with `node tools/render.mjs <id> --sheet` / `node tools/act.mjs <id> --sheet` in a pixelfx checkout, recolor with `--opts '{"palette":[…]}'`.
 - React Three Rapier (MIT) + `@remotion/three`: real 3D physics for blocky scenes (falling blocks, collapses, chain reactions).
 - Blender MCP (MIT, needs Blender installed on my PC): only if we want real 3D Humhum later.
 - Manim (MIT): science diagrams for «What if» episodes.
