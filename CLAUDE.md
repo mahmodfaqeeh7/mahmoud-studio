@@ -41,6 +41,9 @@ If no row fits, use `find-skills` to look for one (review it before installing; 
 | Standalone Shorts (not cut from an episode), Shorts for empty calendar days | **`mahmoud-short-standalone`** (+ `mahmoud-board`, `mahmoud-script`) |
 | Thumbnails (design, A/B sets, review) | **`mahmoud-thumbnail`** (one-giant-word style + cinematic style) |
 | Episode ideas, research angles, hooks, scripts, titles, descriptions, tags, SEO, thumbnails, Shorts, analytics, channel audit, content calendar | `claude-youtube` (pick the sub-skill in `sub-skills/`: ideate, hook, script, metadata, seo, thumbnail, shorts, analyze, audit, calendar, strategy…) |
+| A named film style (Vox/dark documentary, briefing board, halftone dossier, vintage collage, whiteboard, sketchnote, news package, map explainer…) or a fresh look for a segment | **`lemo-opuscar`** (99 code-made film styles; installed per machine, NOT in this public repo — its docs are CC BY-NC: use them to make our films, never commit/share them). Translate the style's technique into our Remotion board kit. |
+| A specific cinematic shot / motion move (fly-in, spotlight, page dolly, deck deal…) or SFX sourcing/alignment | **`video-shotcraft`** (Apache-2.0, Remotion, 124 shot cards + gallery: vincentwei1021.github.io/video-shotcraft). Freesound SFX only with a license that allows commercial use. |
+| Syncing animation to music (cuts / pops on the beat) | `python tools/beats.py public/music/<x>.mp3` → `<x>.beats.json` (`beatFrames` = `at` values) — librosa, free |
 | Looking for a capability we don't have | `find-skills` |
 
 The house standard (`docs/PLAYBOOK.md`) and the golden rules above still win when a skill disagrees with them

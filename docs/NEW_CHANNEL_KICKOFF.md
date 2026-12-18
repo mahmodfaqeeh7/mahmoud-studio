@@ -78,6 +78,15 @@ We already built a full AI production studio for my first channel (Mahmoud.exe |
 - Metadata per video: 3 title options, description with chapters (0:00 first), search terms in the first lines, tags, pinned comment, Altered content = Yes when synthetic voice/visuals look realistic.
 - Shorts: "Related video" link to the long episode; post Shorts on the days between long episodes. Consistency > frequency; 1 long/week to start.
 
+## 3b. Extra free tools to set up for this channel (reviewed on the first channel)
+- `lemo-opuscar` styles that fit Humhum: brick-toy, crayon-world, isometric-picture-book, rubber-hose, midcentury-toon, paper-popup, lowpoly-island, pixel-rpg, scifi-toon, crayon-book. (Docs CC BY-NC with a film exception: use them to make our films; keep them out of git.)
+- `video-shotcraft` (Apache-2.0) shot cards for camera moves.
+- `pixelfx` (MIT): 244 pixel effects (fire, magic, explosions, UI) — great for the blocky episodes.
+- React Three Rapier (MIT) + `@remotion/three`: real 3D physics for blocky scenes (falling blocks, collapses, chain reactions).
+- Blender MCP (MIT, needs Blender installed on my PC): only if we want real 3D Humhum later.
+- Manim (MIT): science diagrams for «What if» episodes.
+- `tools/beats.py` (librosa): beat-synced edits for Shorts.
+
 ## 4. Deliverables of the first session
 - New repo scaffolded, building, pushed; `CLAUDE.md` + `docs/PLAYBOOK.md` for this channel; house skills: `<channel>-script`, `<channel>-board` (two styles: cartoon + blocky), `<channel>-short`, `<channel>-thumbnail`.
 - Brand: palette, fonts, intro/outro, **Humhum** + 2–3 family members (cartoon + blocky versions) as reusable React components with poses and expressions.

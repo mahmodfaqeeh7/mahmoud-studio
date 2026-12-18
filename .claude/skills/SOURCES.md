@@ -9,3 +9,9 @@ Reviewed before adding: instructions + reference docs; no install scripts were r
 - mahmoud-short-standalone — ours (rules adapted from hassancs91/claude-faceless-shorts-creator, MIT, learnwithhasan.com guide)
 - mahmoud-board — ours (endless board animation style, accepted Dec 2026; prototype src/board/BoardDemo.tsx)
 - mahmoud-thumbnail — ours (style learned from top Arabic essay channels' thumbnails; Lalezar font OFL)
+
+## Added Dec 2026 (from MAVEN's "7 free tools" video, reviewed)
+- `lemo-opuscar` — github.com/lemomo-ai/lemo-opuscar · code MIT, docs CC BY-NC 4.0 with a film-making exception ("films you make with the library are yours, commercial films included, and need no credit"). Installed per machine (user-level plugin), not committed: the repo is public.
+- `video-shotcraft` — github.com/Vincentwei1021/video-shotcraft · Apache-2.0 · Remotion shot cards. Installed per machine (100 MB).
+- librosa (ISC) — `tools/beats.py` beat maps.
+- Kept for the Humhum channel: pixelfx (MIT, pixel effects), Blender MCP (MIT, needs Blender), React Three Rapier (MIT, 3D physics), Manim (MIT, math/science animation).
