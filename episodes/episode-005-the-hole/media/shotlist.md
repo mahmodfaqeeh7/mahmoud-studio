@@ -46,7 +46,11 @@ Sources (best → fallback):
 ## Our board covers the rest
 Rules/levels diagram (c1-4…c1-7), the descent plan (c4-3…c4-6), Stanford hook (c0-*) = our drawings + archive (Stanford stays our own art).
 
-## Collected so far
-- 17 TMDB stills/posters → `inbox/ep5/stills/tmdb_*.jpg` (Goreng, Trimagasi, Miharu, admin/panna cotta, platform, wise man).
-- 50 IMDb stills listed in `media/imdb_stills.txt` (id|character) → need host `m.media-amazon.com` allowed. Covers Imoguiri, Baharat, Miharu, Mali.
-- Official trailers on YouTube: `Ez0rXJfjnsc` (Trailer), `RlfooqeZcdY` (Main Trailer).
+## Collected (Dec 19)
+On Mahmoud's PC under `inbox/ep5/` (never committed):
+- `stills/tmdb_*.jpg`: 17 TMDB stills/posters.
+- `imdb/imdb_NN_<tag>.jpg`: 50 IMDb stills, renamed by what's in the frame (ids in `media/imdb_stills.txt`).
+- `Ez0rXJfjnsc.mp4` (Latido trailer, clean, small burned subs in some shots) · `RlfooqeZcdY.mp4` (Netflix main trailer: Netflix bug top-right + subs → zoom 1.15 inside our frame).
+- `picks.json`: 45 picks (21 stills, 24 clips ≤4 s, muted) mapped to script lines c1-1…c6-8.
+- `character_board.jpg`: cards for Goreng, Trimagasi, Miharu, Imoguiri, Baharat, the Administration.
+Still missing: the girl (only a wide still, by design), Imoguiri's dog close shot, the platform rising (draw it).
