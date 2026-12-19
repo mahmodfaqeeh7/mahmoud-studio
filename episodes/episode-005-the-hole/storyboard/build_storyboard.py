@@ -59,7 +59,7 @@ def _side(d):
     who, _, ver = d['label'].partition(' · ')
     return {'who': who, 'verdict': ver, 'ok': d['ok']}
 SPLIT = lambda a, b, q: {'type': 'remotion', 'component': 'SplitVerdict', 'props': {'left': _side(a), 'right': _side(b), 'question': q}}
-RUN = lambda run, step: {'type': 'remotion', 'component': 'BoardRun', 'props': {'run': run, 'step': step}, 'todo': 'ep5 board run to build'}
+RUN = lambda run, step: {'type': 'remotion', 'component': 'BoardRun', 'props': {'run': run, 'step': step}}
 LESSON = lambda n, text: T(text, kicker=f'العبرة {n}')
 
 B = [  # (lines, visual)
