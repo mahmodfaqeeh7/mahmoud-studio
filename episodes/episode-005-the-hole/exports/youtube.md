@@ -8,9 +8,9 @@ Video: `out/episode-005.mp4` (~10:20) · Subtitles: `subtitles.ar.srt` · Chapte
 3. من تجربة ستانفورد لفيلم الحفرة: مين بيصنع الشر؟
 
 ## Thumbnails (Test & Compare)
-- **`thumbnail_word_evil.jpg` — «شرير؟» + Goreng B&W in the gap + book (left) / knife (right) on paper. Upload first** → pairs with title 1/2
-- `thumbnail_word_hole_night.jpg` — «الحفرة» + the feast on the platform (night) → pairs with title 3
-- `thumbnail_book_or_knife.jpg` — «كتاب / ولا سكين؟» + book & knife, no film image (paper) → safest option if a still ever gets a claim
+- **`thumbnail_word_hunger.jpg` — «الجوع» + Goreng cut-out (B&W) standing in the gap (paper). Upload first** → pairs with title 1/2
+- **`thumbnail_word_human.jpg` — «الإنسان» + the old man with the knife (left) and Goreng (right), cut-outs B&W (paper)** → pairs with title 1/3
+- Older options kept: `thumbnail_word_evil.jpg` («شرير؟»), `thumbnail_word_hole_night.jpg` («الحفرة»), `thumbnail_book_or_knife.jpg` (no film image)
 
 ## Description
 ```
