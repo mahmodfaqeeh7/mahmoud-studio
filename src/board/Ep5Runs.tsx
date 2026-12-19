@@ -57,7 +57,8 @@ export const EP5_RUNS: Record<string, Run> = {
         <Platform at={t(0) + 6} x={1290} y0={170} y1={760} dur={70} />
         <Arrow at={t(1)} from={[1640, 860]} to={[1420, 790]} bend={-50} color={C.orange} />
         <Write at={t(1)} x={1700} y={900} text="إنت هون" size={64} color={C.orange} />
-        <Write at={t(2)} x={1000} y={1000} text="بياكل من اللي ضلّ من ٤٧ طابق" size={60} hi="٤٧" />
+        <Write at={t(2)} x={1650} y={560} text="بياكل من اللي ضلّ" size={60} />
+        <Write at={t(2) + 6} x={1650} y={650} text="من ٤٧ طابق" size={60} hi="٤٧" />
       </>,
     ],
   },
