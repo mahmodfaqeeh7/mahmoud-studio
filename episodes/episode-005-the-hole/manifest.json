@@ -493,7 +493,8 @@
         "props": {
           "run": "ep5_rules",
           "step": 0
-        }
+        },
+        "todo": "ep5 board run to build"
       },
       "transition": "fade",
       "history": []
@@ -1523,7 +1524,8 @@
         "props": {
           "run": "ep5_plan",
           "step": 0
-        }
+        },
+        "todo": "ep5 board run to build"
       },
       "transition": "fade",
       "history": []
@@ -1550,7 +1552,8 @@
         "props": {
           "run": "ep5_plan",
           "step": 1
-        }
+        },
+        "todo": "ep5 board run to build"
       },
       "transition": "fade",
       "history": []
