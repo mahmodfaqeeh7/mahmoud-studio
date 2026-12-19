@@ -2122,9 +2122,15 @@
         "component": "BoardRun",
         "props": {
           "run": "ep5_rules",
-          "step": 0
-        },
-        "todo": "ep5 board run to build"
+          "step": 0,
+          "cues": [
+            [
+              12,
+              42,
+              72
+            ]
+          ]
+        }
       },
       "transition": "fade",
       "history": [
@@ -7113,9 +7119,14 @@
         "component": "BoardRun",
         "props": {
           "run": "ep5_plan",
-          "step": 0
-        },
-        "todo": "ep5 board run to build"
+          "step": 0,
+          "cues": [
+            [
+              12,
+              149
+            ]
+          ]
+        }
       },
       "transition": "fade",
       "history": [
@@ -7244,9 +7255,16 @@
         "component": "BoardRun",
         "props": {
           "run": "ep5_plan",
-          "step": 1
-        },
-        "todo": "ep5 board run to build"
+          "step": 1,
+          "cues": [
+            [],
+            [
+              48,
+              87,
+              167
+            ]
+          ]
+        }
       },
       "transition": "fade",
       "history": [
