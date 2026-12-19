@@ -29,3 +29,10 @@
 17. ʻAta details (Wikipedia, Tongan castaways): work in pairs for garden, kitchen and guard duty; rainwater in hollowed tree trunks; Stephen lit a fire with two sticks, kept burning over a year; makeshift guitar at night, five songs. — https://en.wikipedia.org/wiki/Tongan_castaways
 18. The story was in Warner's 2016 memoir but unknown until Bregman found a mention in an old newspaper clip. — https://uk.news.yahoo.com/inside-lord-flies-survival-6-160550659.html · Lord of the Flies among the most-read books of the 20th century — https://teachers.plea.org/uploads/content/SW-Lesson-Six-Solidarity-Friendship.pdf
 19. Full plot (levels 48 → 171 → 33 → 202 → 6 → 333; Trimagasi's level-132 story; Goreng volunteered 6 months for a diploma; Trimagasi a year for manslaughter; Imoguiri former administrator who interviewed Goreng, entered after a terminal diagnosis, with her dog; "no children in the pit, Miharu came alone"; Baharat; Brambang proposes the untouched panna cotta; Goreng's estimate ~250 levels; the child at 333; Baharat's death; the dream "the girl is the message"; Trimagasi: "the message needs no bearer"; the girl rises alone). — https://en.wikipedia.org/wiki/The_Platform_(film)
+
+## Draft 3 additions (Mahmoud's notes, Dec 19)
+20. Imoguiri entered after being diagnosed with terminal cancer: Wikipedia plot, https://en.wikipedia.org/wiki/The_Platform_(film) → c3-3.
+21. Baharat has been trying to escape the pit (climb up) for months: Wikipedia plot; rope scene seen in the trailer/stills (imdb_13); floors helping or betraying him = Mahmoud's viewing → c4-2…c4-3.
+22. At level 333 Goreng finds a child he deduces is Miharu's daughter: Wikipedia plot → c5-3, c5-4.
+23. Goreng shouting to other floors to ration, people refusing and spitting on the food (level 48 period): Mahmoud's own viewing of the film (director_notes.md) → c1-17…c1-20.
+24. Interpretation lines (book vs knife, hunger, class, hope, climbing classes): Mahmoud's reading of the film (director_notes.md), framed in the script as «عبرة», not fact.
