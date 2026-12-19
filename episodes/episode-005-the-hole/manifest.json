@@ -1,11 +1,11 @@
 {
   "id": "episode-005-the-hole",
   "title": "الحفرة | The Platform",
-  "status": "script",
+  "status": "storyboard",
   "fps": 30,
   "width": 1920,
   "height": 1080,
-  "introAfter": null,
+  "introAfter": "B12",
   "music": null,
   "script": "script/script.md",
   "videoPriority": [],
@@ -13,7 +13,7 @@
     {
       "id": "B01",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
@@ -21,12 +21,14 @@
           "text": "صيف 1971. قبو قسم علم النفس بجامعة ستانفورد بأمريكا."
         }
       ],
-      "estSeconds": 4.5,
+      "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Headline",
         "props": {
-          "title": "افتتاحية"
+          "date": "1971",
+          "kicker": "جامعة ستانفورد",
+          "headline": "سجن… بقبو قسم علم النفس"
         }
       },
       "transition": "fade",
@@ -35,7 +37,7 @@
     {
       "id": "B02",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
@@ -43,12 +45,18 @@
           "text": "عالم نفس اسمه فيليب زيمباردو بنى هناك سجن مزيّف. زنازين، وقضبان، وممر ضيّق."
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FactCard",
         "props": {
-          "title": "افتتاحية"
+          "name": "فيليب زيمباردو",
+          "facts": [
+            "عالم نفس",
+            "بنى سجن مزيّف",
+            "1971"
+          ],
+          "portrait": null
         }
       },
       "transition": "fade",
@@ -57,7 +65,7 @@
     {
       "id": "B03",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
@@ -65,12 +73,22 @@
           "text": "جاب طلاب جامعة عاديين، وقسمهم بالقرعة: نص سجّانين… ونص مساجين."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "SplitVerdict",
         "props": {
-          "title": "افتتاحية"
+          "left": {
+            "who": "سجّانين",
+            "verdict": "القوّة بإيدهم",
+            "ok": null
+          },
+          "right": {
+            "who": "مساجين",
+            "verdict": "صاروا أرقام",
+            "ok": null
+          },
+          "question": "بالقرعة"
         }
       },
       "transition": "fade",
@@ -79,20 +97,25 @@
     {
       "id": "B04",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
           "id": "c0-4",
           "text": "والشرطة الحقيقية راحت على بيوت «المساجين»، واعتقلتهم قدّام أهلهم."
+        },
+        {
+          "id": "c0-5",
+          "text": "السجّانين لبسوا لبس رسمي ونظارات شمس سودا. والمساجين صاروا أرقام."
         }
       ],
-      "estSeconds": 4.5,
+      "estSeconds": 8.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "افتتاحية"
+          "text": "صاروا أرقام",
+          "sub": "لبس رسمي · نظارات سودا"
         }
       },
       "transition": "fade",
@@ -101,20 +124,21 @@
     {
       "id": "B05",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
-          "id": "c0-5",
-          "text": "السجّانين لبسوا لبس رسمي ونظارات شمس سودا. والمساجين صاروا أرقام."
+          "id": "c0-6",
+          "text": "وخلال أيام، صار إشي ما حدا توقّعه. السجّانين صاروا يذلّوا المساجين، ويعاقبوهم، ويسهروهم الليل."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "افتتاحية"
+          "line": "خلال أيام… صار إشي ما حدا توقّعه",
+          "highlight": "ما حدا توقّعه"
         }
       },
       "transition": "fade",
@@ -123,20 +147,34 @@
     {
       "id": "B06",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
-          "id": "c0-6",
-          "text": "وخلال أيام، صار إشي ما حدا توقّعه. السجّانين صاروا يذلّوا المساجين، ويعاقبوهم، ويسهروهم الليل."
+          "id": "c0-7",
+          "text": "التجربة كان مفروض تطوّل أسبوعين. وقفوها بنصّها."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 3.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Timeline",
         "props": {
-          "title": "افتتاحية"
+          "items": [
+            {
+              "year": "يوم 1",
+              "label": "بدأت"
+            },
+            {
+              "year": "يوم 6",
+              "label": "وقفوها"
+            },
+            {
+              "year": "يوم 14",
+              "label": "كان المفروض"
+            }
+          ],
+          "activeIndex": 1
         }
       },
       "transition": "fade",
@@ -145,20 +183,21 @@
     {
       "id": "B07",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
-          "id": "c0-7",
-          "text": "التجربة كان مفروض تطوّل أسبوعين. وقفوها بنصّها."
+          "id": "c0-8",
+          "text": "والعالم طلع بجملة وحدة دخلت كتب علم النفس بكل الجامعات: حطّ إنسان طيب بمكان سيء… بيصير سيء."
         }
       ],
-      "estSeconds": 3.5,
+      "estSeconds": 7.4,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "افتتاحية"
+          "line": "حطّ إنسان طيب بمكان سيء… بيصير سيء",
+          "highlight": "سيء"
         }
       },
       "transition": "fade",
@@ -167,20 +206,30 @@
     {
       "id": "B08",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
-          "id": "c0-8",
-          "text": "والعالم طلع بجملة وحدة دخلت كتب علم النفس بكل الجامعات: حطّ إنسان طيب بمكان سيء… بيصير سيء."
+          "id": "c0-9",
+          "text": "بس بعد سبعة وأربعين سنة، طلعت التسجيلات الأصلية للتجربة."
+        },
+        {
+          "id": "c0-10",
+          "text": "وبواحد منها، بتسمع مدير السجن المزيّف، واحد من فريق الباحثين، وهو عم يقنع سجّان هادي إنه لازم يكون «قاسي»."
         }
       ],
-      "estSeconds": 8.5,
+      "estSeconds": 12.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "DocumentCard",
         "props": {
-          "title": "افتتاحية"
+          "header": "التسجيلات الأصلية · 2018",
+          "lines": [
+            "مدير السجن المزيّف",
+            "بيقنع سجّان هادي",
+            "لازم تكون «قاسي»"
+          ],
+          "stamp": "مسرّب"
         }
       },
       "transition": "fade",
@@ -189,20 +238,25 @@
     {
       "id": "B09",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
-          "id": "c0-9",
-          "text": "بس بعد سبعة وأربعين سنة، طلعت التسجيلات الأصلية للتجربة."
+          "id": "c0-11",
+          "text": "والشاب بيرد عليه: «أنا مش قاسي كتير»."
+        },
+        {
+          "id": "c0-12",
+          "text": "يعني اللي صار بالقبو… ما صار لحاله. كان في حدا فوق، عم يقلهم شو يعملوا."
         }
       ],
-      "estSeconds": 4.5,
+      "estSeconds": 9.6,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "افتتاحية"
+          "line": "كان في حدا فوق… عم يقلهم شو يعملوا",
+          "highlight": "فوق"
         }
       },
       "transition": "fade",
@@ -211,20 +265,30 @@
     {
       "id": "B10",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
-          "id": "c0-10",
-          "text": "وبواحد منها، بتسمع مدير السجن المزيّف، واحد من فريق الباحثين، وهو عم يقنع سجّان هادي إنه لازم يكون «قاسي»."
+          "id": "c0-13",
+          "text": "فمين الغلطان؟ السجّان اللي قسي؟ ولا اللي حطّه بهالمكان؟"
         }
       ],
-      "estSeconds": 9.5,
+      "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "SplitVerdict",
         "props": {
-          "title": "افتتاحية"
+          "left": {
+            "who": "السجّان",
+            "verdict": "هو اللي قسي",
+            "ok": null
+          },
+          "right": {
+            "who": "النظام",
+            "verdict": "هو اللي حطّه هون",
+            "ok": null
+          },
+          "question": "مين الغلطان؟"
         }
       },
       "transition": "fade",
@@ -233,20 +297,21 @@
     {
       "id": "B11",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
-          "id": "c0-11",
-          "text": "والشاب بيرد عليه: «أنا مش قاسي كتير»."
+          "id": "c0-14",
+          "text": "بكلمة تانية: الإنسان شرير بطبعه؟ ولا النظام هو اللي بيصنعه؟"
         }
       ],
-      "estSeconds": 3.5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "افتتاحية"
+          "line": "الإنسان شرير بطبعه؟ ولا النظام بيصنعه؟",
+          "highlight": "النظام"
         }
       },
       "transition": "fade",
@@ -255,20 +320,26 @@
     {
       "id": "B12",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
-          "id": "c0-12",
-          "text": "يعني اللي صار بالقبو… ما صار لحاله. كان في حدا فوق، عم يقلهم شو يعملوا."
+          "id": "c0-15",
+          "text": "في فيلم إسباني حاول يجاوب على هالسؤال… بأقسى طريقة ممكنة."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "poster_cake",
         "props": {
-          "title": "افتتاحية"
+          "src": "episodes/episode-005-the-hole/film/poster_cake.jpg",
+          "w": 520,
+          "credit": "The Platform (2019)",
+          "title": "فيلم إسباني",
+          "sub": "El Hoyo · 2019",
+          "subLatin": true
         }
       },
       "transition": "fade",
@@ -277,21 +348,19 @@
     {
       "id": "B13",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
-          "id": "c0-13",
-          "text": "فمين الغلطان؟ السجّان اللي قسي؟ ولا اللي حطّه بهالمكان؟"
+          "id": "c0-16",
+          "text": "أنا محمود. وهون بنفهم سوا القصص اللي بتغيّر عالمنا… ببساطة، وبدون تهويل."
         }
       ],
-      "estSeconds": 4.5,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "افتتاحية"
-        }
+        "component": "Intro",
+        "props": {}
       },
       "transition": "fade",
       "history": []
@@ -299,20 +368,26 @@
     {
       "id": "B14",
       "version": 1,
-      "status": "script",
-      "chapter": "افتتاحية",
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c0-14",
-          "text": "بكلمة تانية: الإنسان شرير بطبعه؟ ولا النظام هو اللي بيصنعه؟"
+          "id": "c1-1",
+          "text": "الفيلم اسمه «الحفرة»… أو بالإنجليزي: The Platform."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 3.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "poster_cake",
         "props": {
-          "title": "افتتاحية"
+          "src": "episodes/episode-005-the-hole/film/poster_cake.jpg",
+          "w": 520,
+          "credit": "The Platform (2019)",
+          "title": "الحفرة",
+          "sub": "The Platform",
+          "subLatin": true
         }
       },
       "transition": "fade",
@@ -321,20 +396,24 @@
     {
       "id": "B15",
       "version": 1,
-      "status": "script",
-      "chapter": "افتتاحية",
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c0-15",
-          "text": "في فيلم إسباني حاول يجاوب على هالسؤال… بأقسى طريقة ممكنة."
+          "id": "c1-2",
+          "text": "بطله اسمه غورينغ. بيصحى بغرفة إسمنت فاضية، مكتوب على حيطها رقم: ٤٨."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "wake",
         "props": {
-          "title": "افتتاحية"
+          "src": "episodes/episode-005-the-hole/film/wake.mp4",
+          "clipMs": 900,
+          "zoom": 1.08,
+          "cropBottom": 0
         }
       },
       "transition": "fade",
@@ -343,20 +422,24 @@
     {
       "id": "B16",
       "version": 1,
-      "status": "script",
-      "chapter": "افتتاحية",
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c0-16",
-          "text": "أنا محمود. وهون بنفهم سوا القصص اللي بتغيّر عالمنا… ببساطة، وبدون تهويل."
+          "id": "c1-3",
+          "text": "بنص الأرضية في فتحة مربّعة. وإذا اطّلع لتحت… بيشوف غرف زي غرفته، تحتها غرف، وتحتها غرف، لآخر ما بيشوف."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 8.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "lookdown",
         "props": {
-          "title": "افتتاحية"
+          "src": "episodes/episode-005-the-hole/film/lookdown.mp4",
+          "clipMs": 3800,
+          "zoom": 1.08,
+          "cropBottom": 0.12
         }
       },
       "transition": "fade",
@@ -365,20 +448,28 @@
     {
       "id": "B17",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-1",
-          "text": "الفيلم اسمه «الحفرة»… أو بالإنجليزي: The Platform."
+          "id": "c1-4",
+          "text": "مرة باليوم، بتنزل من الطابق صفر طاولة عليها أطيب أكل ممكن تتخيّله."
+        },
+        {
+          "id": "c1-5",
+          "text": "بتوقف عند كل طابق دقيقتين بس. وبعدين بتكمّل لتحت."
         }
       ],
-      "estSeconds": 3.5,
+      "estSeconds": 9.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "platform",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/platform.mp4",
+          "clipMs": 900,
+          "zoom": 1.08,
+          "cropBottom": 0
         }
       },
       "transition": "fade",
@@ -387,21 +478,23 @@
     {
       "id": "B18",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-2",
-          "text": "بطله اسمه غورينغ. بيصحى بغرفة إسمنت فاضية، مكتوب على حيطها رقم: ٤٨."
+          "id": "c1-6",
+          "text": "يعني اللي بالطابق ٤٨… بياكل من اللي ضلّ من ٤٧ طابق قبله."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
-        }
+          "run": "ep5_rules",
+          "step": 0
+        },
+        "todo": "ep5 board run to build"
       },
       "transition": "fade",
       "history": []
@@ -409,20 +502,24 @@
     {
       "id": "B19",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-3",
-          "text": "بنص الأرضية في فتحة مربّعة. وإذا اطّلع لتحت… بيشوف غرف زي غرفته، تحتها غرف، وتحتها غرف، لآخر ما بيشوف."
+          "id": "c1-7",
+          "text": "وكل شهر، بيصحى الكل بطابق جديد. ما حدا بيعرف وين. ممكن فوق… وممكن تحت كتير."
         }
       ],
-      "estSeconds": 9.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "levelnum",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/levelnum.mp4",
+          "clipMs": 899,
+          "zoom": 1.18,
+          "cropBottom": 0
         }
       },
       "transition": "fade",
@@ -431,20 +528,27 @@
     {
       "id": "B20",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-4",
-          "text": "مرة باليوم، بتنزل من الطابق صفر طاولة عليها أطيب أكل ممكن تتخيّله."
+          "id": "c1-8",
+          "text": "غورينغ دخل الحفرة بإرادته، ستة شهور، مقابل شهادة بآخر المدة."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "goreng",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/goreng.jpg",
+          "w": 1100,
+          "credit": "The Platform (2019)",
+          "title": "غورينغ",
+          "sub": "Goreng",
+          "subLatin": true,
+          "rot": 2
         }
       },
       "transition": "fade",
@@ -453,20 +557,26 @@
     {
       "id": "B21",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-5",
-          "text": "بتوقف عند كل طابق دقيقتين بس. وبعدين بتكمّل لتحت."
+          "id": "c1-9",
+          "text": "وكل واحد مسموحله يدخل معه إشي واحد بس. هو اختار كتاب: «دون كيخوته»."
         }
       ],
-      "estSeconds": 4.5,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "book",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/book.jpg",
+          "w": 1150,
+          "credit": "The Platform (2019)",
+          "title": "كتاب",
+          "sub": "Don Quixote",
+          "subLatin": true
         }
       },
       "transition": "fade",
@@ -475,20 +585,27 @@
     {
       "id": "B22",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-6",
-          "text": "يعني اللي بالطابق ٤٨… بياكل من اللي ضلّ من ٤٧ طابق قبله."
+          "id": "c1-10",
+          "text": "وشريكه بالغرفة رجل كبير، رح نسمّيه «الختيار». مسجون بسبب جريمة قتل غير متعمّد… والختيار اختار سكين."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 7.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "oldman_knife",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/oldman_knife.jpg",
+          "w": 1100,
+          "credit": "The Platform (2019)",
+          "title": "الختيار",
+          "sub": "Trimagasi",
+          "subLatin": true,
+          "rot": 2
         }
       },
       "transition": "fade",
@@ -497,20 +614,21 @@
     {
       "id": "B23",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-7",
-          "text": "وكل شهر، بيصحى الكل بطابق جديد. ما حدا بيعرف وين. ممكن فوق… وممكن تحت كتير."
+          "id": "c1-11",
+          "text": "وهون أول عبرة بالفيلم. كل واحد فيهم اختار حسب نظرته للعالم."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "line": "كل واحد اختار حسب نظرته للعالم",
+          "kicker": "العبرة ١"
         }
       },
       "transition": "fade",
@@ -519,20 +637,34 @@
     {
       "id": "B24",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-8",
-          "text": "غورينغ دخل الحفرة بإرادته، ستة شهور، مقابل شهادة بآخر المدة."
+          "id": "c1-12",
+          "text": "غورينغ شايف العالم طبيعي. فايت على سجن عادي، وبدّه يطلع منه متعلّم. فجاب كتاب."
+        },
+        {
+          "id": "c1-13",
+          "text": "والختيار شايف العالم كله شر. همّه الوحيد يحمي حاله. فجاب سكين."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 10.9,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "SplitVerdict",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "left": {
+            "who": "كتاب",
+            "verdict": "العالم طبيعي",
+            "ok": true
+          },
+          "right": {
+            "who": "سكين",
+            "verdict": "العالم شر",
+            "ok": false
+          },
+          "question": "شو جبت معك؟"
         }
       },
       "transition": "fade",
@@ -541,20 +673,21 @@
     {
       "id": "B25",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-9",
-          "text": "وكل واحد مسموحله يدخل معه إشي واحد بس. هو اختار كتاب: «دون كيخوته»."
+          "id": "c1-14",
+          "text": "الكتاب هون هو الطيبة والتعلّم والحياة الطبيعية. والسكين هي القتل والحياة القاسية."
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "line": "الكتاب = الطيبة… السكين = الحياة القاسية",
+          "highlight": "الكتاب"
         }
       },
       "transition": "fade",
@@ -563,20 +696,24 @@
     {
       "id": "B26",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-10",
-          "text": "وشريكه بالغرفة رجل كبير، رح نسمّيه «الختيار». مسجون بسبب جريمة قتل غير متعمّد… والختيار اختار سكين."
+          "id": "c1-15",
+          "text": "والختيار بيشرحله القوانين ببرود: اللي فوق بياكلوا. واللي تحت… بيعملوا اللي لازم يعملوه."
         }
       ],
-      "estSeconds": 8,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "oldman_talk",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/oldman_talk.mp4",
+          "clipMs": 1599,
+          "zoom": 1.08,
+          "cropBottom": 0.14
         }
       },
       "transition": "fade",
@@ -585,20 +722,24 @@
     {
       "id": "B27",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-11",
-          "text": "وهون أول عبرة بالفيلم. كل واحد فيهم اختار حسب نظرته للعالم."
+          "id": "c1-16",
+          "text": "وبيحكيله إنه مرة، بالطابق ١٣٢، هو وشريكه القديم… اضطروا ياكلوا إشي ما بدّك تعرفه."
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "oldman_grin",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/oldman_grin.jpg",
+          "w": 1000,
+          "credit": "The Platform (2019)",
+          "title": "الطابق ١٣٢"
         }
       },
       "transition": "fade",
@@ -607,20 +748,28 @@
     {
       "id": "B28",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-12",
-          "text": "غورينغ شايف العالم طبيعي. فايت على سجن عادي، وبدّه يطلع منه متعلّم. فجاب كتاب."
+          "id": "c1-17",
+          "text": "وغورينغ، الطيب، بيعمل إشي ما حدا عمله: بيصيح على الطوابق اللي فوقه واللي تحته."
+        },
+        {
+          "id": "c1-18",
+          "text": "خلّوا أكل للي تحتكم! إذا كل واحد أخد قدّ حاجته بس، الأكل بيوصل للكل!"
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 12.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "goreng_ask",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/goreng_ask.mp4",
+          "clipMs": 900,
+          "zoom": 1.18,
+          "cropBottom": 0.2
         }
       },
       "transition": "fade",
@@ -629,20 +778,21 @@
     {
       "id": "B29",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-13",
-          "text": "والختيار شايف العالم كله شر. همّه الوحيد يحمي حاله. فجاب سكين."
+          "id": "c1-19",
+          "text": "وما حدا بيسمع. لأنه كل واحد بيفكّر: أنا ما بعرف الشهر الجاي وين رح أكون. فليش أفكّر باللي تحتي؟"
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 8.3,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "line": "ما بعرف الشهر الجاي وين رح أكون",
+          "highlight": "الشهر الجاي"
         }
       },
       "transition": "fade",
@@ -651,20 +801,23 @@
     {
       "id": "B30",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-14",
-          "text": "الكتاب هون هو الطيبة والتعلّم والحياة الطبيعية. والسكين هي القتل والحياة القاسية."
+          "id": "c1-20",
+          "text": "والجشع بيكبر، طابق ورا طابق. لدرجة إنهم صاروا يتفلوا على الأكل قبل ما ينزل."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "leftovers",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/leftovers.jpg",
+          "w": 1350,
+          "credit": "The Platform (2019)"
         }
       },
       "transition": "fade",
@@ -673,20 +826,24 @@
     {
       "id": "B31",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-15",
-          "text": "والختيار بيشرحله القوانين ببرود: اللي فوق بياكلوا. واللي تحت… بيعملوا اللي لازم يعملوه."
+          "id": "c1-21",
+          "text": "والختيار بيضحك: «هيك بتمشي الأمور هون»."
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 2.6,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "oldman_eat",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/oldman_eat.mp4",
+          "clipMs": 300,
+          "zoom": 1.18,
+          "cropBottom": 0
         }
       },
       "transition": "fade",
@@ -695,20 +852,25 @@
     {
       "id": "B32",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-16",
-          "text": "وبيحكيله إنه مرة، بالطابق ١٣٢، هو وشريكه القديم… اضطروا ياكلوا إشي ما بدّك تعرفه."
+          "id": "c1-22",
+          "text": "وهاي العبرة التانية: المجتمع لما يجوع، بيبطّل يهتم ببعضه. كل واحد بيصير همّه نفسه."
+        },
+        {
+          "id": "c1-23",
+          "text": "ويمكن مش بنفس طريقة الفيلم… بس الجوع بمجتمعاتنا كمان بيحوّلنا لوحوش، بطريقة أو بأخرى."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 12.2,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "line": "المجتمع لما يجوع… بيبطّل يهتم ببعضه",
+          "kicker": "العبرة ٢"
         }
       },
       "transition": "fade",
@@ -717,20 +879,31 @@
     {
       "id": "B33",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الطابق ٤٨",
       "lines": [
         {
-          "id": "c1-17",
-          "text": "وغورينغ، الطيب، بيعمل إشي ما حدا عمله: بيصيح على الطوابق اللي فوقه واللي تحته."
+          "id": "c1-24",
+          "text": "وبين الطوابق، بتشوف ست اسمها ميهارو، نازلة على الطاولة لتحت."
+        },
+        {
+          "id": "c1-25",
+          "text": "كل شهر بتنزل، وبتقاتل كل طابق بطريقها… وبتدوّر على بنتها."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 8.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "miharu_top",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/miharu_top.jpg",
+          "w": 1100,
+          "credit": "The Platform (2019)",
+          "title": "ميهارو",
+          "sub": "Miharu",
+          "subLatin": true,
+          "rot": 2
         }
       },
       "transition": "fade",
@@ -739,20 +912,28 @@
     {
       "id": "B34",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ١ · الطابق ٤٨",
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الطابق ١٧١",
       "lines": [
         {
-          "id": "c1-18",
-          "text": "خلّوا أكل للي تحتكم! إذا كل واحد أخد قدّ حاجته بس، الأكل بيوصل للكل!"
+          "id": "c2-1",
+          "text": "بعد شهر، غورينغ بيصحى… مربوط."
+        },
+        {
+          "id": "c2-2",
+          "text": "هالمرة نزلوا للطابق ١٧١. والطاولة بتوصل لهون فاضية."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "tied_top",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/tied_top.mp4",
+          "clipMs": 1200,
+          "zoom": 1.18,
+          "cropBottom": 0.12
         }
       },
       "transition": "fade",
@@ -761,20 +942,24 @@
     {
       "id": "B35",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ١ · الطابق ٤٨",
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الطابق ١٧١",
       "lines": [
         {
-          "id": "c1-19",
-          "text": "وما حدا بيسمع. لأنه كل واحد بيفكّر: أنا ما بعرف الشهر الجاي وين رح أكون. فليش أفكّر باللي تحتي؟"
+          "id": "c2-3",
+          "text": "والختيار، اللي كان يحكيله كل يوم إنهم «شركاء»، قرّر إنه غورينغ هو الأكل."
         }
       ],
-      "estSeconds": 9.5,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "tied_gag",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/tied_gag.mp4",
+          "clipMs": 2199,
+          "zoom": 1.18,
+          "cropBottom": 0.12
         }
       },
       "transition": "fade",
@@ -783,20 +968,24 @@
     {
       "id": "B36",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ١ · الطابق ٤٨",
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الطابق ١٧١",
       "lines": [
         {
-          "id": "c1-20",
-          "text": "والجشع بيكبر، طابق ورا طابق. لدرجة إنهم صاروا يتفلوا على الأكل قبل ما ينزل."
+          "id": "c2-4",
+          "text": "يعني صاحب السكين، اللي من أول يوم شايف العالم شر… نفّذ شرّه."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "oldman_knife",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/oldman_knife.jpg",
+          "w": 1000,
+          "credit": "The Platform (2019)",
+          "title": "نفّذ شرّه"
         }
       },
       "transition": "fade",
@@ -805,20 +994,23 @@
     {
       "id": "B37",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ١ · الطابق ٤٨",
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الطابق ١٧١",
       "lines": [
         {
-          "id": "c1-21",
-          "text": "والختيار بيضحك: «هيك بتمشي الأمور هون»."
+          "id": "c2-5",
+          "text": "وبآخر لحظة، بتنزل ميهارو على الطاولة… وبتنقذه."
         }
       ],
-      "estSeconds": 3,
+      "estSeconds": 3.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "miharu",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/miharu.jpg",
+          "w": 1350,
+          "credit": "The Platform (2019)"
         }
       },
       "transition": "fade",
@@ -827,20 +1019,21 @@
     {
       "id": "B38",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ١ · الطابق ٤٨",
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الطابق ١٧١",
       "lines": [
         {
-          "id": "c1-22",
-          "text": "وهاي العبرة التانية: المجتمع لما يجوع، بيبطّل يهتم ببعضه. كل واحد بيصير همّه نفسه."
+          "id": "c2-6",
+          "text": "والليلة هاي، غورينغ بيعمل إشي ما كان بيتخيّل إنه رح يعمله. بيقتل الختيار… ومن الجوع، بياكل منه."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 7.4,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "text": "الليلة هاي…",
+          "sub": "الطابق ١٧١"
         }
       },
       "transition": "fade",
@@ -849,20 +1042,23 @@
     {
       "id": "B39",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ١ · الطابق ٤٨",
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الطابق ١٧١",
       "lines": [
         {
-          "id": "c1-23",
-          "text": "ويمكن مش بنفس طريقة الفيلم… بس الجوع بمجتمعاتنا كمان بيحوّلنا لوحوش، بطريقة أو بأخرى."
+          "id": "c2-7",
+          "text": "ومن يومها، الختيار بيضل يطلعله بخياله. بيحكي معه. بيضحك عليه."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "hallucination",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "src": "episodes/episode-005-the-hole/film/hallucination.jpg",
+          "w": 1350,
+          "credit": "The Platform (2019)"
         }
       },
       "transition": "fade",
@@ -871,20 +1067,34 @@
     {
       "id": "B40",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ١ · الطابق ٤٨",
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الطابق ١٧١",
       "lines": [
         {
-          "id": "c1-24",
-          "text": "وبين الطوابق، بتشوف ست اسمها ميهارو، نازلة على الطاولة لتحت."
+          "id": "c2-8",
+          "text": "شر الختيار ما خلص بموته. حطّ الطيب بموقف ما قدر يتحمّله… فصار نسخة منه."
+        },
+        {
+          "id": "c2-9",
+          "text": "الشاب اللي دخل ومعه كتاب… صار يعمل نفس اللي عمله صاحب السكين."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 11.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "SplitVerdict",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "left": {
+            "who": "غورينغ أول شهر",
+            "verdict": "دخل ومعه كتاب",
+            "ok": true
+          },
+          "right": {
+            "who": "غورينغ بعد ١٧١",
+            "verdict": "صار صاحب السكين",
+            "ok": false
+          },
+          "question": "نفس الشخص؟"
         }
       },
       "transition": "fade",
@@ -893,20 +1103,21 @@
     {
       "id": "B41",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ١ · الطابق ٤٨",
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الطابق ١٧١",
       "lines": [
         {
-          "id": "c1-25",
-          "text": "كل شهر بتنزل، وبتقاتل كل طابق بطريقها… وبتدوّر على بنتها."
+          "id": "c2-10",
+          "text": "فهل غورينغ كان طيب بطبعه؟ ولا كان طيب… لأنه عمره ما انحط بموقف صعب؟"
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ١ · الطابق ٤٨"
+          "line": "طيب بطبعه؟ ولا عمره ما انحط بموقف صعب؟",
+          "highlight": "بطبعه"
         }
       },
       "transition": "fade",
@@ -915,20 +1126,26 @@
     {
       "id": "B42",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٢ · الطابق ١٧١",
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · الطابق ٣٣",
       "lines": [
         {
-          "id": "c2-1",
-          "text": "بعد شهر، غورينغ بيصحى… مربوط."
+          "id": "c3-1",
+          "text": "الشهر اللي بعده، غورينغ بيصحى بطابق منيح: ٣٣. ومعه ست رح نسمّيها «غيري»، ومعها كلبها."
         }
       ],
-      "estSeconds": 2.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "giri_cell",
         "props": {
-          "title": "الفصل ٢ · الطابق ١٧١"
+          "src": "episodes/episode-005-the-hole/film/giri_cell.mp4",
+          "clipMs": 1000,
+          "zoom": 1.08,
+          "cropBottom": 0.22,
+          "title": "غيري",
+          "sub": "Imoguiri"
         }
       },
       "transition": "fade",
@@ -937,20 +1154,24 @@
     {
       "id": "B43",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٢ · الطابق ١٧١",
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · الطابق ٣٣",
       "lines": [
         {
-          "id": "c2-2",
-          "text": "هالمرة نزلوا للطابق ١٧١. والطاولة بتوصل لهون فاضية."
+          "id": "c3-2",
+          "text": "والمفاجأة؟ غيري كانت شغّالة بإدارة الحفرة. هي اللي عملت المقابلة مع غورينغ قبل ما يدخل."
         }
       ],
-      "estSeconds": 4,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "giri_desk",
         "props": {
-          "title": "الفصل ٢ · الطابق ١٧١"
+          "src": "episodes/episode-005-the-hole/film/giri_desk.jpg",
+          "w": 1050,
+          "credit": "The Platform (2019)",
+          "title": "كانت بالإدارة"
         }
       },
       "transition": "fade",
@@ -959,20 +1180,25 @@
     {
       "id": "B44",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٢ · الطابق ١٧١",
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · الطابق ٣٣",
       "lines": [
         {
-          "id": "c2-3",
-          "text": "والختيار، اللي كان يحكيله كل يوم إنهم «شركاء»، قرّر إنه غورينغ هو الأكل."
+          "id": "c3-3",
+          "text": "ولما عرفت إنها مريضة بالسرطان، وإنها رح تموت بكل الأحوال… قرّرت تدخل."
+        },
+        {
+          "id": "c3-4",
+          "text": "بدها تعمل إشي طيب قبل ما تروح. نظرة بريئة… من وحدة عمرها ما عاشت تحت."
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 11.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ٢ · الطابق ١٧١"
+          "text": "رح تموت بكل الأحوال",
+          "sub": "فقرّرت تعمل إشي طيب"
         }
       },
       "transition": "fade",
@@ -981,20 +1207,28 @@
     {
       "id": "B45",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٢ · الطابق ١٧١",
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · الطابق ٣٣",
       "lines": [
         {
-          "id": "c2-4",
-          "text": "يعني صاحب السكين، اللي من أول يوم شايف العالم شر… نفّذ شرّه."
+          "id": "c3-5",
+          "text": "وهون بتحكيله السرّ: الأكل اللي بينزل كل يوم… بيكفي الكل."
+        },
+        {
+          "id": "c3-6",
+          "text": "الإدارة ما بتستنّى غير إشي واحد: إنه الناس يتضامنوا من حالهم. كل واحد ياخد حصّته وبس، بدون ما حدا يجبره."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 13.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "giri_face",
         "props": {
-          "title": "الفصل ٢ · الطابق ١٧١"
+          "src": "episodes/episode-005-the-hole/film/giri_face.mp4",
+          "clipMs": 399,
+          "zoom": 1.18,
+          "cropBottom": 0.25
         }
       },
       "transition": "fade",
@@ -1003,20 +1237,24 @@
     {
       "id": "B46",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٢ · الطابق ١٧١",
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · الطابق ٣٣",
       "lines": [
         {
-          "id": "c2-5",
-          "text": "وبآخر لحظة، بتنزل ميهارو على الطاولة… وبتنقذه."
+          "id": "c3-7",
+          "text": "فغيري بتعمل حصّة لحالها، وبتنزلها للطابق اللي تحتها: «خدوا هاد بس، وخلّوا الباقي للي تحتكم»."
         }
       ],
-      "estSeconds": 3.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "giri_ration",
         "props": {
-          "title": "الفصل ٢ · الطابق ١٧١"
+          "src": "episodes/episode-005-the-hole/film/giri_ration.mp4",
+          "clipMs": 949,
+          "zoom": 1.18,
+          "cropBottom": 0.2
         }
       },
       "transition": "fade",
@@ -1025,20 +1263,21 @@
     {
       "id": "B47",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٢ · الطابق ١٧١",
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · الطابق ٣٣",
       "lines": [
         {
-          "id": "c2-6",
-          "text": "والليلة هاي، غورينغ بيعمل إشي ما كان بيتخيّل إنه رح يعمله. بيقتل الختيار… ومن الجوع، بياكل منه."
+          "id": "c3-8",
+          "text": "واللي تحت؟ بيضحكوا… وبيشتموها. وبياكلوا كل إشي."
         }
       ],
-      "estSeconds": 8.5,
+      "estSeconds": 3.0,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٢ · الطابق ١٧١"
+          "line": "بيضحكوا… وبيشتموها",
+          "highlight": "بيشتموها"
         }
       },
       "transition": "fade",
@@ -1047,20 +1286,24 @@
     {
       "id": "B48",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٢ · الطابق ١٧١",
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · الطابق ٣٣",
       "lines": [
         {
-          "id": "c2-7",
-          "text": "ومن يومها، الختيار بيضل يطلعله بخياله. بيحكي معه. بيضحك عليه."
+          "id": "c3-9",
+          "text": "وغورينغ بيسألها عن بنت ميهارو. وغيري بترد بثقة: ما في ولاد بالحفرة. ميهارو دخلت لحالها."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "miharu_ride",
         "props": {
-          "title": "الفصل ٢ · الطابق ١٧١"
+          "src": "episodes/episode-005-the-hole/film/miharu_ride.jpg",
+          "w": 1050,
+          "credit": "The Platform (2019)",
+          "title": "ما في ولاد؟"
         }
       },
       "transition": "fade",
@@ -1069,20 +1312,27 @@
     {
       "id": "B49",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٢ · الطابق ١٧١",
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · الطابق ٣٣",
       "lines": [
         {
-          "id": "c2-8",
-          "text": "شر الختيار ما خلص بموته. حطّ الطيب بموقف ما قدر يتحمّله… فصار نسخة منه."
+          "id": "c3-10",
+          "text": "وبعد شهر، بيصحوا بالطابق ٢٠٢. وغيري، اللي كانت مؤمنة إنه الناس رح تتغيّر… ما تحمّلت."
+        },
+        {
+          "id": "c3-11",
+          "text": "والصبح، غورينغ بيلاقيها ميتة."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 8.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "level202",
         "props": {
-          "title": "الفصل ٢ · الطابق ١٧١"
+          "src": "episodes/episode-005-the-hole/film/level202.jpg",
+          "w": 1350,
+          "credit": "The Platform (2019)"
         }
       },
       "transition": "fade",
@@ -1091,20 +1341,29 @@
     {
       "id": "B50",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٢ · الطابق ١٧١",
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · الطابق ٣٣",
       "lines": [
         {
-          "id": "c2-9",
-          "text": "الشاب اللي دخل ومعه كتاب… صار يعمل نفس اللي عمله صاحب السكين."
+          "id": "c3-12",
+          "text": "وهون العبرة التالتة: الطبقية. الإدارة شايفة كل اللي بصير تحت… بس عمرها ما حسّت فيه."
+        },
+        {
+          "id": "c3-13",
+          "text": "لأنها مش عايشة جوّا. ولما وحدة منهم نزلت وعاشته بعينها… ما قدرت تتحمّل ولا شهر."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 13.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "staff",
         "props": {
-          "title": "الفصل ٢ · الطابق ١٧١"
+          "src": "episodes/episode-005-the-hole/film/staff.jpg",
+          "w": 1150,
+          "title": "العبرة ٣",
+          "sub": "الطبقية",
+          "credit": "The Platform (2019)"
         }
       },
       "transition": "fade",
@@ -1113,20 +1372,21 @@
     {
       "id": "B51",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٢ · الطابق ١٧١",
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · الطابق ٣٣",
       "lines": [
         {
-          "id": "c2-10",
-          "text": "فهل غورينغ كان طيب بطبعه؟ ولا كان طيب… لأنه عمره ما انحط بموقف صعب؟"
+          "id": "c3-14",
+          "text": "إذا لهون عاجبك الحكي، اشترك بالقناة. لأنه الجاي هو اللي بيقلب الفيلم كله."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Character",
         "props": {
-          "title": "الفصل ٢ · الطابق ١٧١"
+          "pose": "friendly-waving-anime-avatar",
+          "caption": "اشترك بالقناة"
         }
       },
       "transition": "fade",
@@ -1135,20 +1395,26 @@
     {
       "id": "B52",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-1",
-          "text": "الشهر اللي بعده، غورينغ بيصحى بطابق منيح: ٣٣. ومعه ست رح نسمّيها «غيري»، ومعها كلبها."
+          "id": "c4-1",
+          "text": "الشهر اللي بعده، غورينغ بيصحى بالطابق ستة. قريب كتير من الأكل. ومعه رجل اسمه بهارات."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "baharat_arms",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
+          "src": "episodes/episode-005-the-hole/film/baharat_arms.mp4",
+          "clipMs": 899,
+          "zoom": 1.08,
+          "cropBottom": 0.14,
+          "title": "بهارات",
+          "sub": "Baharat"
         }
       },
       "transition": "fade",
@@ -1157,20 +1423,28 @@
     {
       "id": "B53",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-2",
-          "text": "والمفاجأة؟ غيري كانت شغّالة بإدارة الحفرة. هي اللي عملت المقابلة مع غورينغ قبل ما يدخل."
+          "id": "c4-2",
+          "text": "وبهارات عنده هدف واحد: يطلع لفوق. يوصل للإدارة."
+        },
+        {
+          "id": "c4-3",
+          "text": "فبيحاول يتسلّق بحبل. في طوابق بتساعده… وفي طوابق بتغدر فيه."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 7.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "baharat_rope",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
+          "src": "episodes/episode-005-the-hole/film/baharat_rope.jpg",
+          "w": 1050,
+          "credit": "The Platform (2019)",
+          "title": "بدّه يطلع لفوق"
         }
       },
       "transition": "fade",
@@ -1179,20 +1453,25 @@
     {
       "id": "B54",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-3",
-          "text": "ولما عرفت إنها مريضة بالسرطان، وإنها رح تموت بكل الأحوال… قرّرت تدخل."
+          "id": "c4-4",
+          "text": "وهاي العبرة الرابعة: لما تحاول تطلع من طبقتك لطبقة أعلى، الطبقة اللي فوق ممكن ما تستقبلك."
+        },
+        {
+          "id": "c4-5",
+          "text": "لأنك مش منهم. إنت من مكان أقل."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 10.0,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
+          "line": "الطبقة اللي فوق… ممكن ما تستقبلك",
+          "kicker": "العبرة ٤"
         }
       },
       "transition": "fade",
@@ -1201,20 +1480,23 @@
     {
       "id": "B55",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-4",
-          "text": "بدها تعمل إشي طيب قبل ما تروح. نظرة بريئة… من وحدة عمرها ما عاشت تحت."
+          "id": "c4-6",
+          "text": "وغورينغ، اللي كان بدّه يقنع الناس بالكلام… صار عنده خطة تانية."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "goreng_baharat",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
+          "src": "episodes/episode-005-the-hole/film/goreng_baharat.jpg",
+          "w": 1350,
+          "credit": "The Platform (2019)"
         }
       },
       "transition": "fade",
@@ -1223,21 +1505,27 @@
     {
       "id": "B56",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-5",
-          "text": "وهون بتحكيله السرّ: الأكل اللي بينزل كل يوم… بيكفي الكل."
+          "id": "c4-7",
+          "text": "بينزلوا هم الاتنين مع الطاولة، طابق طابق، لتحت."
+        },
+        {
+          "id": "c4-8",
+          "text": "وبيوزّعوا الأكل بالعدل. كل طابق حصّته."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
-        }
+          "run": "ep5_plan",
+          "step": 0
+        },
+        "todo": "ep5 board run to build"
       },
       "transition": "fade",
       "history": []
@@ -1245,21 +1533,27 @@
     {
       "id": "B57",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-6",
-          "text": "الإدارة ما بتستنّى غير إشي واحد: إنه الناس يتضامنوا من حالهم. كل واحد ياخد حصّته وبس، بدون ما حدا يجبره."
+          "id": "c4-9",
+          "text": "واللي بيرفض… بيضربوه."
+        },
+        {
+          "id": "c4-10",
+          "text": "والخمسين طابق اللي فوق؟ ما بيعطوهم إشي. لأنهم بياكلوا كل يوم."
         }
       ],
-      "estSeconds": 10,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "BoardRun",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
-        }
+          "run": "ep5_plan",
+          "step": 1
+        },
+        "todo": "ep5 board run to build"
       },
       "transition": "fade",
       "history": []
@@ -1267,20 +1561,23 @@
     {
       "id": "B58",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-7",
-          "text": "فغيري بتعمل حصّة لحالها، وبتنزلها للطابق اللي تحتها: «خدوا هاد بس، وخلّوا الباقي للي تحتكم»."
+          "id": "c4-11",
+          "text": "وقبل ما ينزلوا، رجل حكيم من الطوابق القريبة بيقلهم: العنف مش الحل. وبيقترح إشي غريب."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "wiseman",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
+          "src": "episodes/episode-005-the-hole/film/wiseman.jpg",
+          "w": 1350,
+          "credit": "The Platform (2019)"
         }
       },
       "transition": "fade",
@@ -1289,20 +1586,30 @@
     {
       "id": "B59",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-8",
-          "text": "واللي تحت؟ بيضحكوا… وبيشتموها. وبياكلوا كل إشي."
+          "id": "c4-12",
+          "text": "خلّوا صحن واحد ما حدا يلمسه. حلوى إيطالية اسمها بانا كوتا."
+        },
+        {
+          "id": "c4-13",
+          "text": "ورجّعوه للإدارة فوق كامل. رسالة إنه في حدا طبّق العدل بين كل الطوابق… وإنه الأكل كفّى الكل."
         }
       ],
-      "estSeconds": 3.5,
+      "estSeconds": 12.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "chef_pc",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
+          "src": "episodes/episode-005-the-hole/film/chef_pc.jpg",
+          "w": 1000,
+          "credit": "The Platform (2019)",
+          "title": "الرسالة",
+          "sub": "Panna cotta",
+          "subLatin": true
         }
       },
       "transition": "fade",
@@ -1311,20 +1618,24 @@
     {
       "id": "B60",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-9",
-          "text": "وغورينغ بيسألها عن بنت ميهارو. وغيري بترد بثقة: ما في ولاد بالحفرة. ميهارو دخلت لحالها."
+          "id": "c4-14",
+          "text": "وبتبلّش الرحلة. طابق طابق. ضرب، ودم، ومساجين بيترجّوا، ومساجين بيهجموا."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "fight",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
+          "src": "episodes/episode-005-the-hole/film/fight.mp4",
+          "clipMs": 299,
+          "zoom": 1.18,
+          "cropBottom": 0
         }
       },
       "transition": "fade",
@@ -1333,20 +1644,23 @@
     {
       "id": "B61",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-10",
-          "text": "وبعد شهر، بيصحوا بالطابق ٢٠٢. وغيري، اللي كانت مؤمنة إنه الناس رح تتغيّر… ما تحمّلت."
+          "id": "c4-15",
+          "text": "وبنص الطريق، بيلاقوا ميهارو عم يهجموا عليها. بيحاولوا ينقذوها… وبتموت."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "miharu_ride",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
+          "src": "episodes/episode-005-the-hole/film/miharu_ride.jpg",
+          "w": 1350,
+          "credit": "The Platform (2019)"
         }
       },
       "transition": "fade",
@@ -1355,20 +1669,31 @@
     {
       "id": "B62",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-11",
-          "text": "والصبح، غورينغ بيلاقيها ميتة."
+          "id": "c4-16",
+          "text": "ميهارو كانت الأمل الوحيد بالحفرة. ضحية، ضايعة منها بنتها، وما ضلّ إلها إشي بالدنيا."
+        },
+        {
+          "id": "c4-17",
+          "text": "ومع هيك، كل شهر كان عندها أمل يخلّيها تنزل من جديد."
         }
       ],
-      "estSeconds": 2,
+      "estSeconds": 10.9,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "miharu",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
+          "src": "episodes/episode-005-the-hole/film/miharu.jpg",
+          "w": 1100,
+          "credit": "The Platform (2019)",
+          "title": "الأمل",
+          "sub": "Miharu",
+          "subLatin": true,
+          "rot": 2
         }
       },
       "transition": "fade",
@@ -1377,20 +1702,24 @@
     {
       "id": "B63",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-12",
-          "text": "وهون العبرة التالتة: الطبقية. الإدارة شايفة كل اللي بصير تحت… بس عمرها ما حسّت فيه."
+          "id": "c4-18",
+          "text": "وهون بتوقف وبتسأل حالك: غورينغ اللي كان بدّه الكل ياخد قدّ حاجته… صار يفرض العدل بالعصا."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 7.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "sword",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
+          "src": "episodes/episode-005-the-hole/film/sword.mp4",
+          "clipMs": 300,
+          "zoom": 1.18,
+          "cropBottom": 0
         }
       },
       "transition": "fade",
@@ -1399,20 +1728,24 @@
     {
       "id": "B64",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-13",
-          "text": "لأنها مش عايشة جوّا. ولما وحدة منهم نزلت وعاشته بعينها… ما قدرت تتحمّل ولا شهر."
+          "id": "c4-19",
+          "text": "هو هسا مش سجين. هو صار السجّان."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 3.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "goreng_armed",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
+          "src": "episodes/episode-005-the-hole/film/goreng_armed.jpg",
+          "w": 1050,
+          "credit": "The Platform (2019)",
+          "title": "صار السجّان"
         }
       },
       "transition": "fade",
@@ -1421,20 +1754,30 @@
     {
       "id": "B65",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٣ · الطابق ٣٣",
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c3-14",
-          "text": "إذا لهون عاجبك الحكي، اشترك بالقناة. لأنه الجاي هو اللي بيقلب الفيلم كله."
+          "id": "c4-20",
+          "text": "زي طلاب ستانفورد بالزبط. نفس الشاب الهادي، حطّه بالمكان الغلط… وبيصير قاسي."
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "SplitVerdict",
         "props": {
-          "title": "الفصل ٣ · الطابق ٣٣"
+          "left": {
+            "who": "طلاب ستانفورد",
+            "verdict": "صاروا قساة",
+            "ok": null
+          },
+          "right": {
+            "who": "غورينغ",
+            "verdict": "صار السجّان",
+            "ok": null
+          },
+          "question": "نفس القصة"
         }
       },
       "transition": "fade",
@@ -1443,20 +1786,25 @@
     {
       "id": "B66",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٤ · الطابق ٦",
       "lines": [
         {
-          "id": "c4-1",
-          "text": "الشهر اللي بعده، غورينغ بيصحى بالطابق ستة. قريب كتير من الأكل. ومعه رجل اسمه بهارات."
+          "id": "c4-21",
+          "text": "بس هل هو قاسي لأنه شرير؟ ولا لأنه الحفرة ما خلّتله أي طريق تاني؟"
+        },
+        {
+          "id": "c4-22",
+          "text": "الإنسان شرير بطبعه… ولا النظام هو اللي بيصنعه؟"
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 9.6,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "line": "الإنسان شرير بطبعه… ولا النظام بيصنعه؟",
+          "highlight": "النظام"
         }
       },
       "transition": "fade",
@@ -1465,20 +1813,28 @@
     {
       "id": "B67",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الطابق ٣٣٣",
       "lines": [
         {
-          "id": "c4-2",
-          "text": "وبهارات عنده هدف واحد: يطلع لفوق. يوصل للإدارة."
+          "id": "c5-1",
+          "text": "غورينغ كان مفكّر إنه الحفرة فيها حوالي ميتين وخمسين طابق."
+        },
+        {
+          "id": "c5-2",
+          "text": "بس الطاولة بتضل تنزل. ٢٥٠… ٣٠٠… ٣٣٣."
         }
       ],
-      "estSeconds": 4,
+      "estSeconds": 7.4,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "deeper",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "src": "episodes/episode-005-the-hole/film/deeper.mp4",
+          "clipMs": 1000,
+          "zoom": 1.08,
+          "cropBottom": 0.14
         }
       },
       "transition": "fade",
@@ -1487,20 +1843,23 @@
     {
       "id": "B68",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الطابق ٣٣٣",
       "lines": [
         {
-          "id": "c4-3",
-          "text": "فبيحاول يتسلّق بحبل. في طوابق بتساعده… وفي طوابق بتغدر فيه."
+          "id": "c5-3",
+          "text": "ولما توقف، بهارات وغورينغ، مصابين ونازفين، بيشوفوا بزاوية الغرفة… بنت صغيرة."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "girl_wide",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "src": "episodes/episode-005-the-hole/film/girl_wide.jpg",
+          "w": 1350,
+          "credit": "The Platform (2019)"
         }
       },
       "transition": "fade",
@@ -1509,20 +1868,21 @@
     {
       "id": "B69",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الطابق ٣٣٣",
       "lines": [
         {
-          "id": "c4-4",
-          "text": "وهاي العبرة الرابعة: لما تحاول تطلع من طبقتك لطبقة أعلى، الطبقة اللي فوق ممكن ما تستقبلك."
+          "id": "c5-4",
+          "text": "بنت ميهارو. اللي الإدارة قالت إنها مش موجودة… موجودة. وعايشة. بين كل هالطوابق."
         }
       ],
-      "estSeconds": 8,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "line": "اللي قالوا إنها مش موجودة… موجودة",
+          "highlight": "موجودة"
         }
       },
       "transition": "fade",
@@ -1531,20 +1891,29 @@
     {
       "id": "B70",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الطابق ٣٣٣",
       "lines": [
         {
-          "id": "c4-5",
-          "text": "لأنك مش منهم. إنت من مكان أقل."
+          "id": "c5-5",
+          "text": "البنت جوعانة. وما ضلّ معهم غير إشي واحد: البانا كوتا. الرسالة."
+        },
+        {
+          "id": "c5-6",
+          "text": "يا بيرجّعوا الصحن للإدارة… يا بيطعموا البنت."
         }
       ],
-      "estSeconds": 3.5,
+      "estSeconds": 7.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "pc_blood",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "src": "episodes/episode-005-the-hole/film/pc_blood.jpg",
+          "w": 900,
+          "credit": "The Platform (2019)",
+          "title": "الرسالة؟",
+          "sub": "ولا البنت؟"
         }
       },
       "transition": "fade",
@@ -1553,20 +1922,20 @@
     {
       "id": "B71",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الطابق ٣٣٣",
       "lines": [
         {
-          "id": "c4-6",
-          "text": "وغورينغ، اللي كان بدّه يقنع الناس بالكلام… صار عنده خطة تانية."
+          "id": "c5-7",
+          "text": "وبعد تردّد… بيطعموها ياه."
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 1.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "text": "بيطعموها ياه"
         }
       },
       "transition": "fade",
@@ -1575,20 +1944,25 @@
     {
       "id": "B72",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الطابق ٣٣٣",
       "lines": [
         {
-          "id": "c4-7",
-          "text": "بينزلوا هم الاتنين مع الطاولة، طابق طابق، لتحت."
+          "id": "c5-8",
+          "text": "والليلة، بيصحى غورينغ على صوت بهارات وهو بيقله: البنت هي الرسالة."
+        },
+        {
+          "id": "c5-9",
+          "text": "بس لما يفتح عيونه، بيفهم إنه كان حلم. وبهارات… مات من جروحه."
         }
       ],
-      "estSeconds": 4,
+      "estSeconds": 10.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "text": "البنت هي الرسالة",
+          "sub": "حلم"
         }
       },
       "transition": "fade",
@@ -1597,20 +1971,23 @@
     {
       "id": "B73",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الطابق ٣٣٣",
       "lines": [
         {
-          "id": "c4-8",
-          "text": "وبيوزّعوا الأكل بالعدل. كل طابق حصّته."
+          "id": "c5-10",
+          "text": "فغورينغ بياخد البنت على الطاولة، وبينزلوا لآخر نقطة بالحفرة."
         }
       ],
-      "estSeconds": 3,
+      "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "shaft_down",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "src": "episodes/episode-005-the-hole/film/shaft_down.jpg",
+          "w": 1350,
+          "credit": "The Platform (2019)"
         }
       },
       "transition": "fade",
@@ -1619,20 +1996,29 @@
     {
       "id": "B74",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الطابق ٣٣٣",
       "lines": [
         {
-          "id": "c4-9",
-          "text": "واللي بيرفض… بيضربوه."
+          "id": "c5-11",
+          "text": "وهناك، بيطلعله الختيار بخياله مرة أخيرة. غورينغ بيقله: لازم أطلع معها، أنا اللي حامل الرسالة."
+        },
+        {
+          "id": "c5-12",
+          "text": "والختيار بيرد: الرسالة ما بتحتاج حدا يحملها."
         }
       ],
-      "estSeconds": 1.5,
+      "estSeconds": 9.6,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VoxScene",
+        "film": "oldman_grin",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "src": "episodes/episode-005-the-hole/film/oldman_grin.jpg",
+          "w": 950,
+          "credit": "The Platform (2019)",
+          "title": "الرسالة",
+          "sub": "ما بتحتاج حدا يحملها"
         }
       },
       "transition": "fade",
@@ -1641,20 +2027,28 @@
     {
       "id": "B75",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الطابق ٣٣٣",
       "lines": [
         {
-          "id": "c4-10",
-          "text": "والخمسين طابق اللي فوق؟ ما بيعطوهم إشي. لأنهم بياكلوا كل يوم."
+          "id": "c5-13",
+          "text": "فبينزل غورينغ عن الطاولة… وبيضل تحت. والبنت بتطلع لحالها لفوق."
+        },
+        {
+          "id": "c5-14",
+          "text": "والشاشة بتسوّد."
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "last_shaft",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "src": "episodes/episode-005-the-hole/film/last_shaft.mp4",
+          "clipMs": 1399,
+          "zoom": 1.08,
+          "cropBottom": 0.2
         }
       },
       "transition": "fade",
@@ -1663,20 +2057,25 @@
     {
       "id": "B76",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
       "lines": [
         {
-          "id": "c4-11",
-          "text": "وقبل ما ينزلوا، رجل حكيم من الطوابق القريبة بيقلهم: العنف مش الحل. وبيقترح إشي غريب."
+          "id": "c6-1",
+          "text": "الفيلم ما بيقلك شو صار بعدها."
+        },
+        {
+          "id": "c6-2",
+          "text": "وصلت البنت؟ شافتها الإدارة؟ تغيّر إشي؟"
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "line": "وصلت البنت؟ تغيّر إشي؟",
+          "highlight": "تغيّر"
         }
       },
       "transition": "fade",
@@ -1685,20 +2084,28 @@
     {
       "id": "B77",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
       "lines": [
         {
-          "id": "c4-12",
-          "text": "خلّوا صحن واحد ما حدا يلمسه. حلوى إيطالية اسمها بانا كوتا."
+          "id": "c6-3",
+          "text": "حتى المخرج نفسه حكى إنه غورينغ وصّل البنت والحلوى لآخر طابق… بس ما غيّر رأي حدا بموضوع مشاركة الأكل."
+        },
+        {
+          "id": "c6-4",
+          "text": "وحكى كمان إنه الفيلم مش نقد لنظام واحد بعينه. نقد لأكتر من فكرة ونظام."
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 14.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "DocumentCard",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "header": "المخرج",
+          "lines": [
+            "ما غيّر رأي حدا",
+            "نقد لأكتر من فكرة ونظام"
+          ]
         }
       },
       "transition": "fade",
@@ -1707,20 +2114,30 @@
     {
       "id": "B78",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
       "lines": [
         {
-          "id": "c4-13",
-          "text": "ورجّعوه للإدارة فوق كامل. رسالة إنه في حدا طبّق العدل بين كل الطوابق… وإنه الأكل كفّى الكل."
+          "id": "c6-5",
+          "text": "غورينغ جرّب الكلام، وفشل. وجرّب القوّة، وصار سجّان."
         }
       ],
-      "estSeconds": 8.5,
+      "estSeconds": 3.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "SplitVerdict",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "left": {
+            "who": "الكلام",
+            "verdict": "فشل",
+            "ok": false
+          },
+          "right": {
+            "who": "القوّة",
+            "verdict": "صار سجّان",
+            "ok": false
+          },
+          "question": "جرّب الاتنين"
         }
       },
       "transition": "fade",
@@ -1729,20 +2146,28 @@
     {
       "id": "B79",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
       "lines": [
         {
-          "id": "c4-14",
-          "text": "وبتبلّش الرحلة. طابق طابق. ضرب، ودم، ومساجين بيترجّوا، ومساجين بيهجموا."
+          "id": "c6-6",
+          "text": "والإشي الوحيد اللي ممكن يوصل… كان بنت صغيرة، طالعة لحالها، ما بتعرف شو بستنّاها فوق."
+        },
+        {
+          "id": "c6-7",
+          "text": "والسؤال اللي بلّشنا فيه، ضلّ معلّق بالهوا، زي البنت على الطاولة."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 11.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "cell_top",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "src": "episodes/episode-005-the-hole/film/cell_top.mp4",
+          "clipMs": 2200,
+          "zoom": 1.08,
+          "cropBottom": 0
         }
       },
       "transition": "fade",
@@ -1751,20 +2176,25 @@
     {
       "id": "B80",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
       "lines": [
         {
-          "id": "c4-15",
-          "text": "وبنص الطريق، بيلاقوا ميهارو عم يهجموا عليها. بيحاولوا ينقذوها… وبتموت."
+          "id": "c6-8",
+          "text": "فلو صحيت بكرا بالطابق ٤٨… قديش رح تاكل؟"
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 3.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmClip",
+        "film": "cell48_top",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "src": "episodes/episode-005-the-hole/film/cell48_top.mp4",
+          "clipMs": 2100,
+          "zoom": 1.08,
+          "cropBottom": 0,
+          "title": "الطابق ٤٨"
         }
       },
       "transition": "fade",
@@ -1773,20 +2203,21 @@
     {
       "id": "B81",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
       "lines": [
         {
-          "id": "c4-16",
-          "text": "ميهارو كانت الأمل الوحيد بالحفرة. ضحية، ضايعة منها بنتها، وما ضلّ إلها إشي بالدنيا."
+          "id": "c6-9",
+          "text": "احكيلي بالتعليقات: الإنسان شرير بطبعه؟ ولا الحفرة هي اللي بتصنعه؟"
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Character",
         "props": {
-          "title": "الفصل ٤ · الطابق ٦"
+          "pose": "expressive-cartoon-avatar-explaining-with-open-hands",
+          "caption": "احكيلي بالتعليقات"
         }
       },
       "transition": "fade",
@@ -1795,680 +2226,25 @@
     {
       "id": "B82",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
-      "lines": [
-        {
-          "id": "c4-17",
-          "text": "ومع هيك، كل شهر كان عندها أمل يخلّيها تنزل من جديد."
-        }
-      ],
-      "estSeconds": 5.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٤ · الطابق ٦"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B83",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
-      "lines": [
-        {
-          "id": "c4-18",
-          "text": "وهون بتوقف وبتسأل حالك: غورينغ اللي كان بدّه الكل ياخد قدّ حاجته… صار يفرض العدل بالعصا."
-        }
-      ],
-      "estSeconds": 8,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٤ · الطابق ٦"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B84",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
-      "lines": [
-        {
-          "id": "c4-19",
-          "text": "هو هسا مش سجين. هو صار السجّان."
-        }
-      ],
-      "estSeconds": 3.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٤ · الطابق ٦"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B85",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
-      "lines": [
-        {
-          "id": "c4-20",
-          "text": "زي طلاب ستانفورد بالزبط. نفس الشاب الهادي، حطّه بالمكان الغلط… وبيصير قاسي."
-        }
-      ],
-      "estSeconds": 6,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٤ · الطابق ٦"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B86",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
-      "lines": [
-        {
-          "id": "c4-21",
-          "text": "بس هل هو قاسي لأنه شرير؟ ولا لأنه الحفرة ما خلّتله أي طريق تاني؟"
-        }
-      ],
-      "estSeconds": 7,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٤ · الطابق ٦"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B87",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · الطابق ٦",
-      "lines": [
-        {
-          "id": "c4-22",
-          "text": "الإنسان شرير بطبعه… ولا النظام هو اللي بيصنعه؟"
-        }
-      ],
-      "estSeconds": 4,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٤ · الطابق ٦"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B88",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-1",
-          "text": "غورينغ كان مفكّر إنه الحفرة فيها حوالي ميتين وخمسين طابق."
-        }
-      ],
-      "estSeconds": 5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B89",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-2",
-          "text": "بس الطاولة بتضل تنزل. ٢٥٠… ٣٠٠… ٣٣٣."
-        }
-      ],
-      "estSeconds": 3.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B90",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-3",
-          "text": "ولما توقف، بهارات وغورينغ، مصابين ونازفين، بيشوفوا بزاوية الغرفة… بنت صغيرة."
-        }
-      ],
-      "estSeconds": 5.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B91",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-4",
-          "text": "بنت ميهارو. اللي الإدارة قالت إنها مش موجودة… موجودة. وعايشة. بين كل هالطوابق."
-        }
-      ],
-      "estSeconds": 6.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B92",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-5",
-          "text": "البنت جوعانة. وما ضلّ معهم غير إشي واحد: البانا كوتا. الرسالة."
-        }
-      ],
-      "estSeconds": 5.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B93",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-6",
-          "text": "يا بيرجّعوا الصحن للإدارة… يا بيطعموا البنت."
-        }
-      ],
-      "estSeconds": 3.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B94",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-7",
-          "text": "وبعد تردّد… بيطعموها ياه."
-        }
-      ],
-      "estSeconds": 2,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B95",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-8",
-          "text": "والليلة، بيصحى غورينغ على صوت بهارات وهو بيقله: البنت هي الرسالة."
-        }
-      ],
-      "estSeconds": 5.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B96",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-9",
-          "text": "بس لما يفتح عيونه، بيفهم إنه كان حلم. وبهارات… مات من جروحه."
-        }
-      ],
-      "estSeconds": 6,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B97",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-10",
-          "text": "فغورينغ بياخد البنت على الطاولة، وبينزلوا لآخر نقطة بالحفرة."
-        }
-      ],
-      "estSeconds": 4.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B98",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-11",
-          "text": "وهناك، بيطلعله الختيار بخياله مرة أخيرة. غورينغ بيقله: لازم أطلع معها، أنا اللي حامل الرسالة."
-        }
-      ],
-      "estSeconds": 7.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B99",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-12",
-          "text": "والختيار بيرد: الرسالة ما بتحتاج حدا يحملها."
-        }
-      ],
-      "estSeconds": 3.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B100",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-13",
-          "text": "فبينزل غورينغ عن الطاولة… وبيضل تحت. والبنت بتطلع لحالها لفوق."
-        }
-      ],
-      "estSeconds": 5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B101",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · الطابق ٣٣٣",
-      "lines": [
-        {
-          "id": "c5-14",
-          "text": "والشاشة بتسوّد."
-        }
-      ],
-      "estSeconds": 1,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · الطابق ٣٣٣"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B102",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
-      "lines": [
-        {
-          "id": "c6-1",
-          "text": "الفيلم ما بيقلك شو صار بعدها."
-        }
-      ],
-      "estSeconds": 3,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٦ · النهاية اللي ما بتنتهي"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B103",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
-      "lines": [
-        {
-          "id": "c6-2",
-          "text": "وصلت البنت؟ شافتها الإدارة؟ تغيّر إشي؟"
-        }
-      ],
-      "estSeconds": 3,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٦ · النهاية اللي ما بتنتهي"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B104",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
-      "lines": [
-        {
-          "id": "c6-3",
-          "text": "حتى المخرج نفسه حكى إنه غورينغ وصّل البنت والحلوى لآخر طابق… بس ما غيّر رأي حدا بموضوع مشاركة الأكل."
-        }
-      ],
-      "estSeconds": 9.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٦ · النهاية اللي ما بتنتهي"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B105",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
-      "lines": [
-        {
-          "id": "c6-4",
-          "text": "وحكى كمان إنه الفيلم مش نقد لنظام واحد بعينه. نقد لأكتر من فكرة ونظام."
-        }
-      ],
-      "estSeconds": 7,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٦ · النهاية اللي ما بتنتهي"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B106",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
-      "lines": [
-        {
-          "id": "c6-5",
-          "text": "غورينغ جرّب الكلام، وفشل. وجرّب القوّة، وصار سجّان."
-        }
-      ],
-      "estSeconds": 4,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٦ · النهاية اللي ما بتنتهي"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B107",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
-      "lines": [
-        {
-          "id": "c6-6",
-          "text": "والإشي الوحيد اللي ممكن يوصل… كان بنت صغيرة، طالعة لحالها، ما بتعرف شو بستنّاها فوق."
-        }
-      ],
-      "estSeconds": 7.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٦ · النهاية اللي ما بتنتهي"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B108",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
-      "lines": [
-        {
-          "id": "c6-7",
-          "text": "والسؤال اللي بلّشنا فيه، ضلّ معلّق بالهوا، زي البنت على الطاولة."
-        }
-      ],
-      "estSeconds": 5.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٦ · النهاية اللي ما بتنتهي"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B109",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
-      "lines": [
-        {
-          "id": "c6-8",
-          "text": "فلو صحيت بكرا بالطابق ٤٨… قديش رح تاكل؟"
-        }
-      ],
-      "estSeconds": 4,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٦ · النهاية اللي ما بتنتهي"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B110",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
-      "lines": [
-        {
-          "id": "c6-9",
-          "text": "احكيلي بالتعليقات: الإنسان شرير بطبعه؟ ولا الحفرة هي اللي بتصنعه؟"
-        }
-      ],
-      "estSeconds": 5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٦ · النهاية اللي ما بتنتهي"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B111",
-      "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
       "lines": [
         {
           "id": "c6-10",
           "text": "وإذا بدك تشوف أفلام كتير من هالزاوية… اشترك بالقناة."
-        }
-      ],
-      "estSeconds": 4.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٦ · النهاية اللي ما بتنتهي"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B112",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · النهاية اللي ما بتنتهي",
-      "lines": [
+        },
         {
           "id": "c6-11",
           "text": "Peace."
         }
       ],
-      "estSeconds": 0.5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Character",
         "props": {
-          "title": "الفصل ٦ · النهاية اللي ما بتنتهي"
+          "pose": "friendly-waving-anime-avatar",
+          "caption": "اشترك بالقناة"
         }
       },
       "transition": "fade",

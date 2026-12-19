@@ -22,3 +22,6 @@ lemo/*/out/
 lemo/*/stills/
 lemo/*/timeline.json
 lemo/*/cues.json
+
+# film excerpts/stills for film episodes (commentary use, never committed; rebuilt by tools/film_media.py)
+public/episodes/*/film/

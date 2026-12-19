@@ -1,0 +1,154 @@
+{
+ "sources": {
+  "L": "Ez0rXJfjnsc.mp4",
+  "N": "RlfooqeZcdY.mp4",
+  "dir": "inbox/ep5"
+ },
+ "out": "public/episodes/episode-005-the-hole/film",
+ "clips": {
+  "wake": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 5.8,
+   "out": 6.7
+  },
+  "lookdown": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 9.5,
+   "out": 13.3
+  },
+  "shaft": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 15.5,
+   "out": 16.3
+  },
+  "platform": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 25.9,
+   "out": 26.8
+  },
+  "levelnum": {
+   "src": "RlfooqeZcdY.mp4",
+   "in": 88.9,
+   "out": 89.8
+  },
+  "oldman_talk": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 19.1,
+   "out": 20.7
+  },
+  "oldman_eat": {
+   "src": "RlfooqeZcdY.mp4",
+   "in": 39.9,
+   "out": 40.2
+  },
+  "miharu_ride": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 55.9,
+   "out": 56.8
+  },
+  "goreng_ask": {
+   "src": "RlfooqeZcdY.mp4",
+   "in": 46.3,
+   "out": 47.2
+  },
+  "tied_top": {
+   "src": "RlfooqeZcdY.mp4",
+   "in": 92.8,
+   "out": 94.0
+  },
+  "tied_gag": {
+   "src": "RlfooqeZcdY.mp4",
+   "in": 90.4,
+   "out": 92.6
+  },
+  "giri_cell": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 45.7,
+   "out": 46.7
+  },
+  "giri_ration": {
+   "src": "RlfooqeZcdY.mp4",
+   "in": 69.4,
+   "out": 70.35
+  },
+  "giri_face": {
+   "src": "RlfooqeZcdY.mp4",
+   "in": 70.65,
+   "out": 71.05
+  },
+  "baharat_arms": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 52.4,
+   "out": 53.3
+  },
+  "sword": {
+   "src": "RlfooqeZcdY.mp4",
+   "in": 81.6,
+   "out": 81.9
+  },
+  "fight": {
+   "src": "RlfooqeZcdY.mp4",
+   "in": 82.7,
+   "out": 83.0
+  },
+  "baharat_yell": {
+   "src": "RlfooqeZcdY.mp4",
+   "in": 82.2,
+   "out": 82.4
+  },
+  "goreng_hard": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 92.8,
+   "out": 94.4
+  },
+  "deeper": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 90.7,
+   "out": 91.7
+  },
+  "last_shaft": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 110.9,
+   "out": 112.3
+  },
+  "cell_top": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 37.8,
+   "out": 40.0
+  },
+  "cell48_top": {
+   "src": "Ez0rXJfjnsc.mp4",
+   "in": 23.5,
+   "out": 25.6
+  }
+ },
+ "stills": {
+  "poster_cake": "stills/tmdb_poster_cake.jpg",
+  "goreng": "imdb/imdb_25_goreng_portrait.jpg",
+  "feast": "imdb/imdb_44_feast_wide.jpg",
+  "leftovers": "imdb/imdb_38_leftovers_dark.jpg",
+  "book": "imdb/imdb_39_don_quixote_book.jpg",
+  "oldman_knife": "imdb/imdb_26_trimagasi_knife_book.jpg",
+  "oldman_grin": "imdb/imdb_35_trimagasi_knife_grin.jpg",
+  "miharu_top": "imdb/imdb_23_miharu_platform_topdown.jpg",
+  "miharu": "imdb/imdb_18_miharu_attack.jpg",
+  "miharu_ride": "imdb/imdb_17_miharu_on_platform.jpg",
+  "platform_clean": "stills/tmdb_platform_clean.jpg",
+  "hallucination": "imdb/imdb_14_goreng_hallucination.jpg",
+  "giri_desk": "imdb/imdb_24_imoguiri_admin_interview.jpg",
+  "level202": "imdb/imdb_43_level_202.jpg",
+  "goreng_baharat": "imdb/imdb_12_goreng_baharat.jpg",
+  "baharat_rope": "imdb/imdb_13_baharat_rope.jpg",
+  "armed": "imdb/imdb_10_baharat_sword_descent.jpg",
+  "wiseman": "imdb/imdb_29_wiseman_goreng.jpg",
+  "chef_pc": "imdb/imdb_27_chef_pannacotta.jpg",
+  "kitchen": "stills/tmdb_admin_kitchen.jpg",
+  "staff": "imdb/imdb_16_admin_staff_lineup.jpg",
+  "goreng_armed": "imdb/imdb_48_goreng_armed.jpg",
+  "girl_wide": "imdb/imdb_09_girl_hiding.jpg",
+  "pc_blood": "imdb/imdb_47_pannacotta_blood.jpg",
+  "shaft_down": "imdb/imdb_40_hole_shaft_down.jpg",
+  "level0": "imdb/imdb_42_level_0.jpg",
+  "goreng_face": "imdb/imdb_33_goreng_face.jpg"
+ }
+}
