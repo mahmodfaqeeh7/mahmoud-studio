@@ -5,6 +5,7 @@ import {AbsoluteFill, interpolate, useCurrentFrame} from 'remotion';
 import {C, F} from '../brand';
 import {Arrow, BoardSurface, camAt, ease, Pop, Stamp, Strike, Write} from './kit';
 import {LogoTile} from './vox';
+import {EP5_RUNS} from './Ep5Runs';
 
 type T = (k: number) => number;               // cue frame of element k in this step (or -9999 if the step is done)
 type Run = {stops: {x: number; y: number; s?: number}[]; steps: ((t: T) => React.ReactNode)[]};
@@ -186,11 +187,12 @@ const CountUp: React.FC<{at: number; x: number; y: number; to: number}> = ({at, 
   return <div style={{position: 'absolute', left: x, top: y, transform: 'translate(-50%,-50%)', fontFamily: F.en, fontWeight: 800, fontSize: 120, color: C.orange, direction: 'ltr'}}>{v.toLocaleString('en-US')}</div>;
 };
 
-export type BoardRunProps = {run: keyof typeof RUNS; step: number; cues?: number[][]};
+const ALL: Record<string, Run> = {...RUNS, ...EP5_RUNS};
+export type BoardRunProps = {run: string; step: number; cues?: number[][]};
 
 export const BoardRun: React.FC<BoardRunProps> = ({run, step, cues = []}) => {
   const f = useCurrentFrame();
-  const R = RUNS[run];
+  const R = ALL[run];
   const cam = camAt(f, step === 0 ? [{...R.stops[0], at: 0}] : [{...R.stops[step - 1], at: 0}, {...R.stops[step], at: 34}]);
   return (
     <AbsoluteFill style={{background: C.night, overflow: 'hidden'}}>
