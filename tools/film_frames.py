@@ -10,7 +10,7 @@ long shots), named <video>_<mm-ss.s>.jpg so the timestamp is in the name, then
 writes sheet_<video>_NN.jpg contact sheets (6x5 tiles, timestamp on each tile)
 for quick review. Files stay in inbox/ (never committed).
 """
-import argparse, json, os, re, subprocess, sys
+import argparse, glob, json, os, re, subprocess, sys
 from pathlib import Path
 
 
@@ -41,7 +41,8 @@ def main():
     ap.add_argument("--every", type=float, default=5.0, help="extra frame every N s inside long shots")
     ap.add_argument("--skip", type=float, default=0.4, help="seconds after a cut (avoid blur/fades)")
     a = ap.parse_args()
-    for v in map(Path, a.videos):
+    vids = [Path(f) for pat in a.videos for f in (sorted(glob.glob(pat)) or [pat])]  # PowerShell doesn't expand *
+    for v in vids:
         out = Path(a.out or v.parent / "frames")
         out.mkdir(parents=True, exist_ok=True)
         D = duration(v)
