@@ -11,11 +11,93 @@
       "version": 1,
       "status": "script",
       "chapter": "solo",
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-14T18:32:20.955Z",
+          "what": "voice-chapter",
+          "line": "c0-1",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c0_1"
+        }
+      ],
       "lines": [
         {
           "id": "c0-1",
-          "text": "مراهقين بألمانيا… صارت عندهم نفس الحركات، ونفس الكلمات. وما حدا فيهم شاف التاني."
+          "text": "مراهقين بألمانيا… صارت عندهم نفس الحركات، ونفس الكلمات. وما حدا فيهم شاف التاني.",
+          "audio": {
+            "file": "episodes/solo-002-screen-illness/audio/c0-1_v1.mp3",
+            "durationMs": 5936
+          },
+          "words": [
+            {
+              "text": "مراهقين",
+              "startMs": 174,
+              "endMs": 694
+            },
+            {
+              "text": "بألمانيا،",
+              "startMs": 734,
+              "endMs": 1494
+            },
+            {
+              "text": "صارت",
+              "startMs": 1614,
+              "endMs": 1814
+            },
+            {
+              "text": "عندهم",
+              "startMs": 1894,
+              "endMs": 2174
+            },
+            {
+              "text": "نفس",
+              "startMs": 2214,
+              "endMs": 2374
+            },
+            {
+              "text": "الحركات،",
+              "startMs": 2454,
+              "endMs": 3094
+            },
+            {
+              "text": "ونفس",
+              "startMs": 3174,
+              "endMs": 3414
+            },
+            {
+              "text": "الكلمات.",
+              "startMs": 3494,
+              "endMs": 4294
+            },
+            {
+              "text": "وما",
+              "startMs": 4374,
+              "endMs": 4534
+            },
+            {
+              "text": "حدا",
+              "startMs": 4614,
+              "endMs": 4774
+            },
+            {
+              "text": "فيهم",
+              "startMs": 4854,
+              "endMs": 5094
+            },
+            {
+              "text": "شاف",
+              "startMs": 5134,
+              "endMs": 5334
+            },
+            {
+              "text": "التاني",
+              "startMs": 5454,
+              "endMs": 5734
+            }
+          ],
+          "spoken": "مراهقين بألمانيا، صارت عندهم نفس الحركات، ونفس الكلمات. وما حدا فيهم شاف التاني."
         }
       ],
       "visual": {
@@ -27,11 +109,58 @@
       "version": 1,
       "status": "script",
       "chapter": "solo",
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-14T18:32:21.065Z",
+          "what": "voice-chapter",
+          "line": "c0-2",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c0_1"
+        }
+      ],
       "lines": [
         {
           "id": "c0-2",
-          "text": "الإشي الوحيد المشترك بينهم: قناة يوتيوب."
+          "text": "الإشي الوحيد المشترك بينهم: قناة يوتيوب.",
+          "audio": {
+            "file": "episodes/solo-002-screen-illness/audio/c0-2_v1.mp3",
+            "durationMs": 3033
+          },
+          "words": [
+            {
+              "text": "الإشي",
+              "startMs": 198,
+              "endMs": 438
+            },
+            {
+              "text": "الوحيد",
+              "startMs": 478,
+              "endMs": 838
+            },
+            {
+              "text": "المشترك",
+              "startMs": 918,
+              "endMs": 1318
+            },
+            {
+              "text": "بينهم:",
+              "startMs": 1398,
+              "endMs": 2118
+            },
+            {
+              "text": "قناة",
+              "startMs": 2158,
+              "endMs": 2438
+            },
+            {
+              "text": "يوتيوب",
+              "startMs": 2518,
+              "endMs": 2838
+            }
+          ],
+          "spoken": "الإشي الوحيد المشترك بينهم: قناة يوتيوب."
         }
       ],
       "visual": {
@@ -43,11 +172,88 @@
       "version": 1,
       "status": "script",
       "chapter": "solo",
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-14T18:32:21.183Z",
+          "what": "voice-chapter",
+          "line": "c0-3",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c0_1"
+        }
+      ],
       "lines": [
         {
           "id": "c0-3",
-          "text": "صاحبها يوتيوبر عنده متلازمة توريت، وفيديوهات قناته كانت من أشهر المحتوى بألمانيا."
+          "text": "صاحبها يوتيوبر عنده متلازمة توريت، وفيديوهات قناته كانت من أشهر المحتوى بألمانيا.",
+          "audio": {
+            "file": "episodes/solo-002-screen-illness/audio/c0-3_v1.mp3",
+            "durationMs": 5945
+          },
+          "words": [
+            {
+              "text": "صاحبها",
+              "startMs": 285,
+              "endMs": 525
+            },
+            {
+              "text": "يوتيوبر",
+              "startMs": 645,
+              "endMs": 1085
+            },
+            {
+              "text": "عنده",
+              "startMs": 1165,
+              "endMs": 1325
+            },
+            {
+              "text": "متلازمة",
+              "startMs": 1405,
+              "endMs": 1965
+            },
+            {
+              "text": "توريت،",
+              "startMs": 2005,
+              "endMs": 2685
+            },
+            {
+              "text": "وفيديوهات",
+              "startMs": 2765,
+              "endMs": 3165
+            },
+            {
+              "text": "قناته",
+              "startMs": 3245,
+              "endMs": 3725
+            },
+            {
+              "text": "كانت",
+              "startMs": 3805,
+              "endMs": 4045
+            },
+            {
+              "text": "من",
+              "startMs": 4165,
+              "endMs": 4285
+            },
+            {
+              "text": "أشهر",
+              "startMs": 4405,
+              "endMs": 4605
+            },
+            {
+              "text": "المحتوى",
+              "startMs": 4685,
+              "endMs": 5085
+            },
+            {
+              "text": "بألمانيا",
+              "startMs": 5125,
+              "endMs": 5645
+            }
+          ],
+          "spoken": "صاحبها يوتيوبر عنده متلازمة توريت، وفيديوهات قناته كانت من أشهر المحتوى بألمانيا."
         }
       ],
       "visual": {
@@ -59,11 +265,103 @@
       "version": 1,
       "status": "script",
       "chapter": "solo",
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-14T18:32:29.379Z",
+          "what": "voice-chapter",
+          "line": "c1-1",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c1_1"
+        }
+      ],
       "lines": [
         {
           "id": "c1-1",
-          "text": "الأطباء بجامعة هانوفر فحصوا المرضى… وكلهم كانوا يتفرجوا على فيديوهات هاليوتيوبر قبل ما تبلّش الأعراض."
+          "text": "الأطباء بجامعة هانوفر فحصوا المرضى… وكلهم كانوا يتفرجوا على فيديوهات هاليوتيوبر قبل ما تبلّش الأعراض.",
+          "audio": {
+            "file": "episodes/solo-002-screen-illness/audio/c1-1_v1.mp3",
+            "durationMs": 6781
+          },
+          "words": [
+            {
+              "text": "الأطباء",
+              "startMs": 250,
+              "endMs": 650
+            },
+            {
+              "text": "بجامعة",
+              "startMs": 730,
+              "endMs": 1210
+            },
+            {
+              "text": "هانوفر",
+              "startMs": 1250,
+              "endMs": 1690
+            },
+            {
+              "text": "فحصوا",
+              "startMs": 1770,
+              "endMs": 2143
+            },
+            {
+              "text": "المرضى،",
+              "startMs": 2197,
+              "endMs": 2730
+            },
+            {
+              "text": "وكلهم",
+              "startMs": 2810,
+              "endMs": 3210
+            },
+            {
+              "text": "كانوا",
+              "startMs": 3290,
+              "endMs": 3450
+            },
+            {
+              "text": "يتفرجوا",
+              "startMs": 3530,
+              "endMs": 3970
+            },
+            {
+              "text": "على",
+              "startMs": 4010,
+              "endMs": 4090
+            },
+            {
+              "text": "فيديوهات",
+              "startMs": 4170,
+              "endMs": 4650
+            },
+            {
+              "text": "هاليوتيوبر",
+              "startMs": 4730,
+              "endMs": 5290
+            },
+            {
+              "text": "قبل",
+              "startMs": 5450,
+              "endMs": 5690
+            },
+            {
+              "text": "ما",
+              "startMs": 5730,
+              "endMs": 5770
+            },
+            {
+              "text": "تبلّش",
+              "startMs": 5810,
+              "endMs": 6090
+            },
+            {
+              "text": "الأعراض",
+              "startMs": 6170,
+              "endMs": 6650
+            }
+          ],
+          "spoken": "الأطباء بجامعة هانوفر فحصوا المرضى، وكلهم كانوا يتفرجوا على فيديوهات هاليوتيوبر قبل ما تبلّش الأعراض."
         }
       ],
       "visual": {
@@ -75,11 +373,98 @@
       "version": 1,
       "status": "script",
       "chapter": "solo",
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-14T18:32:29.504Z",
+          "what": "voice-chapter",
+          "line": "c1-2",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c1_1"
+        }
+      ],
       "lines": [
         {
           "id": "c1-2",
-          "text": "بس اللي عندهم ما كان توريت… كانت حركات شبه توريت، الدماغ نسخها من الشاشة."
+          "text": "بس اللي عندهم ما كان توريت… كانت حركات شبه توريت، الدماغ نسخها من الشاشة.",
+          "audio": {
+            "file": "episodes/solo-002-screen-illness/audio/c1-2_v1.mp3",
+            "durationMs": 5533
+          },
+          "words": [
+            {
+              "text": "بس",
+              "startMs": 189,
+              "endMs": 269
+            },
+            {
+              "text": "اللي",
+              "startMs": 309,
+              "endMs": 429
+            },
+            {
+              "text": "عندهم",
+              "startMs": 509,
+              "endMs": 789
+            },
+            {
+              "text": "ما",
+              "startMs": 829,
+              "endMs": 909
+            },
+            {
+              "text": "كان",
+              "startMs": 989,
+              "endMs": 1149
+            },
+            {
+              "text": "توريت،",
+              "startMs": 1229,
+              "endMs": 1869
+            },
+            {
+              "text": "كانت",
+              "startMs": 1909,
+              "endMs": 2189
+            },
+            {
+              "text": "حركات",
+              "startMs": 2429,
+              "endMs": 2669
+            },
+            {
+              "text": "شبه",
+              "startMs": 2829,
+              "endMs": 2989
+            },
+            {
+              "text": "توريت،",
+              "startMs": 3029,
+              "endMs": 3709
+            },
+            {
+              "text": "الدماغ",
+              "startMs": 3789,
+              "endMs": 4269
+            },
+            {
+              "text": "نسخها",
+              "startMs": 4349,
+              "endMs": 4749
+            },
+            {
+              "text": "من",
+              "startMs": 4829,
+              "endMs": 4909
+            },
+            {
+              "text": "الشاشة",
+              "startMs": 4949,
+              "endMs": 5389
+            }
+          ],
+          "spoken": "بس اللي عندهم ما كان توريت، كانت حركات شبه توريت، الدماغ نسخها من الشاشة."
         }
       ],
       "visual": {
@@ -91,11 +476,98 @@
       "version": 1,
       "status": "script",
       "chapter": "solo",
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-14T18:32:29.641Z",
+          "what": "voice-chapter",
+          "line": "c1-3",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c1_1"
+        }
+      ],
       "lines": [
         {
           "id": "c1-3",
-          "text": "وسمّوها: «المرض الجماعي المنقول عبر السوشيال ميديا»… أو بالإنجليزي: Mass Social Media-Induced Illness."
+          "text": "وسمّوها: «المرض الجماعي المنقول عبر السوشيال ميديا»… أو بالإنجليزي: Mass Social Media-Induced Illness.",
+          "audio": {
+            "file": "episodes/solo-002-screen-illness/audio/c1-3_v1.mp3",
+            "durationMs": 7296
+          },
+          "words": [
+            {
+              "text": "وسمّوها:",
+              "startMs": 136,
+              "endMs": 976
+            },
+            {
+              "text": "«المرض",
+              "startMs": 1029,
+              "endMs": 1376
+            },
+            {
+              "text": "الجماعي",
+              "startMs": 1456,
+              "endMs": 1936
+            },
+            {
+              "text": "المنقول",
+              "startMs": 1976,
+              "endMs": 2496
+            },
+            {
+              "text": "عبر",
+              "startMs": 2616,
+              "endMs": 2736
+            },
+            {
+              "text": "السوشيال",
+              "startMs": 2816,
+              "endMs": 3176
+            },
+            {
+              "text": "ميديا»…",
+              "startMs": 3216,
+              "endMs": 3856
+            },
+            {
+              "text": "أو",
+              "startMs": 3883,
+              "endMs": 3936
+            },
+            {
+              "text": "بالإنجليزي:",
+              "startMs": 4016,
+              "endMs": 4896
+            },
+            {
+              "text": "ماس",
+              "startMs": 4936,
+              "endMs": 5216
+            },
+            {
+              "text": "سوشال",
+              "startMs": 5336,
+              "endMs": 5616
+            },
+            {
+              "text": "ميديا",
+              "startMs": 5696,
+              "endMs": 5936
+            },
+            {
+              "text": "إندوسد",
+              "startMs": 6096,
+              "endMs": 6576
+            },
+            {
+              "text": "إلنس",
+              "startMs": 6656,
+              "endMs": 7056
+            }
+          ],
+          "spoken": "وسمّوها: «المرض الجماعي المنقول عبر السوشيال ميديا»… أو بالإنجليزي: ماس سوشال ميديا إندوسد إلنس."
         }
       ],
       "visual": {
@@ -107,11 +579,83 @@
       "version": 1,
       "status": "script",
       "chapter": "solo",
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-14T18:32:35.992Z",
+          "what": "voice-chapter",
+          "line": "c2-1",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c2_1"
+        }
+      ],
       "lines": [
         {
           "id": "c2-1",
-          "text": "وبعدها؟ تيك توك. هاشتاغ التوريت وصل لأكتر من ستة مليار مشاهدة."
+          "text": "وبعدها؟ تيك توك. هاشتاغ التوريت وصل لأكتر من ستة مليار مشاهدة.",
+          "audio": {
+            "file": "episodes/solo-002-screen-illness/audio/c2-1_v1.mp3",
+            "durationMs": 5286
+          },
+          "words": [
+            {
+              "text": "وبعدها؟",
+              "startMs": 222,
+              "endMs": 862
+            },
+            {
+              "text": "تيك",
+              "startMs": 1062,
+              "endMs": 1222
+            },
+            {
+              "text": "توك.",
+              "startMs": 1262,
+              "endMs": 1862
+            },
+            {
+              "text": "هاشتاغ",
+              "startMs": 1942,
+              "endMs": 2262
+            },
+            {
+              "text": "التوريت",
+              "startMs": 2342,
+              "endMs": 2822
+            },
+            {
+              "text": "وصل",
+              "startMs": 2982,
+              "endMs": 3142
+            },
+            {
+              "text": "لأكتر",
+              "startMs": 3222,
+              "endMs": 3542
+            },
+            {
+              "text": "من",
+              "startMs": 3622,
+              "endMs": 3782
+            },
+            {
+              "text": "ستة",
+              "startMs": 3862,
+              "endMs": 4142
+            },
+            {
+              "text": "مليار",
+              "startMs": 4182,
+              "endMs": 4582
+            },
+            {
+              "text": "مشاهدة",
+              "startMs": 4862,
+              "endMs": 5142
+            }
+          ],
+          "spoken": "وبعدها؟ تيك توك. هاشتاغ التوريت وصل لأكتر من ستة مليار مشاهدة."
         }
       ],
       "visual": {
@@ -123,11 +667,83 @@
       "version": 1,
       "status": "script",
       "chapter": "solo",
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-14T18:32:36.113Z",
+          "what": "voice-chapter",
+          "line": "c2-2",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c2_1"
+        }
+      ],
       "lines": [
         {
           "id": "c2-2",
-          "text": "وبعيادات بكذا دولة، نسبة هالحالات طلعت من خمسة بالمية… لخمسة وتلاتين."
+          "text": "وبعيادات بكذا دولة، نسبة هالحالات طلعت من خمسة بالمية… لخمسة وتلاتين.",
+          "audio": {
+            "file": "episodes/solo-002-screen-illness/audio/c2-2_v1.mp3",
+            "durationMs": 5163
+          },
+          "words": [
+            {
+              "text": "وبعيادات",
+              "startMs": 175,
+              "endMs": 655
+            },
+            {
+              "text": "بكذا",
+              "startMs": 775,
+              "endMs": 975
+            },
+            {
+              "text": "دولة،",
+              "startMs": 1055,
+              "endMs": 1535
+            },
+            {
+              "text": "نسبة",
+              "startMs": 1575,
+              "endMs": 1855
+            },
+            {
+              "text": "هالحالات",
+              "startMs": 1895,
+              "endMs": 2415
+            },
+            {
+              "text": "طلعت",
+              "startMs": 2495,
+              "endMs": 2735
+            },
+            {
+              "text": "من",
+              "startMs": 2815,
+              "endMs": 2895
+            },
+            {
+              "text": "خمسة",
+              "startMs": 2975,
+              "endMs": 3215
+            },
+            {
+              "text": "بالمية…",
+              "startMs": 3255,
+              "endMs": 4015
+            },
+            {
+              "text": "لخمسة",
+              "startMs": 4095,
+              "endMs": 4455
+            },
+            {
+              "text": "وتلاتين",
+              "startMs": 4495,
+              "endMs": 4975
+            }
+          ],
+          "spoken": "وبعيادات بكذا دولة، نسبة هالحالات طلعت من خمسة بالمية… لخمسة وتلاتين."
         }
       ],
       "visual": {
@@ -139,16 +755,74 @@
       "version": 1,
       "status": "script",
       "chapter": "solo",
-      "history": [],
+      "history": [
+        {
+          "at": "2026-12-14T18:32:36.222Z",
+          "what": "voice-chapter",
+          "line": "c2-3",
+          "version": 1,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c2_1"
+        }
+      ],
       "lines": [
         {
           "id": "c2-3",
-          "text": "حسب الباحثين، أول مرض بينتقل… بس من الشاشة."
+          "text": "حسب الباحثين، أول مرض بينتقل… بس من الشاشة.",
+          "audio": {
+            "file": "episodes/solo-002-screen-illness/audio/c2-3_v1.mp3",
+            "durationMs": 3872
+          },
+          "words": [
+            {
+              "text": "حسب",
+              "startMs": 252,
+              "endMs": 372
+            },
+            {
+              "text": "الباحثين،",
+              "startMs": 452,
+              "endMs": 1332
+            },
+            {
+              "text": "أول",
+              "startMs": 1372,
+              "endMs": 1652
+            },
+            {
+              "text": "مرض",
+              "startMs": 1732,
+              "endMs": 1972
+            },
+            {
+              "text": "بينتقل،",
+              "startMs": 2092,
+              "endMs": 2772
+            },
+            {
+              "text": "بس",
+              "startMs": 2852,
+              "endMs": 2932
+            },
+            {
+              "text": "من",
+              "startMs": 3012,
+              "endMs": 3092
+            },
+            {
+              "text": "الشاشة",
+              "startMs": 3172,
+              "endMs": 3572
+            }
+          ],
+          "spoken": "حسب الباحثين، أول مرض بينتقل، بس من الشاشة."
         }
       ],
       "visual": {
         "type": "board"
       }
     }
-  ]
+  ],
+  "needsFullRender": true
 }
