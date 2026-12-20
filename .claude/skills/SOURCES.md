@@ -16,3 +16,11 @@ Reviewed before adding: instructions + reference docs; no install scripts were r
 - librosa (ISC) — `tools/beats.py` beat maps.
 - pixelfx (MIT) — sprite sheets in public/pixelfx, player src/board/pixel.tsx. Also for the Humhum channel.
 - Kept for the Humhum channel: Blender MCP (MIT, needs Blender), React Three Rapier (MIT, 3D physics), Manim (MIT, math/science animation).
+
+## Added Dec 20, 2026
+| Skill | Source | License | Notes |
+|---|---|---|---|
+| gsap-core, gsap-timeline, gsap-plugins, gsap-react, gsap-utils, gsap-performance, gsap-frameworks, gsap-scrolltrigger | github.com/greensock/gsap-skills (official GreenSock) | MIT (skills) · GSAP lib: free "Standard no charge" license | In Remotion: one paused timeline, seek with `tl.time(frame / fps)` (see `src/board/GsapDemo.tsx`). Never let GSAP play on its own clock. |
+| watch | github.com/bradautomates/claude-video | MIT | Use **local** engine only (frames + captions/whisperx, no key). Gemini/Groq/OpenAI backends send video out and need keys: not used. |
+| impeccable | github.com/pbakaus/impeccable | Apache-2.0 | For HTML pages / artifacts / Lemo films. `scripts/impeccable detect <file>`; telemetry turned off (`impeccable telemetry off`). |
+Not installed: claude-mem (background worker + own AI calls; we already have memory), Motion/Framer-Motion skills (time-based React UI animation, not frame-seekable; Remotion springs + GSAP cover it), claude-video-vision (MCP, duplicate of watch).

@@ -44,6 +44,9 @@ If no row fits, use `find-skills` to look for one (review it before installing; 
 | A named film style (Vox/dark documentary, briefing board, halftone dossier, vintage collage, whiteboard, sketchnote, news package, map explainer…) or a fresh look for a segment | **`lemo-opuscar`** (99 code-made film styles; installed per machine, NOT in this public repo — its docs are CC BY-NC: use them to make our films, never commit/share them). Translate the style's technique into our Remotion board kit. |
 | A specific cinematic shot / motion move (fly-in, spotlight, page dolly, deck deal…) or SFX sourcing/alignment | **`video-shotcraft`** (Apache-2.0, Remotion, 124 shot cards + gallery: vincentwei1021.github.io/video-shotcraft). Freesound SFX only with a license that allows commercial use. |
 | Film episodes: frames + contact sheets from trailers; excerpts/stills for the edit | `python tools/film_frames.py "inbox/<ep>/*.mp4"` · `python tools/film_media.py <episode-id>` (reads `episodes/<id>/film.json` → git-ignored `public/episodes/<id>/film/`; clips ≤4 s, no audio) · scene `FilmClip` |
+| Complex motion choreography (staggers, labels, eased sequences, counters) in Remotion | **`gsap-timeline`** + `gsap-core` (+ `gsap-react`): build one paused timeline, seek `tl.time(frame / fps)`; example `src/board/GsapDemo.tsx` |
+| Reviewing a render or a reference video (pacing, glitches, what's on screen when) | **`watch`** (local engine only: `python .claude/skills/watch/scripts/watch.py <file> --engine local --detail efficient --no-whisper`, then Read the frames) |
+| HTML pages, artifacts, Lemo film pages: design quality / anti-patterns | **`impeccable`** (`.claude/skills/impeccable/scripts/impeccable detect <file>`) |
 | Syncing animation to music (cuts / pops on the beat) | `python tools/beats.py public/music/<x>.mp3` → `<x>.beats.json` (`beatFrames` = `at` values) — librosa, free |
 | Looking for a capability we don't have | `find-skills` |
 
