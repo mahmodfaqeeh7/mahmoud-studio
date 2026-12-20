@@ -34,7 +34,9 @@ export const shortManifest = (m: Manifest, def: ShortDef): Manifest => {
       words = words.slice(sl.fromWord).map((w) => ({...w, startMs: w.startMs - trimStartMs, endMs: w.endMs - trimStartMs}));
       audio = {...audio, durationMs: audio.durationMs - trimStartMs};
     }
-    return {...src, id: `S${def.n}-${i}`, lines: [{...line, audio, words, trimStartMs}], estSeconds: src.estSeconds / src.lines.length, transition: 'fade'};
+    const visual = sl.visual ? {type: 'remotion' as const, component: sl.visual.component, props: sl.visual.props ?? {}} : src.visual;
+    if (!sl.visual && (src.visual as {component?: string}).component === 'FilmClip') throw new Error(`Short ${def.n}: line ${sl.id} uses a film clip — give it a visual override (no film clips in Shorts)`);
+    return {...src, visual, id: `S${def.n}-${i}`, lines: [{...line, audio, words, trimStartMs}], estSeconds: src.estSeconds / src.lines.length, transition: 'fade'};
   });
   return {...m, scenes, introAfter: undefined, noIntro: true, chapterLess: true} as Manifest;
 };
@@ -48,6 +50,7 @@ export const shortFrames = (m: Manifest, def: ShortDef) => {
 const W = 1080, H = 1920;
 const VIS_W = 1080, VIS_TOP = 380, ZOOM = 1.22;
 const VIS_H = Math.round((VIS_W * 1080) / 1920 * ZOOM);
+const TEXTY = new Set(['TitleCard', 'MoodScene', 'SplitVerdict', 'DocumentCard', 'Headline', 'FactCard', 'Timeline', 'BoardRun']);
 
 const Header: React.FC<{def: ShortDef}> = ({def}) => {
   const f = useCurrentFrame();
@@ -69,11 +72,15 @@ const Header: React.FC<{def: ShortDef}> = ({def}) => {
 const VerticalBeat: React.FC<{scene: Scene; episodeId: string}> = ({scene, episodeId}) => {
   const {fps} = useVideoConfig();
   const offs = lineOffsets(scene);
+  // text-heavy visuals show the full 16:9 width (no side crop), others zoom in
+  const v = scene.visual as {component?: string; props?: Record<string, unknown>};
+  const texty = TEXTY.has(v.component ?? '') || Boolean(v.props?.title);
+  const vh = texty ? Math.round((VIS_W * 1080) / 1920) : VIS_H;
   return (
     <AbsoluteFill>
-      <div style={{position: 'absolute', top: VIS_TOP, left: 0, width: VIS_W, height: VIS_H, overflow: 'hidden', borderTop: `6px solid ${C.cobalt}`, borderBottom: `6px solid ${C.cobalt}`}}>
-        <div style={{position: 'absolute', width: 1920, height: 1080, left: (VIS_W - 1920 * (VIS_H / 1080)) / 2, top: 0,
-          transform: `scale(${VIS_H / 1080})`, transformOrigin: 'top left'}}>
+      <div style={{position: 'absolute', top: VIS_TOP + (VIS_H - vh) / 2, left: 0, width: VIS_W, height: vh, overflow: 'hidden', borderTop: `6px solid ${C.cobalt}`, borderBottom: `6px solid ${C.cobalt}`}}>
+        <div style={{position: 'absolute', width: 1920, height: 1080, left: (VIS_W - 1920 * (vh / 1080)) / 2, top: 0,
+          transform: `scale(${vh / 1080})`, transformOrigin: 'top left'}}>
           <SceneVisual scene={scene} episodeId={episodeId} />
         </div>
       </div>

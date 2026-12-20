@@ -1,5 +1,281 @@
 {
   "episode": "episode-005-the-hole",
   "cta": "الحلقة كاملة على القناة",
-  "shorts": []
+  "shorts": [
+    {
+      "n": 1,
+      "title": "الكتاب ولا السكين",
+      "hookTitle": "لو دخلت سجن مع إشي واحد",
+      "hookHighlight": "كتاب ولا سكين؟",
+      "music": "tension",
+      "lines": [
+        {
+          "id": "c1-9"
+        },
+        {
+          "id": "c1-10"
+        },
+        {
+          "id": "c1-12"
+        },
+        {
+          "id": "c1-13"
+        },
+        {
+          "id": "c1-14"
+        },
+        {
+          "id": "c2-4"
+        },
+        {
+          "id": "c2-8"
+        },
+        {
+          "id": "c2-9"
+        },
+        {
+          "id": "c2-10"
+        }
+      ],
+      "youtube": {
+        "title": "كتاب ولا سكين؟ اختيار بيكشف نظرتك للعالم 🔪📖",
+        "description": "بفيلم «الحفرة» كل سجين بيدخل معه إشي واحد بس. واحد اختار كتاب، وواحد اختار سكين… وشوف شو صار بالطيب.\nالحلقة كاملة على القناة: «الإنسان شرير بطبعه؟»\n#الحفرة #ThePlatform #shorts",
+        "tags": "الحفرة, فيلم الحفرة, The Platform, El Hoyo, شرح فيلم, أفلام نتفليكس, علم النفس, Mahmoud.exe, الكتاب والسكين, الإنسان شرير بطبعه, شرح فيلم الحفرة",
+        "cover": "short1_cover_book_knife.jpg"
+      }
+    },
+    {
+      "n": 2,
+      "title": "تجربة ستانفورد",
+      "hookTitle": "طلاب عاديين… صاروا",
+      "hookHighlight": "سجّانين قساة",
+      "music": "mystery",
+      "lines": [
+        {
+          "id": "c0-1"
+        },
+        {
+          "id": "c0-3"
+        },
+        {
+          "id": "c0-6"
+        },
+        {
+          "id": "c0-8"
+        },
+        {
+          "id": "c0-9"
+        },
+        {
+          "id": "c0-10"
+        },
+        {
+          "id": "c0-11"
+        },
+        {
+          "id": "c0-12"
+        },
+        {
+          "id": "c0-14"
+        }
+      ],
+      "youtube": {
+        "title": "تجربة سجن ستانفورد: الحقيقة اللي طلعت بعد 47 سنة 😶",
+        "description": "سنة 1971 قسموا طلاب جامعة لسجّانين ومساجين… وخلال أيام صار إشي ما حدا توقّعه. بس التسجيلات الأصلية كشفت إشي تاني.\nالقصة كاملة مع فيلم «الحفرة» على القناة.\n#تجربة_ستانفورد #علم_النفس #shorts",
+        "tags": "تجربة سجن ستانفورد, تجربة ستانفورد, زيمباردو, علم النفس, Stanford Prison Experiment, الإنسان شرير بطبعه, الحفرة, فيلم الحفرة, The Platform, El Hoyo, شرح فيلم, أفلام نتفليكس, علم النفس, Mahmoud.exe",
+        "cover": "short2_cover_stanford.jpg"
+      }
+    },
+    {
+      "n": 3,
+      "title": "قديش رح تاكل؟",
+      "hookTitle": "الطابق ٤٨",
+      "hookHighlight": "قديش رح تاكل؟",
+      "music": "tension",
+      "lines": [
+        {
+          "id": "c1-3",
+          "visual": {
+            "component": "VoxScene",
+            "props": {
+              "src": "episodes/episode-005-the-hole/film/shaft_down.jpg",
+              "w": 1350,
+              "credit": "The Platform (2019)"
+            }
+          }
+        },
+        {
+          "id": "c1-4",
+          "visual": {
+            "component": "VoxScene",
+            "props": {
+              "src": "episodes/episode-005-the-hole/film/feast.jpg",
+              "w": 1350,
+              "credit": "The Platform (2019)"
+            }
+          }
+        },
+        {
+          "id": "c1-6"
+        },
+        {
+          "id": "c1-7",
+          "visual": {
+            "component": "TitleCard",
+            "props": {
+              "line": "كل شهر… طابق جديد",
+              "highlight": "طابق جديد"
+            }
+          }
+        },
+        {
+          "id": "c1-17",
+          "visual": {
+            "component": "VoxScene",
+            "props": {
+              "src": "episodes/episode-005-the-hole/film/goreng_face.jpg",
+              "w": 1350,
+              "credit": "The Platform (2019)"
+            }
+          }
+        },
+        {
+          "id": "c1-18",
+          "visual": {
+            "component": "VoxScene",
+            "props": {
+              "src": "episodes/episode-005-the-hole/film/goreng_face.jpg",
+              "w": 1350,
+              "credit": "The Platform (2019)"
+            }
+          }
+        },
+        {
+          "id": "c1-19"
+        },
+        {
+          "id": "c1-20"
+        },
+        {
+          "id": "c6-8",
+          "visual": {
+            "component": "TitleCard",
+            "props": {
+              "line": "لو صحيت بالطابق ٤٨… قديش رح تاكل؟",
+              "highlight": "٤٨"
+            }
+          }
+        }
+      ],
+      "youtube": {
+        "title": "لو صحيت بالطابق 48… قديش رح تاكل؟ 🍽️",
+        "description": "طاولة أكل بتنزل من فوق لتحت، وكل شهر بتصحى بطابق جديد. لو بتعرف إنه ممكن تنزل لتحت… بتخلّي أكل للي تحتك؟\nاحكيلي بالتعليقات. والحلقة كاملة على القناة.\n#الحفرة #ThePlatform #shorts",
+        "tags": "الحفرة, فيلم الحفرة, The Platform, El Hoyo, شرح فيلم, أفلام نتفليكس, علم النفس, Mahmoud.exe, قوانين الحفرة, الطابق 48, تجربة اجتماعية",
+        "cover": "short3_cover_floor48.jpg"
+      }
+    },
+    {
+      "n": 4,
+      "title": "الأكل بيكفي الكل",
+      "hookTitle": "الأكل كان بيكفي",
+      "hookHighlight": "الكل",
+      "music": "reflective",
+      "lines": [
+        {
+          "id": "c3-2"
+        },
+        {
+          "id": "c3-5",
+          "visual": {
+            "component": "MoodScene",
+            "props": {
+              "text": "الأكل بيكفي الكل"
+            }
+          }
+        },
+        {
+          "id": "c3-6",
+          "visual": {
+            "component": "MoodScene",
+            "props": {
+              "text": "بس لازم كل واحد ياخد حصّته"
+            }
+          }
+        },
+        {
+          "id": "c3-7",
+          "visual": {
+            "component": "TitleCard",
+            "props": {
+              "line": "خدوا هاد بس… وخلّوا الباقي",
+              "highlight": "خدوا هاد بس"
+            }
+          }
+        },
+        {
+          "id": "c3-8"
+        },
+        {
+          "id": "c1-22"
+        },
+        {
+          "id": "c1-23"
+        },
+        {
+          "id": "c3-12"
+        }
+      ],
+      "youtube": {
+        "title": "الأكل كان بيكفي الكل… فليش ما وصل؟ 🤔",
+        "description": "بفيلم «الحفرة» الإدارة بتعرف إنه الأكل بيكفي كل الطوابق، لو كل واحد أخد حصّته بس. فشو اللي بيصير لما المجتمع يجوع؟\nالحلقة كاملة على القناة.\n#الحفرة #الطبقية #shorts",
+        "tags": "الحفرة, فيلم الحفرة, The Platform, El Hoyo, شرح فيلم, أفلام نتفليكس, علم النفس, Mahmoud.exe, الطبقية, الجوع, المجتمع",
+        "cover": "short4_cover_enough.jpg"
+      }
+    },
+    {
+      "n": 5,
+      "title": "البنت هي الرسالة",
+      "hookTitle": "صحن حلو واحد",
+      "hookHighlight": "يا الرسالة… يا البنت",
+      "music": "tension",
+      "lines": [
+        {
+          "id": "c4-12"
+        },
+        {
+          "id": "c4-13"
+        },
+        {
+          "id": "c5-3"
+        },
+        {
+          "id": "c5-4"
+        },
+        {
+          "id": "c5-5"
+        },
+        {
+          "id": "c5-6"
+        },
+        {
+          "id": "c5-7"
+        },
+        {
+          "id": "c5-11"
+        },
+        {
+          "id": "c5-12"
+        },
+        {
+          "id": "c6-2"
+        }
+      ],
+      "youtube": {
+        "title": "نهاية فيلم الحفرة: ليش البنت هي الرسالة؟ 🍮",
+        "description": "صحن بانا كوتا واحد لازم يرجع للإدارة كامل… بس تحت، بالطابق 333، في بنت جوعانة. شو بتختار؟\nشرح النهاية كامل على القناة.\n#نهاية_فيلم_الحفرة #ThePlatform #shorts",
+        "tags": "نهاية فيلم الحفرة, شرح نهاية الحفرة, The Platform ending explained, البانا كوتا, الحفرة, فيلم الحفرة, The Platform, El Hoyo, شرح فيلم, أفلام نتفليكس, علم النفس, Mahmoud.exe",
+        "cover": "short5_cover_message.jpg"
+      }
+    }
+  ]
 }
