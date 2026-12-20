@@ -69,9 +69,9 @@
 
 ## v2 relaunch (Dec 20) — CTR was 1.3% on 873 impressions
 Run **Test & Compare** on the published video with these (YouTube allows 3 titles + 3 thumbnails):
-- Thumbnails: `thumbnail_v2_opinion_night.jpg` (first) · `thumbnail_v2_opinion_paper.jpg` · keep the current one as the control.
+- Thumbnails: `thumbnail_v2_who_night.jpg` (first) · `thumbnail_v2_who_paper.jpg` · keep the current one as the control.
 - Titles:
-  1. رأيك… ولا رأي ChatGPT؟ أزمة الهوية الجديدة
+  1. مين إنت؟ الذكاء الاصطناعي وأزمة الهوية الجديدة
   2. الذكاء الاصطناعي عم يفكّر عنك؟ أزمة الهوية اللي ما حدا حذّرنا منها
   3. (current title as control)
 - Also: Studio → Editor → Trim & cut **0:28–0:33** (silent channel intro, where viewers drop).
