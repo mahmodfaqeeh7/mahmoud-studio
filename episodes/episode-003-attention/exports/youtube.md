@@ -69,3 +69,12 @@ Each with Related video = this episode + pinned comment «الحلقة كامل�
 - Altered or synthetic content: **Yes** (realistic AI clips, AI music).
 - Subtitles: upload `subtitles.ar.srt`. Category Science & Technology · Arabic · not made for kids.
 - First 48 h: answer comments; send me the Intro (0:30) retention.
+
+## v2 relaunch (Dec 20)
+Test & Compare on the published video:
+- Thumbnails: `thumbnail_v2_focus_night.jpg` (first) · `thumbnail_v2_focus_paper.jpg` · current one as control. (Faces of the CEOs: only from photos Mahmoud supplies.)
+- Titles:
+  1. مين سرق تركيزك؟ كيف تيك توك وإنستغرام بيصنعوا إدمانك
+  2. ليش ما بتقدر تركّز؟ الخطة اللي بتستعملها شركات السوشيال ميديا عليك
+  3. (current title as control)
+- Studio → Editor → Trim & cut **0:39–0:44** (silent channel intro).
