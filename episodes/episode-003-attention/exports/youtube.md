@@ -72,7 +72,7 @@ Each with Related video = this episode + pinned comment «الحلقة كامل�
 
 ## v2 relaunch (Dec 20)
 Test & Compare on the published video:
-- Thumbnails: `thumbnail_v2_focus_night.jpg` (first) · `thumbnail_v2_focus_paper.jpg` · current one as control. (Faces of the CEOs: only from photos Mahmoud supplies.)
+- Thumbnails: **`thumbnail_v3_focus_ceos_paper.jpg` (first, «تركيزك» + Musk, Zuckerberg, Chew cut-outs; photos supplied by Mahmoud, kept out of git — files sent in chat)** · `thumbnail_v3_focus_ceos_night.jpg` · current one as control. Logo version kept: `thumbnail_v2_focus_night.jpg`.
 - Titles:
   1. مين سرق تركيزك؟ كيف تيك توك وإنستغرام بيصنعوا إدمانك
   2. ليش ما بتقدر تركّز؟ الخطة اللي بتستعملها شركات السوشيال ميديا عليك
