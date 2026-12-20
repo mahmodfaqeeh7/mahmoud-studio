@@ -54,7 +54,8 @@ Video: `out/episode-005.mp4` (~10:20) · Subtitles: `subtitles.ar.srt` · Chapte
 - Before publishing: upload as **Private**, wait for YouTube's **Checks → Copyright**; if a clip gets a claim with "Block", tell me the time code and I'll swap that beat for a still/drawing.
 - Shorts: 5 (below). No film clips in them; film stills only.
 
-## Shorts (publish one every 1–2 days after the episode)
+## Shorts — one a day after the episode (Dec 31), 6–8 pm Amman
+Order: 3 (Jan 1) → 1 (Jan 2) → 2 (Jan 3) → 4 (Jan 4) → 5 (Jan 5). On every Short set **Related video = the full episode**.
 
 ### Short 1 — الكتاب ولا السكين
 File: `out/ep5/shorts/short1.mp4` · Cover: `short1_cover_book_knife.jpg`
@@ -72,7 +73,7 @@ Tags: الحفرة, فيلم الحفرة, The Platform, El Hoyo, شرح فيل�
 ### Short 2 — تجربة ستانفورد
 File: `out/ep5/shorts/short2.mp4` · Cover: `short2_cover_stanford.jpg`
 
-Title: تجربة سجن ستانفورد: الحقيقة اللي طلعت بعد 47 سنة 😶
+Title: لو صرت سجّان… كنت رح تقسى؟ تجربة ستانفورد 😶
 
 Description:
 ```
@@ -98,7 +99,7 @@ Tags: الحفرة, فيلم الحفرة, The Platform, El Hoyo, شرح فيل�
 ### Short 4 — الأكل بيكفي الكل
 File: `out/ep5/shorts/short4.mp4` · Cover: `short4_cover_enough.jpg`
 
-Title: الأكل كان بيكفي الكل… فليش ما وصل؟ 🤔
+Title: الأكل بيكفي الكل… فليش إنت بتاخد أكتر؟ 🤔
 
 Description:
 ```
