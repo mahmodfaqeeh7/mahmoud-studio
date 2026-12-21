@@ -61,7 +61,9 @@ export const FilmClip: React.FC<FilmClipProps> = ({src, clipMs = 4000, w, rot = 
         </div>
       </div>
       {title && <Write at={20} x={1600} y={sub ? 480 : 540} text={title} size={76} />}
-      {sub && <Write at={30} x={1600} y={585} text={sub} size={44} font={F.en} weight={800} color={C.mist} ltr />}
+      {sub && (/[\u0600-\u06FF]/.test(sub)
+        ? <Write at={30} x={1600} y={585} text={sub} size={40} weight={700} color={C.mist} />
+        : <Write at={30} x={1600} y={585} text={sub} size={44} font={F.en} weight={800} color={C.mist} ltr />)}
     </AbsoluteFill>
   );
 };
