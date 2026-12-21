@@ -27,6 +27,9 @@
 21. Akhbar El Yom (27 Nov 2026): drug not prescribed to the patient nor dispensed by the hospital; المستشار شيرين فهمي: she confessed in the investigation to putting Flaxedil into treatment ampoules, motive revenge on a doctor treating those patients; she later claimed she was a victim of a famous doctor's son experimenting with the drug. https://m.akhbarelyom.com/news/NewDetails/4914644/1/
 22. Emarat Al Youm (lawyer's account): the morgue official noticed repeated deaths with the same pattern and reported to the hospital administration; released after 7 years for good conduct. (link 20)
 
+23. Wael El-Ebrashy, «العاشرة مساء» (Dream TV), first TV interview with Aida after release, YouTube 2JhyxMQg6o8, published 19 Nov 2018 — detailed notes with timestamps in research/interview_2018.md (Aida, Abu Heif, Dr. Adel Eissa, Dr. Husam El-Din Yousry). https://www.youtube.com/watch?v=2JhyxMQg6o8
+24. Clip 2 (Mahmoud's pick): same video 34:25–34:47, Abu Heif on gross medical negligence / the court asking the prosecution to try doctors.
+
 ## [VERIFY]
 - Mahmoud's info (not found online yet): lawyer said series ~80% true; wanted another actor for his role; creators contacted him ~2 years ago. Not in script until sourced.
 - (none)
