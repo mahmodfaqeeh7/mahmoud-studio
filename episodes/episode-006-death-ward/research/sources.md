@@ -21,5 +21,8 @@
 
 18. Compilation clip (Gazettes, ~30 s, «عنبر الموت.. هل شخصية المحامي حقيقية؟ علي قاسم vs عامر أبوهيف»), sent by Mahmoud Dec 21: the series lawyer (Ali Kassem) in court and the real lawyer Amer Abu Heif in an archive TV interview sitting beside Aida both make the «can't drive on this drug → can't accept a confession» argument (confirmed by Mahmoud; the clip shows the real interview with Aida in a red headscarf — useful archive reference). File kept out of git.
 
+19. Sout Al Omam: case opened after a patient died with a drug not in his treatment plan; prosecution charges also included stealing drugs and tampering with documents; motive per investigation: revenge on a doctor who rejected her feelings; she denied. https://soutalomam.net/?p=176797
+20. Emarat Al Youm: Abu Heif is a former MP; she worked in the neurosurgery ICU of المستشفى الميري الجامعي, Alexandria; unmarried, on a pension. https://www.emaratalyoum.com/life/four-sides/XRJVTL5YOVCXRPU7CVSVUAWBOI/
+
 ## [VERIFY]
 - (none)
