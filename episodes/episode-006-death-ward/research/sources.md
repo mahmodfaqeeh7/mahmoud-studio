@@ -24,5 +24,9 @@
 19. Sout Al Omam: case opened after a patient died with a drug not in his treatment plan; prosecution charges also included stealing drugs and tampering with documents; motive per investigation: revenge on a doctor who rejected her feelings; she denied. https://soutalomam.net/?p=176797
 20. Emarat Al Youm: Abu Heif is a former MP; she worked in the neurosurgery ICU of المستشفى الميري الجامعي, Alexandria; unmarried, on a pension. https://www.emaratalyoum.com/life/four-sides/XRJVTL5YOVCXRPU7CVSVUAWBOI/
 
+21. Akhbar El Yom (27 Nov 2026): drug not prescribed to the patient nor dispensed by the hospital; المستشار شيرين فهمي: she confessed in the investigation to putting Flaxedil into treatment ampoules, motive revenge on a doctor treating those patients; she later claimed she was a victim of a famous doctor's son experimenting with the drug. https://m.akhbarelyom.com/news/NewDetails/4914644/1/
+22. Emarat Al Youm (lawyer's account): the morgue official noticed repeated deaths with the same pattern and reported to the hospital administration; released after 7 years for good conduct. (link 20)
+
 ## [VERIFY]
+- Mahmoud's info (not found online yet): lawyer said series ~80% true; wanted another actor for his role; creators contacted him ~2 years ago. Not in script until sourced.
 - (none)
