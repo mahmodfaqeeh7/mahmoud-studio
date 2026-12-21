@@ -19,5 +19,7 @@
 16. Innocence Project (2010): youth, mental health issues and aggressive tactics contribute to false confessions; ~25% of DNA-overturned convictions involved false confessions. https://innocenceproject.org/?p=51000
 17. Law360 (2019): research suggests >70% of false-confession cases involved interrogations longer than six hours. https://law360.com/articles/1124914
 
+18. Compilation clip (Gazettes, ~30 s, «عنبر الموت.. هل شخصية المحامي حقيقية؟ علي قاسم vs عامر أبوهيف»), sent by Mahmoud Dec 21: the series lawyer (Ali Kassem) in court and the real lawyer Amer Abu Heif in an archive TV interview sitting beside Aida both make the «can't drive on this drug → can't accept a confession» argument (confirmed by Mahmoud; the clip shows the real interview with Aida in a red headscarf — useful archive reference). File kept out of git.
+
 ## [VERIFY]
-- The «can't drive on this drug» argument (c3-6/c3-7): from Mahmoud (series and/or real defence). Need a source for the real lawyer; otherwise attribute to the series on screen.
+- (none)
