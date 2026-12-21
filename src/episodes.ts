@@ -18,6 +18,9 @@ import ep004Shorts from '../episodes/episode-004-quantum-lock/shorts.json';
 import ep005 from '../episodes/episode-005-the-hole/manifest.json';
 import ep005Music from '../episodes/episode-005-the-hole/music.json';
 import ep005Shorts from '../episodes/episode-005-the-hole/shorts.json';
+import ep006 from '../episodes/episode-006-death-ward/manifest.json';
+import ep006Music from '../episodes/episode-006-death-ward/music.json';
+import ep006Shorts from '../episodes/episode-006-death-ward/shorts.json';
 // </episodes-imports>
 
 export type EpisodeEntry = {id: string; comp: string; manifest: Manifest; music: MusicPlan; shorts?: ShortsFile};
@@ -29,6 +32,7 @@ export const EPISODES: EpisodeEntry[] = [
   {id: 'episode-003-attention', comp: 'E003', manifest: ep003 as unknown as Manifest, music: ep003Music as MusicPlan, shorts: ep003Shorts as ShortsFile},
   {id: 'episode-004-quantum-lock', comp: 'E004', manifest: ep004 as unknown as Manifest, music: ep004Music as MusicPlan, shorts: ep004Shorts as ShortsFile},
   {id: 'episode-005-the-hole', comp: 'E005', manifest: ep005 as unknown as Manifest, music: ep005Music as MusicPlan, shorts: ep005Shorts as ShortsFile},
+  {id: 'episode-006-death-ward', comp: 'E006', manifest: ep006 as unknown as Manifest, music: ep006Music as MusicPlan, shorts: ep006Shorts as ShortsFile},
   // </episodes-list>
 ];
 

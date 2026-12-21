@@ -1,0 +1,2786 @@
+{
+  "id": "episode-006-death-ward",
+  "title": "عنبر الموت | القانون مش عدالة",
+  "status": "storyboard",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "introAfter": "B11",
+  "music": null,
+  "script": "script/script.md",
+  "videoPriority": [],
+  "scenes": [
+    {
+      "id": "B01",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-1",
+          "text": "الحادي عشر من آذار، سنة ألف وتسعمية تمانية وتسعين. محكمة جنايات الإسكندرية."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "Headline",
+        "props": {
+          "date": "11 آذار 1998",
+          "headline": "محكمة جنايات الإسكندرية",
+          "kicker": "الإسكندرية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B02",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-2",
+          "text": "قدّام القاضي ممرضة عمرها خمسة وعشرين سنة. اسمها عايدة نور الدين."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "real_aida_closeup",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/real_aida_closeup.jpg",
+          "w": 700,
+          "credit": "Dream TV (2018)",
+          "title": "عايدة نور الدين",
+          "sub": "25 سنة وقتها"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B03",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-3",
+          "text": "التهمة: قتل مريض بالعناية المركزة… ومحاولة قتل تسعة وعشرين مريض كمان."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "قرار الاتهام",
+          "lines": [
+            "قتل مريض بالعناية المركزة",
+            "محاولة قتل 29 مريض"
+          ],
+          "stamp": "متّهمة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B04",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-4",
+          "text": "وبالملف في دليل أقوى من أي شاهد. اعترافها هي."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "أقوى من أي شاهد… اعترافها هي",
+          "highlight": "اعترافها"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B05",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-5",
+          "text": "والحكم كان متوقّع: الإعدام."
+        }
+      ],
+      "estSeconds": 1.7,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "nadia_red_closeup_tears",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/nadia_red_closeup_tears.jpg",
+          "w": 1000,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "الإعدام",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B06",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-6",
+          "text": "بس بعد أربع شهور، محكمة أعلى لغت الحكم كله."
+        },
+        {
+          "id": "c0-7",
+          "text": "وبعد سبع سنين، عايدة طلعت من السجن، ومشيت برجليها."
+        }
+      ],
+      "estSeconds": 7.8,
+      "visual": {
+        "type": "remotion",
+        "component": "Timeline",
+        "props": {
+          "items": [
+            {
+              "year": "آذار 98",
+              "label": "إعدام"
+            },
+            {
+              "year": "تموز 98",
+              "label": "النقض"
+            },
+            {
+              "year": "تشرين 98",
+              "label": "10 سنين"
+            },
+            {
+              "year": "أول الألفين",
+              "label": "طلعت"
+            }
+          ],
+          "activeIndex": 3
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B07",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-8",
+          "text": "مش لأنه حدا أثبت إنها بريئة. بالعكس، المحكمة رجعت دانتها مرة تانية."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "بريئة؟",
+            "verdict": "ما حدا أثبت",
+            "ok": false
+          },
+          "right": {
+            "who": "مدانة",
+            "verdict": "محكمتين دانوها",
+            "ok": true
+          }
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B08",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-9",
+          "text": "طلعت عشان محامي شاطر، لقى ثغرة بالدليل اللي كان رح يعدمها."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "real_lawyer_aida_18",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/real_lawyer_aida_18.jpg",
+          "w": 1000,
+          "credit": "Dream TV (2018)",
+          "title": "محامي شاطر",
+          "sub": "لقى ثغرة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B09",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-10",
+          "text": "وهاي القصة رجعت ترند، بعد مسلسل اسمه «عنبر الموت»."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "poster_title",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/poster_title.jpg",
+          "w": 560,
+          "credit": "Death Ward · Shahid (2026)"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B10",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-11",
+          "text": "اليوم رح نحكي القصة الحقيقية، مش قصة المسلسل. ورح نطلع منها بجملة صعبة:"
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "المسلسل",
+            "verdict": "دراما",
+            "ok": null
+          },
+          "right": {
+            "who": "الحقيقة",
+            "verdict": "المحاكم والأوراق",
+            "ok": null
+          },
+          "question": "اليوم: الحقيقة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B11",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-12",
+          "text": "القانون مش عادل. القانون… هو القانون."
+        }
+      ],
+      "estSeconds": 2.6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "القانون مش عادل. القانون… هو القانون",
+          "highlight": "هو القانون"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B12",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-13",
+          "text": "أنا محمود. وهون بنفهم سوا القصص اللي بتغيّر عالمنا… ببساطة."
+        }
+      ],
+      "estSeconds": 4.3,
+      "visual": {
+        "type": "remotion",
+        "component": "Intro",
+        "props": {}
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B13",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-1",
+          "text": "خلينا نرجع شوي لورا. مستشفى الإسكندرية الجامعي، بنص التسعينات."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "Headline",
+        "props": {
+          "date": "1996",
+          "headline": "مستشفى الإسكندرية الجامعي",
+          "kicker": "جراحة المخ والأعصاب"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B14",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-2",
+          "text": "عايدة كانت ممرضة بقسم العناية المركزة. مكان المرضى فيه بين الحياة والموت، وكل دقيقة بتفرق."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "nadia_icu_window",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/nadia_icu_window.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "العناية المركزة",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B15",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-3",
+          "text": "حسب روايتها، اشتغلت هناك سبع سنين، وأخذت لقب «الممرضة المثالية»."
+        }
+      ],
+      "estSeconds": 4.3,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "nadia_ideal_nurse_award",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/nadia_ideal_nurse_award.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "الممرضة المثالية",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B16",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-4",
+          "text": "بس الدكتور اللي بلّغ عن القضية بيحكي إشي تاني. اللقب كان بالدور، كل سنة ممرضتين."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "اللقب كان بالدور… كل سنة ممرضتين",
+          "highlight": "بالدور",
+          "kicker": "د. عادل عيسى"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B17",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-5",
+          "text": "بس بالنص التاني من سنة ستة وتسعين، بلّش يصير إشي غريب بالقسم."
+        },
+        {
+          "id": "c1-6",
+          "text": "مرضى حالتهم مستقرة… فجأة بيوقف نفَسهم."
+        }
+      ],
+      "estSeconds": 7.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "فجأة… بيوقف نفَسهم",
+          "sub": "النص التاني من 1996"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B18",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-7",
+          "text": "مرة، واتنين، وتلاتة. والأطباء مش لاقيين تفسير."
+        },
+        {
+          "id": "c1-8",
+          "text": "مريض بيصحى من العملية، بياكل وبيشرب وبيحكي. وفجأة بيرتخي جسمه كله، وبيوقف نفَسه."
+        }
+      ],
+      "estSeconds": 8.7,
+      "visual": {
+        "type": "remotion",
+        "component": "Checklist",
+        "props": {
+          "title": "مريض صاحي بعد العملية",
+          "items": [
+            "بياكل وبيشرب وبيحكي",
+            "جسمه كله بيرتخي",
+            "نفَسه بيوقف"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B19",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-9",
+          "text": "وفي بنت عمرها اتناعش سنة نجت، وحكت شو صار معها بالتفصيل."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "FactCard",
+        "props": {
+          "name": "بنت عمرها 12 سنة",
+          "facts": [
+            "نجت",
+            "حكت كل إشي"
+          ],
+          "portrait": null
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B20",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-10",
+          "text": "ممرضة أعطتها إبرة. حسّت عضلات ضهرها بتسيب، وما قدرت تفتح عيونها، ولا تتنفس، ولا تنادي حدا."
+        }
+      ],
+      "estSeconds": 7.0,
+      "visual": {
+        "type": "remotion",
+        "component": "Checklist",
+        "props": {
+          "title": "شو حسّت",
+          "items": [
+            "ضهرها بيسيب",
+            "ما بتقدر تفتح عيونها",
+            "ولا تتنفس ولا تنادي"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B21",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-11",
+          "text": "بس كانت سامعة كل إشي. سامعة الممرضة نفسها بتصرّخ: الحقوني بالدكتور."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "كانت سامعة كل إشي",
+          "sub": "«الحقوني بالدكتور»"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B22",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-12",
+          "text": "البنت طلبت إنه هاي الممرضة ما تقرّب عليها. وبنفس الليلة… أخذت نفس الإبرة مرة تانية."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "وبنفس الليلة… نفس الإبرة مرة تانية",
+          "highlight": "مرة تانية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B23",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-13",
+          "text": "والدكتور عادل عيسى، رئيس وحدة بقسم جراحة المخ والأعصاب، قدّم بلاغ: في وفيات متكررة، ومالها تفسير طبي."
+        }
+      ],
+      "estSeconds": 7.4,
+      "visual": {
+        "type": "remotion",
+        "component": "FactCard",
+        "props": {
+          "name": "د. عادل عيسى",
+          "facts": [
+            "رئيس وحدة · جراحة المخ والأعصاب",
+            "قدّم البلاغ",
+            "الشاهد الأول"
+          ],
+          "portrait": null
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B24",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-14",
+          "text": "وبمراجعة علاج واحد من المرضى، طلعت مفاجأة. الدوا اللي مات فيه مش موصوفله، ولا المستشفى صرفه."
+        }
+      ],
+      "estSeconds": 7.0,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "ملف المريض",
+          "lines": [
+            "الدوا اللي مات فيه: مش موصوفله",
+            "المستشفى: ما صرفه"
+          ],
+          "stamp": "مين جابه؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B25",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-15",
+          "text": "والسؤال صار: مين جابه؟ والشك وقع على ممرضة وحدة. عايدة."
+        }
+      ],
+      "estSeconds": 4.3,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "nurse_drug_boxes",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/nurse_drug_boxes.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "الشك",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B26",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-16",
+          "text": "المريض اسمه عبد القادر، كان جاي من حادث سيارة، وصاحي ومنيح."
+        },
+        {
+          "id": "c1-17",
+          "text": "وحسب الدكتور عادل، كانت جثته الوحيدة اللي لسا ما اندفنت. فحلّلوها… ولقوا الدوا بدمّه."
+        }
+      ],
+      "estSeconds": 10.9,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "عبد القادر",
+          "lines": [
+            "جاي من حادث سيارة · صاحي ومنيح",
+            "الجثة الوحيدة اللي ما اندفنت",
+            "التحليل: الدوا بدمّه"
+          ],
+          "stamp": "دليل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B27",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-18",
+          "text": "التحقيق قال إنها حقنت المرضى بدوا بيرخّي العضلات. دوا بيستعملوه بالعمليات، وإذا انعطى غلط بيوقف التنفس."
+        }
+      ],
+      "estSeconds": 7.0,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "دوا بيرخّي العضلات… وبيوقف التنفس",
+          "highlight": "بيوقف التنفس",
+          "kicker": "التحقيق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B28",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-19",
+          "text": "وكمان اتّهموها إنها بتسرق هالأدوية من المستشفى."
+        }
+      ],
+      "estSeconds": 3.0,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "nurse_drug_boxes",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/nurse_drug_boxes.jpg",
+          "w": 1300,
+          "credit": "Death Ward · Shahid (2026)",
+          "rot": -2
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B29",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-20",
+          "text": "وبسنة سبعة وتسعين، صارت عايدة المتهمة الأولى بقضية هزّت الإسكندرية كلها."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "newspaper_ideal_nurse_accused",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/newspaper_ideal_nurse_accused.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "1997",
+          "sub": "الإسكندرية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B30",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-21",
+          "text": "والسؤال اللي لسا محيّر الكل: شو ممكن يخلّي ممرضة تأذي المرضى اللي بتعتني فيهم؟"
+        }
+      ],
+      "estSeconds": 6.1,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "شو ممكن يخلّي ممرضة… تأذي مرضاها؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B31",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-22",
+          "text": "والقصة هاي مش جديدة على الدراما. سنة ألفين، انعملت بمسلسل اسمه «أوبرا عايدة»."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "Timeline",
+        "props": {
+          "items": [
+            {
+              "year": "2000",
+              "label": "أوبرا عايدة"
+            },
+            {
+              "year": "2026",
+              "label": "عنبر الموت"
+            }
+          ],
+          "activeIndex": 1
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B32",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-23",
+          "text": "وهسا رجعت بمسلسل «عنبر الموت» على منصة شاهد، اتناعش حلقة، ومنة شلبي بدور ممرضة اسمها «نادية»."
+        }
+      ],
+      "estSeconds": 7.0,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "poster_clean",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/poster_clean.jpg",
+          "w": 560,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "عنبر الموت",
+          "sub": "شاهد · 12 حلقة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B33",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · الممرضة المثالية",
+      "lines": [
+        {
+          "id": "c1-24",
+          "text": "بس المسلسل دراما. واليوم بدنا نشوف شو اللي صار فعلًا بالمحاكم."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "المسلسل",
+            "verdict": "دراما",
+            "ok": null
+          },
+          "right": {
+            "who": "المحاكم",
+            "verdict": "اللي صار فعلًا",
+            "ok": null
+          }
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B34",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-1",
+          "text": "بالتحقيق، صار الإشي اللي قلب القضية. عايدة اعترفت."
+        }
+      ],
+      "estSeconds": 3.5,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "interrogation_table",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/interrogation_table.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "اعترفت",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B35",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-2",
+          "text": "وحسب المستشار اللي حكى عن ملف التحقيق، اعترفت إنها كانت تحط مرخّي العضلات جوّا أمبولات العلاج."
+        }
+      ],
+      "estSeconds": 7.0,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "أقوال التحقيق",
+          "lines": [
+            "مرخّي العضلات",
+            "جوّا أمبولات العلاج"
+          ],
+          "stamp": "اعتراف"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B36",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-3",
+          "text": "وعن عبد القادر قالت جملة بتخوّف: حسّيت إشي جوّاتي بيقلّي روحي عليه. فرحت، وأعطيته الإبرة."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "«حسّيت إشي جوّاتي بيقلّي روحي عليه»",
+          "sub": "عن عبد القادر"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B37",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-4",
+          "text": "ووصفت ستة وعشرين حالة بأدق التفاصيل. وخمس حالات قالت إنها مش متذكّراهم."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "26 حالة",
+            "verdict": "بأدق التفاصيل",
+            "ok": null
+          },
+          "right": {
+            "who": "5 حالات",
+            "verdict": "«مش متذكّراهم»",
+            "ok": null
+          }
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B38",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-5",
+          "text": "والرأي العام حكم عليها قبل المحكمة."
+        }
+      ],
+      "estSeconds": 2.6,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "nurses_reading_paper",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/nurses_reading_paper.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "الرأي العام",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B39",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-6",
+          "text": "وحسب التحقيقات وقتها، الدافع كان انتقام. من دكتور بالمستشفى، رفض يبادلها مشاعرها."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "nadia_and_doctor_she_loved",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/nadia_and_doctor_she_loved.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "الدافع؟",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B40",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-7",
+          "text": "وزميلاتها شهدوا إنه لما الدكتور كان يفوت على العناية، كانت تقول: حبيبي إجا."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "«حبيبي إجا»",
+          "sub": "شهادة زميلاتها"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B41",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-8",
+          "text": "وهي لليوم بتنكر هالحكي كله."
+        }
+      ],
+      "estSeconds": 2.2,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "real_aida_closeup",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/real_aida_closeup.jpg",
+          "w": 700,
+          "credit": "Dream TV (2018)",
+          "title": "بتنكر"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B42",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-9",
+          "text": "بالمحكمة، الاعتراف كان أقوى دليل. وبالحادي عشر من آذار، انحكمت بالإعدام."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "Headline",
+        "props": {
+          "date": "11 آذار 1998",
+          "headline": "الإعدام للممرضة",
+          "kicker": "محكمة جنايات الإسكندرية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B43",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-10",
+          "text": "ونقلوها على زنزانة الإعدام، بالبدلة الحمرا."
+        }
+      ],
+      "estSeconds": 2.6,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "nadia_red_behind_bars",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/nadia_red_behind_bars.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "البدلة الحمرا",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B44",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-11",
+          "text": "والقضية طلعت برا مصر. منظمة العفو الدولية أصدرت نداء عاجل تطالب بوقف الإعدام."
+        },
+        {
+          "id": "c2-12",
+          "text": "وحسب المنظمة، عايدة كانت وحدة من تلات نسوان بس انحكموا بالإعدام بمصر من أول السنة لحد هداك اليوم."
+        }
+      ],
+      "estSeconds": 13.5,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "منظمة العفو الدولية · نداء عاجل",
+          "lines": [
+            "عايدة نور الدين · ممرضة · 25 سنة",
+            "3 نسوان بس انحكموا بالإعدام من أول السنة"
+          ],
+          "stamp": "عاجل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B45",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-13",
+          "text": "القصة كان مفروض تخلص هون. متهمة، واعترفت، وأخذت حكمها."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "Checklist",
+        "props": {
+          "title": "القصة خلصت؟",
+          "items": [
+            "متّهمة",
+            "اعترفت",
+            "أخذت حكمها"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B46",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · الاعتراف",
+      "lines": [
+        {
+          "id": "c2-14",
+          "text": "بس كان في رجل واحد مش مقتنع."
+        }
+      ],
+      "estSeconds": 3.0,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "lawyer_papers_archive",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/lawyer_papers_archive.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "بس…",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B47",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-1",
+          "text": "اسمه آمر أبو هيف. مسك القضية بعد حكم الإعدام، لأنه مقتنع إنها بريئة."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "real_lawyer_aida_14",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/real_lawyer_aida_14.jpg",
+          "w": 980,
+          "credit": "Dream TV (2018)",
+          "title": "آمر أبو هيف",
+          "sub": "عضو مجلس شعب سابق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B48",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-2",
+          "text": "وما راح يدوّر على شاهد جديد. راح على أقوى دليل ضدها: الاعتراف نفسه."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "lawyer_papers_archive_2",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/lawyer_papers_archive_2.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "الاعتراف نفسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B49",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-3",
+          "text": "وهون لازم تفهم إشي مهم. محكمة النقض ما بتعيد التحقيق بالجريمة."
+        },
+        {
+          "id": "c3-4",
+          "text": "ما بتسأل مين قتل. بتسأل سؤال واحد: المحاكمة مشيت حسب القانون ولا لأ؟"
+        }
+      ],
+      "estSeconds": 10.4,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "محكمة الجنايات",
+            "verdict": "مين قتل؟",
+            "ok": null
+          },
+          "right": {
+            "who": "محكمة النقض",
+            "verdict": "المحاكمة مشيت صح؟",
+            "ok": null
+          }
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B50",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-5",
+          "text": "يعني المحامي ما كان لازم يثبت إنها بريئة. كان لازم يثبت إنه في غلط بالطريق."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "ما بدّه يثبت إنها بريئة… بدّه يثبت غلط بالطريق",
+          "highlight": "غلط بالطريق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B51",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-6",
+          "text": "السؤال اللي سأله بسيط: عايدة بأي حالة كانت لما اعترفت؟"
+        }
+      ],
+      "estSeconds": 4.3,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "بأي حالة كانت لما اعترفت؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B52",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-7",
+          "text": "والجواب: كانت ماخدة أدوية. دوا بيهدّي الأعصاب، بيخلّي الواحد يرتاح ويحكي."
+        },
+        {
+          "id": "c3-8",
+          "text": "بس نفس الدوا مخدّر. بيأثر على الوعي والتركيز."
+        }
+      ],
+      "estSeconds": 8.3,
+      "visual": {
+        "type": "remotion",
+        "component": "Checklist",
+        "props": {
+          "title": "الدوا اللي كانت ماخدته",
+          "items": [
+            "بيهدّي الأعصاب",
+            "بس مخدّر",
+            "بيأثر على الوعي"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B53",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-9",
+          "text": "وهون جملته اللي ضل يكرّرها، بالمحكمة وبالمقابلات: هاد الدوا ممنوع تسوق سيارة وإنت ماخده."
+        },
+        {
+          "id": "c3-10",
+          "text": "طيب، إذا ممنوع تسوق فيه… كيف بنقبل منك اعتراف بجريمة قتل؟"
+        }
+      ],
+      "estSeconds": 10.9,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "تسوق سيارة؟",
+            "verdict": "ممنوع",
+            "ok": false
+          },
+          "right": {
+            "who": "تعترف بجريمة قتل؟",
+            "verdict": "…؟",
+            "ok": null
+          },
+          "question": "نفس الدوا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B54",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [],
+      "estSeconds": 17.1,
+      "visual": {
+        "type": "remotion",
+        "component": "FilmClip",
+        "film": "real_interview_lawyer",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/real_interview_lawyer.mp4",
+          "clipMs": 16546,
+          "audio": true,
+          "aspect": 1.7777777777777777,
+          "zoom": 1.0,
+          "w": 1150,
+          "credit": "Dream TV (2018)",
+          "title": "آمر أبو هيف",
+          "sub": "المحامي الحقيقي · 2018"
+        }
+      },
+      "transition": "fade",
+      "history": [],
+      "archive": "A1"
+    },
+    {
+      "id": "B55",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-11",
+          "text": "وعايدة نفسها حكت بعدين إنها اعترفت وهي مش واعية، وإنها انضربت وانجبرت."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "real_lawyer_aida_22",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/real_lawyer_aida_22.jpg",
+          "w": 980,
+          "credit": "Dream TV (2018)",
+          "title": "«مش واعية»"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B56",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-12",
+          "text": "وكمان، حسب المحامي، زملاء من القسم غيّروا شهاداتهم، وصاروا متعاطفين معها."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "lawyer_visits_prison",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/lawyer_visits_prison.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "شهادات اتغيّرت",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B57",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-13",
+          "text": "بس الأطباء ردّوا. الدوا كان مكتوب بملفها، والطبيبة النفسية حكت إنه ما بيأثر على وعيها."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "رد الأطباء",
+          "lines": [
+            "الدوا مكتوب بملفها",
+            "الطبيبة النفسية: ما بيأثر على الوعي"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B58",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-14",
+          "text": "والدكتور عادل سأل سؤال صعب: وحدة مش واعية، كيف بتتذكّر ستة وعشرين حالة بالتفصيل… وبتنسى خمسة بس؟"
+        }
+      ],
+      "estSeconds": 7.4,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "26 حالة",
+            "verdict": "بتتذكّرهم",
+            "ok": null
+          },
+          "right": {
+            "who": "5 حالات",
+            "verdict": "بتنساهم",
+            "ok": null
+          },
+          "question": "مش واعية؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B59",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-15",
+          "text": "بالتاسع من تموز، محكمة النقض لغت حكم الإعدام."
+        },
+        {
+          "id": "c3-16",
+          "text": "المحكمة قبلت إنها كانت تحت تأثير الأدوية وقت اعترفت. ولقت كمان أخطاء بإجراءات المحاكمة الأولى."
+        }
+      ],
+      "estSeconds": 10.0,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "محكمة النقض · 9 تموز 1998",
+          "lines": [
+            "الاعتراف: تحت تأثير الأدوية",
+            "أخطاء بإجراءات المحاكمة",
+            "الحكم: إلغاء الإعدام"
+          ],
+          "stamp": "نقض"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B60",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-17",
+          "text": "يعني أقوى دليل بالقضية… صار ورقة ما بتسوى إشي."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "أقوى دليل… ورقة ما بتسوى إشي"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B61",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · المحامي",
+      "lines": [
+        {
+          "id": "c3-18",
+          "text": "إذا فهمت لهون كيف دليل واحد قلب حكم إعدام، اشترك بالقناة. لأنه الجاي أصعب بكتير."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "Character",
+        "props": {
+          "pose": "friendly-waving-anime-avatar",
+          "caption": "اشترك بالقناة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B62",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-1",
+          "text": "القضية رجعت على دائرة جنائية تانية، والملف انعرض من أول وجديد."
+        },
+        {
+          "id": "c4-2",
+          "text": "وبتشرين التاني، نفس السنة، طلع الحكم الجديد."
+        }
+      ],
+      "estSeconds": 7.8,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "court_nadia_officer_lawyer",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/court_nadia_officer_lawyer.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "محاكمة جديدة",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B63",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-3",
+          "text": "وحسب الدكتور عادل، المحاكمة الأولى طوّلت شهر جلسات. التانية؟ خمس دقايق."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "المحاكمة الأولى",
+            "verdict": "شهر جلسات",
+            "ok": null
+          },
+          "right": {
+            "who": "التانية",
+            "verdict": "5 دقايق",
+            "ok": null
+          },
+          "question": "حسب د. عادل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B64",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-4",
+          "text": "التهمة ما عادت قتل. صارت «إعطاء مادة ضارة أفضت إلى الموت»، بدون نية قتل."
+        }
+      ],
+      "estSeconds": 6.1,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "الحكم الجديد",
+          "lines": [
+            "مش قتل",
+            "«إعطاء مادة ضارة أفضت إلى الموت»",
+            "بدون نية قتل"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B65",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-5",
+          "text": "والحكم: عشر سنين سجن، بدل الإعدام."
+        },
+        {
+          "id": "c4-6",
+          "text": "عايدة قضت منهم سبع سنين، وطلعت بأول الألفينات."
+        }
+      ],
+      "estSeconds": 6.1,
+      "visual": {
+        "type": "remotion",
+        "component": "Timeline",
+        "props": {
+          "items": [
+            {
+              "year": "آذار 98",
+              "label": "إعدام"
+            },
+            {
+              "year": "تموز 98",
+              "label": "النقض"
+            },
+            {
+              "year": "تشرين 98",
+              "label": "10 سنين"
+            },
+            {
+              "year": "أول الألفين",
+              "label": "طلعت"
+            }
+          ],
+          "activeIndex": 2
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B66",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-7",
+          "text": "وسنة ألفين وتمنطعش، ظهرت بمقابلة تلفزيونية وحيدة مع وائل الإبراشي، وحكت إنها بريئة."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "real_lawyer_aida_14",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/real_lawyer_aida_14.jpg",
+          "w": 1000,
+          "credit": "Dream TV (2018)",
+          "title": "أول مقابلة",
+          "sub": "وائل الإبراشي · 2018"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B67",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-8",
+          "text": "المذيع سألها: حاسّة بالندم؟ ردّت: لا طبعًا."
+        }
+      ],
+      "estSeconds": 3.0,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "حاسّة بالندم؟",
+          "sub": "«لا طبعًا»"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B68",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-9",
+          "text": "حكت إنها بتخاف من القطط… فكيف ممكن تقتل إنسان؟"
+        },
+        {
+          "id": "c4-10",
+          "text": "وحكت إنه الوفيات ضلّت تصير بشفتات غيرها، وحتى بعد ما دخلت السجن."
+        }
+      ],
+      "estSeconds": 9.1,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "real_aida_closeup",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/real_aida_closeup.jpg",
+          "w": 700,
+          "credit": "Dream TV (2018)",
+          "title": "«أنا بريئة»"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B69",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-11",
+          "text": "وجملة وحدة منها بتلخّص كل الحلقة: لولا ربنا والأستاذ آمر… كان زمان اتعدمت."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "«لولا ربنا والأستاذ آمر… كان زمان اتعدمت»",
+          "highlight": "الأستاذ آمر",
+          "kicker": "عايدة · 2018"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B70",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-12",
+          "text": "وبنفس الحلقة كان قاعد د. حسام الدين يسري. إمه دخلت عملية بسيطة، وصحيت منها، وبعدين دخلت بغيبوبة وماتت."
+        }
+      ],
+      "estSeconds": 7.8,
+      "visual": {
+        "type": "remotion",
+        "component": "FactCard",
+        "props": {
+          "name": "د. حسام الدين يسري",
+          "facts": [
+            "إمه ماتت بالمستشفى",
+            "عملية بسيطة",
+            "غيبوبة… وماتت"
+          ],
+          "portrait": null
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B71",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-13",
+          "text": "وبالاعتراف، عايدة ذكرت إمه بالاسم. وهو حكاها بوجه الكل: هاي مجرمة، باعترافها وبشهادة الشهود."
+        }
+      ],
+      "estSeconds": 6.1,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "«هاي مجرمة… باعترافها وبشهادة الشهود»",
+          "highlight": "مجرمة",
+          "kicker": "د. حسام · 2018"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B72",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-14",
+          "text": "وهاد كله كلامها هي. بس خلينا نتذكّر: ولا محكمة قالت عنها بريئة. محكمتين دانوها، والفرق كان بالعقوبة بس."
+        }
+      ],
+      "estSeconds": 7.8,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "المحكمة الأولى",
+            "verdict": "مدانة · إعدام",
+            "ok": true
+          },
+          "right": {
+            "who": "المحكمة التانية",
+            "verdict": "مدانة · 10 سنين",
+            "ok": true
+          },
+          "question": "ولا محكمة قالت بريئة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B73",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-15",
+          "text": "واليوم، حسب محاميها، عايشة بالإسكندرية بعيد عن الأضواء، وعمرها حوالي خمسين سنة."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "عايشة بالإسكندرية… بعيد عن الأضواء",
+          "sub": "اليوم · حوالي 50 سنة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B74",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · الحكم الجديد",
+      "lines": [
+        {
+          "id": "c4-16",
+          "text": "والمسلسل ورّى إنه أبوها تبرّى منها. بس محاميها بيحكي العكس: أهلها وقفوا معها."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "المسلسل",
+            "verdict": "أبوها تبرّى منها",
+            "ok": null
+          },
+          "right": {
+            "who": "المحامي",
+            "verdict": "أهلها وقفوا معها",
+            "ok": null
+          }
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B75",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-1",
+          "text": "هسا خلينا نرجع للجملة اللي بلّشنا فيها. القانون مش عادل… القانون هو القانون."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "القانون مش عادل… القانون هو القانون",
+          "highlight": "هو القانون"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B76",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-2",
+          "text": "فكّر فيها من عيون أهل المرضى. في عيلة خسرت إنسان بالعناية المركزة، وعيل كتير عاشت الرعب."
+        }
+      ],
+      "estSeconds": 7.0,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "dr_husam_and_hospital_manager",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/dr_husam_and_hospital_manager.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "أهل الضحايا",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B77",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-3",
+          "text": "بالنسبة إلهم، المتهمة طلعت عشان محامي عرف يلعبها صح."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "lawyer_court_finger",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/lawyer_court_finger.jpg",
+          "w": 980,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "شطارة محامي",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B78",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-4",
+          "text": "وبنفس الوقت، كان في ناس برا المحكمة رافعين يافطات بتقول عنها «سيدة المظلومات»."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "«سيدة المظلومات»",
+          "sub": "يافطات برا المحكمة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B79",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-5",
+          "text": "وهون الوجع الحقيقي. المحكمة ما سألت: عايدة قتلت ولا لأ؟ سألت: الدليل سليم ولا لأ؟"
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "السؤال اللي ما انسأل",
+            "verdict": "قتلت ولا لأ؟",
+            "ok": null
+          },
+          "right": {
+            "who": "السؤال اللي انسأل",
+            "verdict": "الدليل سليم؟",
+            "ok": null
+          }
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B80",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-6",
+          "text": "والقانون، بكل مكان بالعالم، بيشتغل هيك. ما بيحكم بالحقيقة، بيحكم بالدليل."
+        },
+        {
+          "id": "c5-7",
+          "text": "فإذا المحامي أشطر، والدليل أضعف، النتيجة بتتغيّر… حتى لو الحقيقة نفسها ما تغيّرت."
+        }
+      ],
+      "estSeconds": 10.4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "القانون ما بيحكم بالحقيقة… بيحكم بالدليل",
+          "highlight": "بالدليل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B81",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-8",
+          "text": "وما رح أكذب عليكم. أول ما خلّصت المسلسل، كنت مع أهل الضحايا."
+        },
+        {
+          "id": "c5-9",
+          "text": "وأنا شخصيًا مقتنع إنها عملتها. واللي أنقذها من الإعدام مش براءتها، اللي أنقذها شطارة محامي."
+        }
+      ],
+      "estSeconds": 11.7,
+      "visual": {
+        "type": "remotion",
+        "component": "Character",
+        "props": {
+          "pose": "skeptical-mascot-points-with-notebook",
+          "caption": "رأيي"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B82",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-10",
+          "text": "والمحامي بيعرف شغله منيح. شغله مش يدوّر على الحقيقة… شغله يدافع، حتى عن اللي الكل شايفه مذنب."
+        }
+      ],
+      "estSeconds": 7.4,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "lawyer_court_desk",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/series/lawyer_court_desk.jpg",
+          "w": 620,
+          "credit": "Death Ward · Shahid (2026)",
+          "title": "شغله يدافع",
+          "sub": "من المسلسل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B83",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-11",
+          "text": "والمحامي عنده سؤال تالت، وهو نفس سؤال المسلسل: إذا ممرضة وحدة قدرت توصل لأدوية خطيرة لشهور، وين كانت الرقابة؟ وين المنظومة كلها؟"
+        }
+      ],
+      "estSeconds": 9.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "وين كانت الرقابة؟",
+          "sub": "وين المنظومة كلها؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B84",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [],
+      "estSeconds": 22.6,
+      "visual": {
+        "type": "remotion",
+        "component": "FilmClip",
+        "film": "real_interview_system",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/real_interview_system.mp4",
+          "clipMs": 22000,
+          "audio": true,
+          "aspect": 1.7777777777777777,
+          "zoom": 1.0,
+          "w": 1150,
+          "credit": "Dream TV (2018)",
+          "title": "آمر أبو هيف",
+          "sub": "«الإهمال الطبي الجسيم»"
+        }
+      },
+      "transition": "fade",
+      "history": [],
+      "archive": "A2"
+    },
+    {
+      "id": "B85",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-12",
+          "text": "وهون عنده نقطة. المشكلة ما كانت ممرضة وحدة بس. كانت مستشفى كامل ما انتبه."
+        }
+      ],
+      "estSeconds": 6.1,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "مش ممرضة وحدة… مستشفى كامل ما انتبه",
+          "highlight": "مستشفى كامل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B86",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-13",
+          "text": "بس خلينا نكون منصفين، ونشوف الصورة من الطرف التاني."
+        },
+        {
+          "id": "c5-14",
+          "text": "أي محكمة بالدنيا ممكن تغلط بطريقتين."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "أي محكمة ممكن تغلط بطريقتين"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B87",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-15",
+          "text": "الغلطة الأولى: مذنب بيطلع. هاي بتوجع، بس الحياة بتكمّل."
+        },
+        {
+          "id": "c5-16",
+          "text": "الغلطة التانية: بريء بيتعدم. وهاي ما في إشي بيرجّعها."
+        }
+      ],
+      "estSeconds": 7.8,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "مذنب بيطلع",
+            "verdict": "بتوجع… والحياة بتكمّل",
+            "ok": null
+          },
+          "right": {
+            "who": "بريء بيتعدم",
+            "verdict": "ما في إشي بيرجّعها",
+            "ok": false
+          }
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B88",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-17",
+          "text": "قبل أكتر من مِيتين وخمسين سنة، عالم قانون إنجليزي اسمه ويليام بلاكستون كتب جملة صارت قاعدة:"
+        },
+        {
+          "id": "c5-18",
+          "text": "أحسن يفلت عشرة مذنبين، ولا يتظلم بريء واحد."
+        }
+      ],
+      "estSeconds": 10.4,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "ويليام بلاكستون · ستينات القرن 18",
+          "lines": [
+            "أحسن يفلت عشرة مذنبين",
+            "ولا يتظلم بريء واحد"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B89",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-19",
+          "text": "وبنجامين فرانكلين، واحد من مؤسسي أمريكا، رفع الرقم لمية مذنب مقابل بريء واحد."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "StatCounter",
+        "props": {
+          "value": 100,
+          "label": "مذنب مقابل بريء واحد · فرانكلين",
+          "suffix": "",
+          "prefix": ""
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B90",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-20",
+          "text": "يعني القانون اختار عن قصد إنه يكون قاسي على الضحايا أحيانًا، عشان ما يعدم بريء."
+        },
+        {
+          "id": "c5-21",
+          "text": "واعتراف انأخذ من إنسانة مخدّرة؟ هاد بالضبط اللي لازم القانون يرفضه، حتى لو الكل مقتنع إنها مذنبة."
+        }
+      ],
+      "estSeconds": 13.9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "اعتراف من إنسانة مخدّرة؟ القانون لازم يرفضه",
+          "highlight": "يرفضه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B91",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · القانون مش عادل",
+      "lines": [
+        {
+          "id": "c5-22",
+          "text": "فمين كان صح؟ أهل الضحايا اللي حاسّين إنهم انظلموا؟ ولا المحكمة اللي رفضت تعدم على اعتراف مش سليم؟"
+        },
+        {
+          "id": "c5-23",
+          "text": "والجواب الصعب… الاتنين."
+        }
+      ],
+      "estSeconds": 9.1,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "أهل الضحايا",
+            "verdict": "انظلموا",
+            "ok": true
+          },
+          "right": {
+            "who": "المحكمة",
+            "verdict": "رفضت تعدم على اعتراف مش سليم",
+            "ok": true
+          },
+          "question": "مين كان صح؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B92",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · شو إلنا بهالقصة؟",
+      "lines": [
+        {
+          "id": "c6-1",
+          "text": "طيب، شو بنتعلّم إحنا من كل هاد؟"
+        }
+      ],
+      "estSeconds": 3.0,
+      "visual": {
+        "type": "remotion",
+        "component": "Character",
+        "props": {
+          "pose": "thoughtful-anime-avatar-in-black-hoodie",
+          "caption": "شو بنتعلّم؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B93",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · شو إلنا بهالقصة؟",
+      "lines": [
+        {
+          "id": "c6-2",
+          "text": "أول إشي: الاعتراف مش دايمًا حقيقة. الخوف والضغط والتعب ممكن يخلّوا إنسان يعترف بإشي ما عمله."
+        }
+      ],
+      "estSeconds": 7.0,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "الاعتراف مش دايمًا حقيقة",
+          "highlight": "مش دايمًا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B94",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · شو إلنا بهالقصة؟",
+      "lines": [
+        {
+          "id": "c6-3",
+          "text": "بأمريكا مثلًا، تقريبًا واحد من كل أربع ناس طلعوا براءة بفحص الـ DNA… كانوا معترفين بجرائم ما عملوها."
+        }
+      ],
+      "estSeconds": 7.8,
+      "visual": {
+        "type": "remotion",
+        "component": "StatCounter",
+        "props": {
+          "value": 25,
+          "label": "من اللي طلعوا براءة بالـ DNA… كانوا معترفين",
+          "suffix": "%",
+          "prefix": ""
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B95",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · شو إلنا بهالقصة؟",
+      "lines": [
+        {
+          "id": "c6-4",
+          "text": "وحسب مشروع البراءة، أكتر ناس بيعترفوا غلط هم الصغار بالعمر، واللي عندهم مشاكل نفسية، واللي بيتعرضوا لتحقيق قاسي."
+        }
+      ],
+      "estSeconds": 7.8,
+      "visual": {
+        "type": "remotion",
+        "component": "Checklist",
+        "props": {
+          "title": "مين بيعترف غلط أكتر؟",
+          "items": [
+            "الصغار بالعمر",
+            "اللي عندهم مشاكل نفسية",
+            "اللي بيتعرضوا لتحقيق قاسي"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B96",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · شو إلنا بهالقصة؟",
+      "lines": [
+        {
+          "id": "c6-5",
+          "text": "وفي أبحاث بتقول إنه أكتر من سبعين بالمية من الاعترافات الكاذبة صارت بعد تحقيق طوّل أكتر من ست ساعات."
+        }
+      ],
+      "estSeconds": 8.3,
+      "visual": {
+        "type": "remotion",
+        "component": "StatCounter",
+        "props": {
+          "value": 70,
+          "label": "من الاعترافات الكاذبة: تحقيق فوق 6 ساعات",
+          "suffix": "%",
+          "prefix": ""
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B97",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · شو إلنا بهالقصة؟",
+      "lines": [
+        {
+          "id": "c6-6",
+          "text": "تاني إشي: لما تسمع «المحكمة حكمت»، تذكّر إنها حكمت على الدليل اللي قدّامها. مش على كل الحقيقة."
+        }
+      ],
+      "estSeconds": 7.4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "المحكمة حكمت على الدليل… مش على كل الحقيقة",
+          "highlight": "الدليل"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B98",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · شو إلنا بهالقصة؟",
+      "lines": [
+        {
+          "id": "c6-7",
+          "text": "وتالت إشي: لا تحكم على إنسان من ترند. الناس كلها أصدرت حكمها على عايدة قبل القاضي."
+        },
+        {
+          "id": "c6-8",
+          "text": "وبعد تقريبًا تلاتين سنة، عايدة لسا بتقول إنها بريئة… والمحكمة لسا بتقول العكس."
+        }
+      ],
+      "estSeconds": 12.6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "لا تحكم على إنسان من ترند",
+          "highlight": "ترند"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B99",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · شو إلنا بهالقصة؟",
+      "lines": [
+        {
+          "id": "c6-9",
+          "text": "بآذار سنة تمانية وتسعين، ممرضة عمرها خمسة وعشرين سنة سمعت كلمة «إعدام»."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "VoxScene",
+        "film": "real_aida_closeup",
+        "props": {
+          "src": "episodes/episode-006-death-ward/film/real_aida_closeup.jpg",
+          "w": 700,
+          "credit": "Dream TV (2018)",
+          "title": "آذار 1998"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B100",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · شو إلنا بهالقصة؟",
+      "lines": [
+        {
+          "id": "c6-10",
+          "text": "واليوم، الحقيقة الأكيدة بقصتها… إنها طلعت من حكم الإعدام، بسبب دوا."
+        },
+        {
+          "id": "c6-11",
+          "text": "والقانون أصلًا ما وعدنا بالعدالة. وعدنا بالقانون."
+        }
+      ],
+      "estSeconds": 7.8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "القانون ما وعدنا بالعدالة… وعدنا بالقانون",
+          "highlight": "بالقانون"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B101",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · شو إلنا بهالقصة؟",
+      "lines": [
+        {
+          "id": "c6-12",
+          "text": "وإنت؟ لو كنت القاضي… كنت رح تقبل اعتراف عايدة؟ اكتبلي بالتعليقات."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "Character",
+        "props": {
+          "pose": "expressive-cartoon-avatar-explaining-with-open-hands",
+          "caption": "لو كنت القاضي؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B102",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · شو إلنا بهالقصة؟",
+      "lines": [
+        {
+          "id": "c6-13",
+          "text": "وإذا بدك تفهم القصص اللي ورا الترند، اشترك بالقناة."
+        },
+        {
+          "id": "c6-14",
+          "text": "Peace."
+        }
+      ],
+      "estSeconds": 4.3,
+      "visual": {
+        "type": "remotion",
+        "component": "Character",
+        "props": {
+          "pose": "friendly-waving-anime-avatar",
+          "caption": "اشترك بالقناة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    }
+  ],
+  "shorts": []
+}

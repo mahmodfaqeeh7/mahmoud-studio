@@ -1,5 +1,5 @@
 {
-  "current": "episode-004-quantum-lock",
+  "current": "episode-006-death-ward",
   "episodes": [
     {
       "id": "episode-001-theranos",
@@ -51,6 +51,12 @@
       "comp": "E005",
       "out": "out/episode-005.mp4",
       "title": "الحفرة | The Platform"
+    },
+    {
+      "id": "episode-006-death-ward",
+      "comp": "E006",
+      "out": "out/episode-006.mp4",
+      "title": "عنبر الموت | القانون مش عدالة"
     }
   ]
 }
