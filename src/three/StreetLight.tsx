@@ -55,7 +55,7 @@ function noise(cells: number, seed: number) {
   }
   return o;
 }
-const makeMaps = () => {
+export const makeMaps = () => {
   // concrete block wall
   const grit = noise(128, 5), stain = noise(6, 9), h = new Float32Array(S * S), col = new Uint8ClampedArray(S * S * 4);
   const r = rng(21), shade = Array.from({length: 200}, () => r());
@@ -76,9 +76,16 @@ const makeMaps = () => {
     ah[i] = (ag[i] * 0.65 + a2[i] * 0.35) * (1 - wet * 0.96);
     const v = (34 + ag[i] * 34) * (1 - wet * 0.45);
     ac[i * 4] = v; ac[i * 4 + 1] = v; ac[i * 4 + 2] = v * 1.06; ac[i * 4 + 3] = 255;
-    const ro = 225 - wet * 205; ar[i * 4] = ar[i * 4 + 1] = ar[i * 4 + 2] = ro; ar[i * 4 + 3] = 255;
+    const ro = 225 - wet * 178; ar[i * 4] = ar[i * 4 + 1] = ar[i * 4 + 2] = ro; ar[i * 4 + 3] = 255;
+  }
+  // stained stucco + worn road paint (used by StreetHero)
+  const n1 = noise(24, 61), n2 = noise(4, 63), n3 = noise(90, 65), sc = new Uint8ClampedArray(S * S * 4), sh = new Float32Array(S * S), wr = new Uint8ClampedArray(S * S * 4);
+  for (let i = 0; i < S * S; i++) {
+    const v = 255 * (0.62 + 0.22 * n2[i] + 0.12 * n1[i] + 0.08 * n3[i]); sc[i * 4] = v; sc[i * 4 + 1] = v * 0.98; sc[i * 4 + 2] = v * 0.95; sc[i * 4 + 3] = 255; sh[i] = n1[i] * 0.5 + n3[i] * 0.5;
+    const q = 255 * Math.min(1, Math.max(0.05, (n1[i] * 0.72 + n3[i] * 0.28 - 0.2) * 3)); wr[i * 4] = wr[i * 4 + 1] = wr[i * 4 + 2] = q; wr[i * 4 + 3] = 255;
   }
   return {
+    stucco: tex(sc, [2, 2], true), stuccoN: normalFrom(sh, 1.6, [3, 3]), wear: tex(wr, [1, 1]),
     wallCol: tex(col, [5, 5], true), wallN: normalFrom(h, 2.6, [5, 5]),
     roadCol: tex(ac, [3, 9], true), roadN: normalFrom(ah, 2.2, [3, 9]), roadR: tex(ar, [3, 9]),
   };
@@ -96,7 +103,7 @@ const beamMat = (color: string) => new THREE.ShaderMaterial({
     void main(){ float edge=pow(clamp(abs(dot(normalize(vN),normalize(vV))),0.001,1.),2.2); float fall=pow(clamp(vUv.y,0.001,1.),1.7);
       gl_FragColor=vec4(c*edge*fall*(.7+.3*n(vW))*k,1.); }`,
 });
-const Beam: React.FC<{pos: V3; rot?: V3; r0: number; r1: number; len: number; color: string; k: number}> = ({pos, rot = [0, 0, 0], r0, r1, len, color, k}) => {
+export const Beam: React.FC<{pos: V3; rot?: V3; r0: number; r1: number; len: number; color: string; k: number}> = ({pos, rot = [0, 0, 0], r0, r1, len, color, k}) => {
   const f = useCurrentFrame();
   const mat = useMemo(() => beamMat(color), [color]);
   mat.uniforms.k.value = k; mat.uniforms.t.value = f / 30;
@@ -193,7 +200,7 @@ const Car: React.FC<{x: number; z: number; color: string; look: Look; main?: boo
   </group>
 );
 
-const SpotTo: React.FC<{pos: V3; to: V3; color: string; intensity: number; angle: number; shadow: boolean; penumbra?: number}> = ({pos, to, color, intensity, angle, shadow, penumbra = 0.9}) => {
+export const SpotTo: React.FC<{pos: V3; to: V3; color: string; intensity: number; angle: number; shadow: boolean; penumbra?: number}> = ({pos, to, color, intensity, angle, shadow, penumbra = 0.9}) => {
   const target = useMemo(() => new THREE.Object3D(), []);
   return (
     <>
@@ -285,7 +292,7 @@ const Rain: React.FC = () => {
   return <lineSegments geometry={geo} frustumCulled={false}><lineBasicMaterial color="#b9c8e6" transparent opacity={0.2} depthWrite={false} /></lineSegments>;
 };
 
-const Cam: React.FC<{pos: V3; look: V3; fov: number}> = ({pos, look, fov}) => {
+export const Cam: React.FC<{pos: V3; look: V3; fov: number}> = ({pos, look, fov}) => {
   const camera = useThree((s) => s.camera) as THREE.PerspectiveCamera;
   React.useLayoutEffect(() => {
     camera.fov = fov; camera.near = 0.1; camera.far = 70;

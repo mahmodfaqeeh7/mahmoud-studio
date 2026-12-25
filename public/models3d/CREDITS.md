@@ -1,0 +1,2 @@
+- `street_boy.glb`: built by `tools/blender/build_boy.py` from MakeHuman's base mesh, targets and system assets (clothes, hair, shoes, skin), makehumancommunity.org; assets released CC0. An invented child, not a likeness of anyone.
+- `sedan.glb`: our own generic model, `tools/blender/build_sedan.py`.
