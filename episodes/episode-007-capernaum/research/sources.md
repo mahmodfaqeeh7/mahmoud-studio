@@ -17,7 +17,7 @@ Paraphrased notes. Nadine Labaki, 126 min, Lebanon.
 ## True or invented
 - Trial INVENTED: Lebanese law does not let a child sue his parents [2]. Labaki: symbolic.
 - Idea: a woman and a ~1-year-old on a traffic island [2]. Writers visited juvenile prisons, detention centres, courts [2]. Asked children if they were happy to be alive; many said no [3].
-- 6 months shooting, 500+ h footage, first cut 12 h, ~1.5 years of editing; producer Khaled Mouzanar (Labaki's husband [VERIFY]) mortgaged the house [1][2].
+- 6 months shooting, 500+ h footage, first cut 12 h, ~1.5 years of editing; producer Khaled Mouzanar mortgaged the house [1][2].
 
 ## Real people
 - Zain Al Rafeea: b. 10 Oct 2004 Daraa, Syria; Lebanon 2012; no school; worked from ten; couldn't write his name; spotted in the street 2016. Aug 2018 resettled in Hammerfest, Norway (file submitted BEFORE casting [4]). Loving parents, unlike the character. Later: Eternals (2021), The Sand Castle (2024) [5].
@@ -43,3 +43,12 @@ Cannes 2018 Jury Prize, 15-min ovation; Oscar nominee; ~$68.6M on a $4M budget, 
 7 https://theartsdesk.com/film/capernaum-review-sorrow-pity-and-shame-beirut-slums
 8 https://www.alquds.co.uk/ («كفرناحوم»: ميلودراما النهاية السعيدة)
 9 https://bidayatmag.com/node/1353
+10 Street children, Lebanon (UNICEF/ILO/Save the Children, Feb 2015): 1,510 found in 18 districts, 700 interviewed; whole country maybe 5,000-6,000; close to half illiterate, 3% in school. https://www.aljazeera.com/news/2015/2/21/syrian-children-struggle-on-lebanons-streets
+11 UNICEF Dec 2024: 150 million under-fives (about 2 in 10) unregistered. https://www.unicef.org/press-releases/birth-registration-steadily-increases-worldwide-150-million-children-still-invisible
+12 Sahar refused by the hospital for lack of papers; father says marriage would give her food and get her out of misery. https://sandracohenphd.medium.com/capernaum-f5c7c7204280
+13 Gas canisters, stolen skateboard + pots for Yonas. https://vickyatthemovies.net/2019/03/04/capernaum/
+14 Mother's court speech: abuse, poverty, no choices. https://spoilertown.com/capernaum-2018/
+
+## [VERIFY] with Mahmoud after he watches
+- Zain watching children go to school (ch1); the shack door found locked (ch3).
+- Order of the ending: does the TV call come after the mother's visit.
