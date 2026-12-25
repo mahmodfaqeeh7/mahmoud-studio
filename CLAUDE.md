@@ -69,7 +69,7 @@ The house standard (`docs/PLAYBOOK.md`) and the golden rules above still win whe
 | 4 Voice | ElevenLabs per scene → `public/episodes/<id>/audio/Sxx_vN.mp3` + word timings in manifest | auto |
 | 5 Visuals | Remotion scenes (≈70%), Veo Lite via gflow-cli (≈30%), Nano Banana images | auto |
 | 6 Assembly | `Episode` composition reads the manifest | auto |
-| 7 Shorts | 3 independent 9:16 edits with their own hooks | auto |
+| 7 Shorts | **PAUSED (Mahmoud, Dec 25 2026): no Shorts for the next 3–4 episodes (from Ep7).** Compare long-form impressions / CTR / subscriber views before and after, then decide. Otherwise: independent 9:16 edits with their own hooks | skip while paused |
 | 8 QC | dimensions, LUFS −14, missing assets, subtitle sync, spelling | auto |
 | 9 Delivery | `episodes/<id>/exports/`: MP4, Shorts, thumbnail, .srt, title/description | Mahmoud publishes |
 
