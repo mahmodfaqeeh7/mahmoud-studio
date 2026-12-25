@@ -21,6 +21,7 @@ import {BeatDemo, BEAT_DEMO_FRAMES} from './board/BeatDemo';
 import {PixelDemo, PIXEL_DEMO_FRAMES} from './board/PixelDemo';
 import {GsapDemo} from './board/GsapDemo';
 import {ThreeICU, ThreeTower, ThreeEvidence} from './three/ThreeDemos';
+import {ThreeICU2} from './three/ICU2';
 import btcDec2026 from '../episodes/episode-004-quantum-lock/data/btc-dec-2026.json';
 import {Solo001, SOLO001, soloTimeline} from './board/Solo001';
 import {Solo002, SOLO002} from './board/Solo002';
@@ -54,6 +55,7 @@ export const Root: React.FC = () => (
       <Composition id="PixelDemo" component={PixelDemo} durationInFrames={PIXEL_DEMO_FRAMES} fps={30} width={1080} height={1920} />
       <Composition id="GsapDemo" component={GsapDemo} durationInFrames={210} fps={30} width={1920} height={1080} />
       <Composition id="ThreeICU" component={ThreeICU} durationInFrames={180} fps={30} width={1920} height={1080} />
+      <Composition id="ThreeICU2" component={ThreeICU2} durationInFrames={180} fps={30} width={1920} height={1080} />
       <Composition id="ThreeTower" component={ThreeTower} durationInFrames={210} fps={30} width={1920} height={1080} />
       <Composition id="ThreeEvidence" component={ThreeEvidence} durationInFrames={150} fps={30} width={1920} height={1080} />
       <Composition id="BeatDemo" component={BeatDemo} durationInFrames={BEAT_DEMO_FRAMES} fps={30} width={1920} height={1080} />
