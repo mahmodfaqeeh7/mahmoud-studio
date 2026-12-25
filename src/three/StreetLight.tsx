@@ -364,7 +364,7 @@ const Street: React.FC<{look: Look; push: number}> = ({look, push}) => {
       <TrafficLight pos={[4.3, 0, -1.1]} look={look} />
       <Boy pos={[0.12, 0, 1.35]} ry={0.22} />
       <Rain />
-      <Cam fov={42} pos={[interpolate(push, [0, 1], [0.9, 0.62]), 1.18 + Math.sin(f / 28) * 0.008, interpolate(push, [0, 1], [6.1, 4.7])]} look={[0.35, 1.42, -2]} />
+      <Cam fov={42} pos={[interpolate(push, [0, 1], [0.9, 0.62]), 1.18 + Math.sin(f / 28) * 0.008, interpolate(push, [0, 1], [6.1, 5.35])]} look={[0.35, 1.42, -2]} />
       <Post look={look} />
     </>
   );
