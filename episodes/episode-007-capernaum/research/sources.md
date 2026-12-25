@@ -1,0 +1,45 @@
+# Ep7 «كفرناحوم» (Capernaum, 2018) - research (Dec 25, 2026)
+Paraphrased notes. Nadine Labaki, 126 min, Lebanon.
+
+## Plot in order  [1]
+1. Court: Zain El Hajj (~12, no birth certificate, real age unknown), serving 5 years for a stabbing, sues his parents Souad and Selim. "Because I was born."
+2. Flashback: slum flat, many siblings, no school. Fake tramadol prescriptions; clothes soaked in the drug go to prisoners. He works for Assad, landlord + shopkeeper.
+3. Sister Sahar (11) gets her first period; he helps hide it so she isn't married to Assad.
+4. Parents marry her to Assad (two chickens). Zain fights, fails, runs away.
+5. Bus: "Cockroach Man" in a fake Spider-Man suit -> Luna Park. Meets Rahil (undocumented Ethiopian cleaner). Lives in her shack, minds baby Yonas.
+6. Rahil's forged papers expire. Forger Aspro offers papers in exchange for Yonas; she refuses. She is arrested; Zain doesn't know why she vanished.
+7. Zain keeps Yonas alive alone; sells tramadol again. Maysoun (Syrian girl) tells him about Sweden. Aspro: Sweden in exchange for Yonas. Zain gives him up in the end; Aspro asks for ID.
+8. Home for papers: he has none. Learns Sahar died from pregnancy complications. Stabs Assad -> 5 years.
+9. Prison: mother says she is pregnant, will call the baby Sahar. He refuses to see her again.
+10. Calls a live TV show; the case starts. In court: wants them to stop having children.
+11. Aspro raided; Rahil and Yonas reunited. Last shot: ID photo, "not your death certificate", first smile.
+
+## True or invented
+- Trial INVENTED: Lebanese law does not let a child sue his parents [2]. Labaki: symbolic.
+- Idea: a woman and a ~1-year-old on a traffic island [2]. Writers visited juvenile prisons, detention centres, courts [2]. Asked children if they were happy to be alive; many said no [3].
+- 6 months shooting, 500+ h footage, first cut 12 h, ~1.5 years of editing; producer Khaled Mouzanar (Labaki's husband [VERIFY]) mortgaged the house [1][2].
+
+## Real people
+- Zain Al Rafeea: b. 10 Oct 2004 Daraa, Syria; Lebanon 2012; no school; worked from ten; couldn't write his name; spotted in the street 2016. Aug 2018 resettled in Hammerfest, Norway (file submitted BEFORE casting [4]). Loving parents, unlike the character. Later: Eternals (2021), The Sand Castle (2024) [5].
+- Yordanos Shiferaw (Rahil): b. Asmara, Eritrea; grew up in refugee camp in Ethiopia; maid in Lebanon, then no papers. Arrested for real 3 days after playing her arrest scene (SBS says two [6]); ~2 weeks in jail; Labaki + Mouzanar sponsored her; moved to Paris [2].
+- Treasure Bankole (Yonas): a GIRL, b. 2015; Nigerian father, Kenyan mother, no papers; parents jailed ~3 weeks during the shoot; casting director looked after her. Then Kenya with her mother; father to Nigeria [2][6]. The Arts Desk says deported [7].
+- Kawthar Al Haddad (mother): her own two sons are unregistered; those lines are from her life [2].
+- Cedra Izam (Sahar): from Aleppo; sold gum on the street; back in school after the film [2].
+- Fadi Youssef (father): "That's how I was raised" is his own line [2]. (Leave out his private health history.)
+
+## Impact
+Cannes 2018 Jury Prize, 15-min ovation; Oscar nominee; ~$68.6M on a $4M budget, ~$54M of it from China [1].
+
+## Criticism
+- Elias Khoury (Al-Quds Al-Arabi): the happy ending clears the authorities; no question about Rahil's deportation [8]. Bidayat: poverty shown artificially [9].
+
+## Sources
+1 https://en.wikipedia.org/wiki/Capernaum_(film)
+2 https://www.sonyclassics.com/capernaum/ + Mongrel press kit PDF
+3 https://musicboxtheatre.com/series-and-festivals/a-boys-life-of-chaos-an-interview-with-capernaum-director-nadine-labaki
+4 https://theworld.org/stories/2019/02/20/syrian-refugee-oscar-nominee-capernaum-star-gets-second-chance-childhood-norway
+5 https://en.wikipedia.org/wiki/Zain_Al_Rafeea
+6 https://www.sbs.com.au/whats-on/article/nadine-labaki-on-how-capernaum-has-changed-her-life/70akuf4vi
+7 https://theartsdesk.com/film/capernaum-review-sorrow-pity-and-shame-beirut-slums
+8 https://www.alquds.co.uk/ («كفرناحوم»: ميلودراما النهاية السعيدة)
+9 https://bidayatmag.com/node/1353
