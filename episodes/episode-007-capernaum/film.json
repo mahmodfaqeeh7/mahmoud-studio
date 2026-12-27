@@ -365,13 +365,13 @@
   },
   "courtroom_1": {
    "src": "trailer1.mp4",
-   "in": 26.38,
-   "out": 27.76
+   "in": 20.0,
+   "out": 21.92
   },
   "courtroom_2": {
    "src": "trailer1.mp4",
-   "in": 20.0,
-   "out": 21.92
+   "in": 26.38,
+   "out": 27.76
   },
   "plea_1": {
    "src": "trailer1.mp4",
@@ -707,11 +707,11 @@
   "courtroom": [
    {
     "src": "episodes/episode-007-capernaum/film/courtroom_1.mp4",
-    "ms": 1383
+    "ms": 1925
    },
    {
     "src": "episodes/episode-007-capernaum/film/courtroom_2.mp4",
-    "ms": 1925
+    "ms": 1383
    }
   ],
   "plea": [
