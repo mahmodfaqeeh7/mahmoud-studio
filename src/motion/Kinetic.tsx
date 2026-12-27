@@ -2,7 +2,7 @@
 // Switched on per episode with "kinetic": true in the manifest (Ep7 onwards); without it the scenes behave exactly as before.
 // Follows the five motion rules: fast launch + soft brake, blur in flight, overlapping words, stretch then squash, nothing pops off.
 import React, {createContext, useContext} from 'react';
-import {Easing, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
+import {Easing, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C} from '../brand';
 import {lineOffsets, Scene, TRANSITION_FRAMES} from '../lib/manifest';
 
@@ -45,13 +45,17 @@ export const useKinetic = (texts: string[], from = 8, wait = 42): number[][] | n
   return out;
 };
 
+/** worn-ink texture inside the letters + a small cut-paper shadow (same material as the morphing shapes) */
+const inkText = (): React.CSSProperties => ({backgroundImage: `url(${staticFile('textures/ink.png')}), linear-gradient(currentColor, currentColor)`, backgroundSize: '768px 768px, auto',
+  WebkitBackgroundClip: 'text', backgroundClip: 'text', WebkitTextFillColor: 'transparent', textShadow: 'none', padding: '0.25em 0.08em', margin: '-0.25em -0.08em'});
+
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 const brake = Easing.bezier(0.16, 1, 0.3, 1);
 const Word: React.FC<{at: number; children: React.ReactNode}> = ({at, children}) => {
   const t = useCurrentFrame() - at;
   const e = interpolate(t, [0, 11], [0, 1], {...cl, easing: brake});
   const land = t > 5 ? Math.exp(-(t - 5) / 3.2) * Math.sin((t - 5) / 1.7) * 0.09 : 0;   // small squash as it lands
-  return <span style={{display: 'inline-block', opacity: interpolate(t, [0, 4], [0, 1], cl), filter: e < 0.98 ? `blur(${(1 - e) * 9}px)` : undefined, transformOrigin: '50% 90%',
+  return <span style={{...inkText(), display: 'inline-block', opacity: interpolate(t, [0, 4], [0, 1], cl), filter: `${e < 0.98 ? `blur(${(1 - e) * 9}px) ` : ''}drop-shadow(0.03em 0.05em 0 rgba(3,7,20,.45))`, transformOrigin: '50% 90%',
     transform: `translateY(${(1 - e) * 0.62}em) scale(${1 + land * 0.7}, ${1 + (1 - e) * 0.35 - land})`}}>{children}</span>;
 };
 
@@ -68,7 +72,7 @@ export const Kinetic: React.FC<{text: string; at?: number[]; hi?: string; box?: 
       const e = interpolate(f, [at[i] - 4, at[i] + 8], [0, 1], {...cl, easing: brake});
       const tail = ws[i + hw.length - 1].match(/[؟…،.!»]+$/)?.[0] ?? ''; const keep = hi!.endsWith(tail);
       out.push(<span key={i} style={{display: 'inline-block', position: 'relative', whiteSpace: 'nowrap', color: C.night, ...box, background: 'none', boxShadow: 'none'}}>
-        <span style={{position: 'absolute', inset: 0, borderRadius: box?.borderRadius, background: C.orange, boxShadow: e > 0.02 ? (box?.boxShadow as string) : undefined, transform: `scaleX(${e})`, transformOrigin: '100% 50%'}} />
+        <span style={{position: 'absolute', inset: 0, borderRadius: box?.borderRadius, background: `url(${staticFile('textures/ink.png')}), ${C.orange}`, boxShadow: e > 0.02 ? (box?.boxShadow as string) : undefined, transform: `scaleX(${e})`, transformOrigin: '100% 50%'}} />
         <span style={{position: 'relative'}}>{hw.map((_, k) => <React.Fragment key={k}><Word at={at[i + k]}>{k === hw.length - 1 && !keep ? ws[i + k].slice(0, -tail.length) : ws[i + k]}</Word>{k < hw.length - 1 ? ' ' : ''}</React.Fragment>)}</span>
       </span>);
       if (tail && !keep) out.push(<Word key={`t${i}`} at={at[i + hw.length - 1] + 3}>{tail}</Word>);

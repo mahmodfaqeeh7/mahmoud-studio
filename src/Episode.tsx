@@ -15,6 +15,7 @@ import {ImageScene} from './scenes/ImageScene';
 import {VideoScene} from './scenes/VideoScene';
 import {C, F} from './brand';
 import {KineticProvider} from './motion/Kinetic';
+import {Grain} from './motion/Material';
 
 const Missing: React.FC<{scene: Scene; why: string}> = ({scene, why}) => (
   <AbsoluteFill style={{background: C.night, alignItems: 'center', justifyContent: 'center', direction: 'rtl', gap: 20}}>
@@ -53,6 +54,7 @@ const SceneBlock: React.FC<{scene: Scene; showSubs: boolean; newChapter: boolean
   return (
     <AbsoluteFill>
       <KineticProvider scene={scene} on={kinetic}><SceneVisual scene={scene} episodeId={episodeId} /></KineticProvider>
+      {kinetic && scene.visual.type === 'remotion' && scene.visual.component !== 'VerseCard' && <Grain />}
       {scene.lines.map((l, i) =>
         l.audio ? (
           <Sequence key={l.id} from={lead + Math.round((offsets[i] / 1000) * fps)} durationInFrames={Math.ceil((l.audio.durationMs / 1000) * fps) + 6} layout="none">
