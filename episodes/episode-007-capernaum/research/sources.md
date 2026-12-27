@@ -49,7 +49,8 @@ Cannes 2018 Jury Prize, 15-min ovation; Oscar nominee; ~$68.6M on a $4M budget, 
 13 Gas canisters, stolen skateboard + pots for Yonas. https://vickyatthemovies.net/2019/03/04/capernaum/
 14 Mother's court speech: abuse, poverty, no choices. https://spoilertown.com/capernaum-2018/
 
-## [VERIFY] with Mahmoud after he watches
-- Zain watching children go to school (ch1).
-- RESOLVED Dec 27: shack locked + belongings thrown in the street, right before he gives up Yonas (ukfilmreview.co.uk review). His money being locked inside: weak source only, not used.
-- Order of the ending: does the TV call come after the mother's visit.
+## Draft 2 (Dec 27): from the full film summary Mahmoud supplied (an Egyptian recap channel; paraphrased, not copied)
+Confirms: doctor guesses his age; asks for school at dinner, father refuses; Sahar and the noodles; bus-lap ticket; children playing at Luna Park; mirror + neighbours' cartoon; birthday with leftover cake; ice with sugar; Syrian accent to get refugee aid; shack chained, money locked inside; leaves Yonas, ties his leg to a pole, goes back; hospital paper -> Sahar's death; mother's visit BEFORE the TV call; Assad survives.
+Left out on purpose: harassment of Zain, how the drug mix is made, his request about the mother's pregnancy.
+Ending: ID card photo in most sources ([1], whatsafterthemovie, ukfilmreview); the summary and one textbook (ecampusontario) say passport. Script: ID photo, "the paper that opens" school / hospital / passport.
+All [VERIFY] items resolved. The "Zain watches kids go to school" line was removed.
