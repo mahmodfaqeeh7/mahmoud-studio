@@ -24,6 +24,7 @@ import {ThreeICU, ThreeTower, ThreeEvidence} from './three/ThreeDemos';
 import {ThreeICU2} from './three/ICU2';
 import {ThreeStreet, ThreeStreetBreakdown} from './three/StreetLight';
 import {StreetHero} from './three/StreetHero';
+import {HookMorph} from './motion/HookMorph';
 import btcDec2026 from '../episodes/episode-004-quantum-lock/data/btc-dec-2026.json';
 import {Solo001, SOLO001, soloTimeline} from './board/Solo001';
 import {Solo002, SOLO002} from './board/Solo002';
@@ -60,6 +61,7 @@ export const Root: React.FC = () => (
       <Composition id="ThreeICU2" component={ThreeICU2} durationInFrames={180} fps={30} width={1920} height={1080} />
       <Composition id="ThreeStreet" component={ThreeStreet} durationInFrames={180} fps={30} width={1920} height={1080} />
       <Composition id="StreetHero" component={StreetHero} durationInFrames={390} fps={30} width={1920} height={1080} />
+      <Composition id="HookMorph" component={HookMorph} durationInFrames={300} fps={30} width={1920} height={1080} />
       <Composition id="ThreeStreetBreakdown" component={ThreeStreetBreakdown} durationInFrames={330} fps={30} width={1920} height={1080} />
       <Composition id="ThreeTower" component={ThreeTower} durationInFrames={210} fps={30} width={1920} height={1080} />
       <Composition id="ThreeEvidence" component={ThreeEvidence} durationInFrames={150} fps={30} width={1920} height={1080} />
