@@ -25,9 +25,9 @@ const A = chain([
   {at: 66, len: 18, pts: PAPER, x: 960, y: 890, fill: C.paper},
   {at: 124, len: 17, pts: GAVEL, x: 900, y: 560, rot: -34, fill: C.orange},
   {at: 145, len: 7, pts: GAVEL, x: 860, y: 752, rot: 0, fill: C.orange, ease: (t) => t, moveEase: fall},
-  {at: 155, len: 18, pts: BUBBLE, x: 960, y: 760, fill: C.paper},
-  {at: 222, len: 14, pts: circle(120), x: 960, y: 660, fill: C.orange},
-  {at: 236, len: 26, pts: circle(120), x: 960, y: 1810, s: 10.5, fill: C.orange, ease: out},
+  {at: 175, len: 18, pts: BUBBLE, x: 960, y: 760, fill: C.paper},
+  {at: 242, len: 14, pts: circle(120), x: 960, y: 660, fill: C.orange},
+  {at: 256, len: 26, pts: circle(120), x: 960, y: 1810, s: 10.5, fill: C.orange, ease: out},
 ]);
 const B = chain([
   {at: 0, len: 1, pts: rr(-30, -6, 60, 6, 3), x: 960, y: FLOOR, fill: '#2b4a86', s: 0.02},
@@ -35,9 +35,9 @@ const B = chain([
   {at: 24, len: 18, pts: BENCH, x: 640, y: FLOOR, fill: '#29488a', s: 1.12},
   {at: 62, len: 18, pts: rr(-150, -10, 300, 10, 5), x: 880, y: 505, fill: '#9aa3b5'},
   {at: 120, len: 17, pts: rr(-210, -56, 420, 56, 14), x: 860, y: 810, fill: '#2b4a86'},
-  {at: 160, len: 18, pts: rr(-250, -12, 500, 12, 6), x: 960, y: 650, fill: C.orange},
-  {at: 224, len: 10, pts: rr(-60, -12, 120, 12, 6), x: 960, y: 560, fill: '#f2a35a'},
-  {at: 246, len: 18, pts: rr(-230, -16, 460, 16, 8), x: 960, y: 880, fill: C.night},
+  {at: 180, len: 18, pts: rr(-250, -12, 500, 12, 6), x: 960, y: 650, fill: C.orange},
+  {at: 244, len: 10, pts: rr(-60, -12, 120, 12, 6), x: 960, y: 560, fill: '#f2a35a'},
+  {at: 266, len: 18, pts: rr(-230, -16, 460, 16, 8), x: 960, y: 880, fill: C.night},
 ]);
 /** text that flies in, and leaves by being pulled into whatever comes next */
 const T: React.FC<{in: number; out?: number; x: number; y: number; from: [number, number]; to?: [number, number]; size: number; color: string; weight?: number; children: React.ReactNode}> = ({in: a, out: b = 9999, x, y, from, to = [960, 540], size, color, weight = 900, children}) => {
@@ -45,12 +45,12 @@ const T: React.FC<{in: number; out?: number; x: number; y: number; from: [number
   const e = interpolate(f, [a, a + 13], [0, 1], {...clamp, easing: outBack}), m = interpolate(f, [a, a + 13], [0, 1], {...clamp, easing: out}), q = interpolate(f, [b, b + 9], [0, 1], {...clamp, easing: fall});
   return <div dir="rtl" style={{position: 'absolute', left: lerp(lerp(from[0], x, m), to[0], q), top: lerp(lerp(from[1], y, m), to[1], q), transform: `translate(-50%,-50%) scale(${Math.max(0, e * (1 - q))})`, fontFamily: F.ar, fontWeight: weight, fontSize: size, color, whiteSpace: 'nowrap', lineHeight: 1.2}}>{children}</div>;
 };
-const Stage: React.FC = () => {
+export const HookStage: React.FC = () => {
   const f = useCurrentFrame();
-  const a = draw(A, f, squash(f, 11, 0.5) * (f < 30 ? 1 : 0) + squash(f, 25, 0.16) * (f < 66 ? 1 : 0) + squash(f, 150, 0.2) * (f < 170 ? 1 : 0) + squash(f, 234, 0.18) * (f < 246 ? 1 : 0));
+  const a = draw(A, f, squash(f, 11, 0.5) * (f < 30 ? 1 : 0) + squash(f, 25, 0.16) * (f < 66 ? 1 : 0) + squash(f, 150, 0.2) * (f < 170 ? 1 : 0) + squash(f, 254, 0.18) * (f < 266 ? 1 : 0));
   const b = draw(B, f, squash(f, 150, 0.5) * (f < 165 ? 1 : 0) + squash(f, 40, 0.05) * (f < 62 ? 1 : 0));
   // one camera that never stops
-  const z = interpolate(f, [0, 28, 62, 84, 124, 148, 172, 222, 300], [1.12, 1, 1.05, 1, 1.06, 1.12, 1, 1.05, 1], {...clamp});
+  const z = interpolate(f, [0, 28, 62, 84, 124, 148, 192, 242, 320], [1.12, 1, 1.05, 1, 1.06, 1.12, 1, 1.05, 1], {...clamp});
   const hit = f >= 150 && f < 166 ? Math.exp(-(f - 150) / 3.5) * Math.sin((f - 150) * 2.4) * 16 : 0;
   const ring = interpolate(f, [150, 172], [0, 1], {...clamp, easing: out});
   return (
@@ -67,10 +67,10 @@ const Stage: React.FC = () => {
         <T in={79} out={121} x={1130} y={488} from={[1040, 600]} to={[900, 500]} size={44} color="#5a6478" weight={700}>الاسم</T>
         <T in={82} out={122} x={1130} y={600} from={[1040, 640]} to={[900, 500]} size={44} color="#5a6478" weight={700}>العمر</T>
         <T in={84} out={122} x={880} y={596} from={[880, 700]} to={[900, 500]} size={92} color={C.orange}>؟</T>
-        <T in={164} out={220} x={1327} y={510} from={[960, 620]} to={[960, 540]} size={92} color={C.night}>لأنهم</T>
-        <T in={168} out={221} x={1044} y={510} from={[960, 620]} to={[960, 540]} size={92} color={C.night}>جابوني</T>
-        <T in={172} out={222} x={677} y={510} from={[960, 620]} to={[960, 540]} size={92} color={C.night}>على الدنيا</T>
-        <T in={246} x={960} y={500} from={[960, 640]} size={420} color={C.night}>زين</T>
+        <T in={184} out={240} x={1327} y={510} from={[960, 620]} to={[960, 540]} size={92} color={C.night}>لأنهم</T>
+        <T in={188} out={241} x={1044} y={510} from={[960, 620]} to={[960, 540]} size={92} color={C.night}>جابوني</T>
+        <T in={192} out={242} x={677} y={510} from={[960, 620]} to={[960, 540]} size={92} color={C.night}>على الدنيا</T>
+        <T in={266} x={960} y={500} from={[960, 640]} size={420} color={C.night}>زين</T>
       </AbsoluteFill>
     </AbsoluteFill>
   );
@@ -78,7 +78,7 @@ const Stage: React.FC = () => {
 const Sfx: React.FC<{at: number; src: string; v?: number}> = ({at, src, v = 0.6}) => <Sequence from={at}><Audio src={staticFile(`sfx/${src}.mp3`)} volume={v} /></Sequence>;
 export const HookMorph: React.FC = () => (
   <AbsoluteFill style={{background: `radial-gradient(circle at 50% 45%, #14264f, ${C.night} 80%)`}}>
-    <CameraMotionBlur shutterAngle={200} samples={12}><Stage /></CameraMotionBlur>
-    <Sfx at={11} src="pop_low" /><Sfx at={15} src="bubble" v={0.4} /><Sfx at={30} src="pop_hi" v={0.4} /><Sfx at={62} src="whoosh_soft" /><Sfx at={120} src="whoosh_soft" /><Sfx at={150} src="paper_slap" v={1} /><Sfx at={156} src="pop" v={0.5} /><Sfx at={222} src="bubble" /><Sfx at={236} src="whoosh_soft" v={0.8} /><Sfx at={248} src="pop_low" v={0.8} />
+    <CameraMotionBlur shutterAngle={200} samples={12}><HookStage /></CameraMotionBlur>
+    <Sfx at={11} src="pop_low" /><Sfx at={15} src="bubble" v={0.4} /><Sfx at={30} src="pop_hi" v={0.4} /><Sfx at={62} src="whoosh_soft" /><Sfx at={120} src="whoosh_soft" /><Sfx at={150} src="paper_slap" v={1} /><Sfx at={176} src="pop" v={0.5} /><Sfx at={242} src="bubble" /><Sfx at={256} src="whoosh_soft" v={0.8} /><Sfx at={268} src="pop_low" v={0.8} />
   </AbsoluteFill>
 );

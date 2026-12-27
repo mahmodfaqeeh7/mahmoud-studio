@@ -1,0 +1,738 @@
+{
+ "sources": {
+  "trailer1": "youtube ULUo0048xZE (Sony Pictures Classics)",
+  "trailer2": "youtube Ax_66DUGP6E (international)",
+  "dir": "inbox/ep7"
+ },
+ "out": "public/episodes/episode-007-capernaum/film",
+ "clips": {
+  "beirut_1": {
+   "src": "trailer1.mp4",
+   "in": 17.91,
+   "out": 19.84
+  },
+  "beirut_2": {
+   "src": "trailer2.mp4",
+   "in": 8.69,
+   "out": 10.28,
+   "crop": "1920:800:0:140"
+  },
+  "beirut_3": {
+   "src": "trailer1.mp4",
+   "in": 27.92,
+   "out": 29.43
+  },
+  "zain_face_1": {
+   "src": "trailer2.mp4",
+   "in": 53.19,
+   "out": 54.4,
+   "crop": "1920:800:0:140"
+  },
+  "zain_face_2": {
+   "src": "trailer2.mp4",
+   "in": 95.31,
+   "out": 96.57,
+   "crop": "1920:800:0:140"
+  },
+  "zain_face_3": {
+   "src": "trailer2.mp4",
+   "in": 100.85,
+   "out": 101.82,
+   "crop": "1920:800:0:140"
+  },
+  "zain_face_4": {
+   "src": "trailer2.mp4",
+   "in": 43.27,
+   "out": 45.57,
+   "crop": "1920:800:0:140"
+  },
+  "family_room_1": {
+   "src": "trailer2.mp4",
+   "in": 19.77,
+   "out": 21.57,
+   "crop": "1920:800:0:140"
+  },
+  "family_room_2": {
+   "src": "trailer2.mp4",
+   "in": 16.31,
+   "out": 17.61,
+   "crop": "1920:800:0:140"
+  },
+  "gas_canister_1": {
+   "src": "trailer2.mp4",
+   "in": 23.23,
+   "out": 24.82,
+   "crop": "1920:800:0:140"
+  },
+  "gas_canister_2": {
+   "src": "trailer2.mp4",
+   "in": 14.19,
+   "out": 16.15,
+   "crop": "1920:800:0:140"
+  },
+  "gas_canister_3": {
+   "src": "trailer1.mp4",
+   "in": 37.43,
+   "out": 38.81
+  },
+  "zain_sahar_1": {
+   "src": "trailer1.mp4",
+   "in": 41.6,
+   "out": 42.86
+  },
+  "zain_sahar_2": {
+   "src": "trailer2.mp4",
+   "in": 10.44,
+   "out": 12.78,
+   "crop": "1920:800:0:140"
+  },
+  "sahar_face_1": {
+   "src": "trailer2.mp4",
+   "in": 11.66,
+   "out": 12.7,
+   "crop": "1920:800:0:140"
+  },
+  "sahar_face_2": {
+   "src": "trailer1.mp4",
+   "in": 41.66,
+   "out": 42.8
+  },
+  "assad_shop_1": {
+   "src": "trailer2.mp4",
+   "in": 21.73,
+   "out": 23.07,
+   "crop": "1920:800:0:140"
+  },
+  "assad_shop_2": {
+   "src": "trailer1.mp4",
+   "in": 38.97,
+   "out": 39.94
+  },
+  "sahar_makeup_1": {
+   "src": "trailer2.mp4",
+   "in": 38.14,
+   "out": 39.57,
+   "crop": "1920:800:0:140"
+  },
+  "sahar_taken_1": {
+   "src": "trailer2.mp4",
+   "in": 29.23,
+   "out": 30.11,
+   "crop": "1920:800:0:140"
+  },
+  "sahar_taken_2": {
+   "src": "trailer2.mp4",
+   "in": 31.81,
+   "out": 32.73,
+   "crop": "1920:800:0:140"
+  },
+  "sahar_taken_3": {
+   "src": "trailer2.mp4",
+   "in": 32.89,
+   "out": 34.07,
+   "crop": "1920:800:0:140"
+  },
+  "sahar_taken_4": {
+   "src": "trailer2.mp4",
+   "in": 28.06,
+   "out": 29.07,
+   "crop": "1920:800:0:140"
+  },
+  "sahar_taken_5": {
+   "src": "trailer2.mp4",
+   "in": 26.27,
+   "out": 27.9,
+   "crop": "1920:800:0:140"
+  },
+  "luna_park_1": {
+   "src": "trailer1.mp4",
+   "in": 53.45,
+   "out": 55.79
+  },
+  "luna_park_2": {
+   "src": "trailer2.mp4",
+   "in": 54.56,
+   "out": 55.44,
+   "crop": "1920:800:0:140"
+  },
+  "luna_park_3": {
+   "src": "trailer1.mp4",
+   "in": 60.83,
+   "out": 62.3
+  },
+  "watching_1": {
+   "src": "trailer2.mp4",
+   "in": 86.89,
+   "out": 87.82,
+   "crop": "1920:800:0:140"
+  },
+  "watching_2": {
+   "src": "trailer1.mp4",
+   "in": 64.87,
+   "out": 66.34
+  },
+  "watching_3": {
+   "src": "trailer1.mp4",
+   "in": 69.25,
+   "out": 70.55
+  },
+  "rahil_1": {
+   "src": "trailer2.mp4",
+   "in": 85.06,
+   "out": 86.73,
+   "crop": "1920:800:0:140"
+  },
+  "rahil_2": {
+   "src": "trailer2.mp4",
+   "in": 61.1,
+   "out": 62.4,
+   "crop": "1920:800:0:140"
+  },
+  "rahil_3": {
+   "src": "trailer2.mp4",
+   "in": 62.56,
+   "out": 63.61,
+   "crop": "1920:800:0:140"
+  },
+  "yonas_1": {
+   "src": "trailer1.mp4",
+   "in": 100.7,
+   "out": 101.67
+  },
+  "yonas_2": {
+   "src": "trailer1.mp4",
+   "in": 88.69,
+   "out": 89.86
+  },
+  "yonas_3": {
+   "src": "trailer1.mp4",
+   "in": 78.14,
+   "out": 79.44
+  },
+  "birthday_1": {
+   "src": "trailer1.mp4",
+   "in": 83.94,
+   "out": 85.69
+  },
+  "birthday_2": {
+   "src": "trailer1.mp4",
+   "in": 82.48,
+   "out": 83.78
+  },
+  "birthday_3": {
+   "src": "trailer2.mp4",
+   "in": 66.39,
+   "out": 67.69,
+   "crop": "1920:800:0:140"
+  },
+  "rahil_arrest_1": {
+   "src": "trailer1.mp4",
+   "in": 90.02,
+   "out": 91.12
+  },
+  "rahil_arrest_2": {
+   "src": "trailer1.mp4",
+   "in": 93.15,
+   "out": 94.08
+  },
+  "rahil_arrest_3": {
+   "src": "trailer1.mp4",
+   "in": 94.24,
+   "out": 94.91
+  },
+  "rahil_arrest_4": {
+   "src": "trailer1.mp4",
+   "in": 95.07,
+   "out": 95.95
+  },
+  "rahil_arrest_5": {
+   "src": "trailer1.mp4",
+   "in": 98.28,
+   "out": 99.42
+  },
+  "zain_yonas_1": {
+   "src": "trailer2.mp4",
+   "in": 69.6,
+   "out": 71.82,
+   "crop": "1920:800:0:140"
+  },
+  "zain_street_1": {
+   "src": "trailer2.mp4",
+   "in": 110.06,
+   "out": 113.57,
+   "crop": "1920:800:0:140"
+  },
+  "locked_shack_1": {
+   "src": "trailer1.mp4",
+   "in": 96.11,
+   "out": 97.04
+  },
+  "locked_shack_2": {
+   "src": "trailer1.mp4",
+   "in": 97.2,
+   "out": 98.12
+  },
+  "locked_shack_3": {
+   "src": "trailer1.mp4",
+   "in": 99.58,
+   "out": 100.54
+  },
+  "leaving_yonas_1": {
+   "src": "trailer2.mp4",
+   "in": 71.98,
+   "out": 73.61,
+   "crop": "1920:800:0:140"
+  },
+  "leaving_yonas_2": {
+   "src": "trailer2.mp4",
+   "in": 73.77,
+   "out": 75.32,
+   "crop": "1920:800:0:140"
+  },
+  "leaving_yonas_3": {
+   "src": "trailer1.mp4",
+   "in": 100.7,
+   "out": 101.67
+  },
+  "leaving_yonas_4": {
+   "src": "trailer2.mp4",
+   "in": 76.94,
+   "out": 77.82,
+   "crop": "1920:800:0:140"
+  },
+  "leaving_yonas_5": {
+   "src": "trailer1.mp4",
+   "in": 103.91,
+   "out": 104.88
+  },
+  "aspro_1": {
+   "src": "trailer2.mp4",
+   "in": 83.35,
+   "out": 84.9,
+   "crop": "1920:800:0:140"
+  },
+  "goodbye_1": {
+   "src": "trailer2.mp4",
+   "in": 80.27,
+   "out": 81.53,
+   "crop": "1920:800:0:140"
+  },
+  "goodbye_2": {
+   "src": "trailer1.mp4",
+   "in": 88.06,
+   "out": 88.53
+  },
+  "goodbye_3": {
+   "src": "trailer2.mp4",
+   "in": 45.73,
+   "out": 47.36,
+   "crop": "1920:800:0:140"
+  },
+  "father_1": {
+   "src": "trailer2.mp4",
+   "in": 91.52,
+   "out": 93.15,
+   "crop": "1920:800:0:140"
+  },
+  "zain_court_1": {
+   "src": "trailer2.mp4",
+   "in": 96.73,
+   "out": 97.94,
+   "crop": "1920:800:0:140"
+  },
+  "zain_court_2": {
+   "src": "trailer2.mp4",
+   "in": 105.77,
+   "out": 109.72,
+   "crop": "1920:800:0:140"
+  },
+  "prison_call_1": {
+   "src": "trailer2.mp4",
+   "in": 103.31,
+   "out": 105.61,
+   "crop": "1920:800:0:140"
+  },
+  "prison_call_2": {
+   "src": "trailer2.mp4",
+   "in": 98.1,
+   "out": 99.23,
+   "crop": "1920:800:0:140"
+  },
+  "mother_1": {
+   "src": "trailer1.mp4",
+   "in": 26.41,
+   "out": 27.75
+  },
+  "courtroom_1": {
+   "src": "trailer1.mp4",
+   "in": 26.38,
+   "out": 27.76
+  },
+  "courtroom_2": {
+   "src": "trailer1.mp4",
+   "in": 20.0,
+   "out": 21.92
+  },
+  "plea_1": {
+   "src": "trailer1.mp4",
+   "in": 110.38,
+   "out": 112.18
+  },
+  "plea_2": {
+   "src": "trailer1.mp4",
+   "in": 112.34,
+   "out": 116.29
+  },
+  "yonas_reunion_1": {
+   "src": "trailer2.mp4",
+   "in": 67.85,
+   "out": 69.44,
+   "crop": "1920:800:0:140"
+  },
+  "yonas_reunion_2": {
+   "src": "trailer2.mp4",
+   "in": 87.98,
+   "out": 88.78,
+   "crop": "1920:800:0:140"
+  }
+ },
+ "stills": {},
+ "reels": {
+  "beirut": [
+   {
+    "src": "episodes/episode-007-capernaum/film/beirut_1.mp4",
+    "ms": 1925
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/beirut_2.mp4",
+    "ms": 1590
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/beirut_3.mp4",
+    "ms": 1508
+   }
+  ],
+  "zain_face": [
+   {
+    "src": "episodes/episode-007-capernaum/film/zain_face_1.mp4",
+    "ms": 1215
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/zain_face_2.mp4",
+    "ms": 1257
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/zain_face_3.mp4",
+    "ms": 965
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/zain_face_4.mp4",
+    "ms": 2298
+   }
+  ],
+  "family_room": [
+   {
+    "src": "episodes/episode-007-capernaum/film/family_room_1.mp4",
+    "ms": 1798
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/family_room_2.mp4",
+    "ms": 1298
+   }
+  ],
+  "gas_canister": [
+   {
+    "src": "episodes/episode-007-capernaum/film/gas_canister_1.mp4",
+    "ms": 1590
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/gas_canister_2.mp4",
+    "ms": 1965
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/gas_canister_3.mp4",
+    "ms": 1383
+   }
+  ],
+  "zain_sahar": [
+   {
+    "src": "episodes/episode-007-capernaum/film/zain_sahar_1.mp4",
+    "ms": 1258
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/zain_sahar_2.mp4",
+    "ms": 2340
+   }
+  ],
+  "sahar_face": [
+   {
+    "src": "episodes/episode-007-capernaum/film/sahar_face_1.mp4",
+    "ms": 1040
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/sahar_face_2.mp4",
+    "ms": 1140
+   }
+  ],
+  "assad_shop": [
+   {
+    "src": "episodes/episode-007-capernaum/film/assad_shop_1.mp4",
+    "ms": 1340
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/assad_shop_2.mp4",
+    "ms": 966
+   }
+  ],
+  "sahar_makeup": [
+   {
+    "src": "episodes/episode-007-capernaum/film/sahar_makeup_1.mp4",
+    "ms": 1423
+   }
+  ],
+  "sahar_taken": [
+   {
+    "src": "episodes/episode-007-capernaum/film/sahar_taken_1.mp4",
+    "ms": 882
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/sahar_taken_2.mp4",
+    "ms": 923
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/sahar_taken_3.mp4",
+    "ms": 1173
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/sahar_taken_4.mp4",
+    "ms": 1007
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/sahar_taken_5.mp4",
+    "ms": 1632
+   }
+  ],
+  "luna_park": [
+   {
+    "src": "episodes/episode-007-capernaum/film/luna_park_1.mp4",
+    "ms": 2342
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/luna_park_2.mp4",
+    "ms": 882
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/luna_park_3.mp4",
+    "ms": 1467
+   }
+  ],
+  "watching": [
+   {
+    "src": "episodes/episode-007-capernaum/film/watching_1.mp4",
+    "ms": 923
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/watching_2.mp4",
+    "ms": 1467
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/watching_3.mp4",
+    "ms": 1300
+   }
+  ],
+  "rahil": [
+   {
+    "src": "episodes/episode-007-capernaum/film/rahil_1.mp4",
+    "ms": 1673
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/rahil_2.mp4",
+    "ms": 1298
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/rahil_3.mp4",
+    "ms": 1048
+   }
+  ],
+  "yonas": [
+   {
+    "src": "episodes/episode-007-capernaum/film/yonas_1.mp4",
+    "ms": 966
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/yonas_2.mp4",
+    "ms": 1175
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/yonas_3.mp4",
+    "ms": 1300
+   }
+  ],
+  "birthday": [
+   {
+    "src": "episodes/episode-007-capernaum/film/birthday_1.mp4",
+    "ms": 1759
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/birthday_2.mp4",
+    "ms": 1300
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/birthday_3.mp4",
+    "ms": 1298
+   }
+  ],
+  "rahil_arrest": [
+   {
+    "src": "episodes/episode-007-capernaum/film/rahil_arrest_1.mp4",
+    "ms": 1091
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/rahil_arrest_2.mp4",
+    "ms": 924
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/rahil_arrest_3.mp4",
+    "ms": 674
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/rahil_arrest_4.mp4",
+    "ms": 883
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/rahil_arrest_5.mp4",
+    "ms": 1133
+   }
+  ],
+  "zain_yonas": [
+   {
+    "src": "episodes/episode-007-capernaum/film/zain_yonas_1.mp4",
+    "ms": 2215
+   }
+  ],
+  "zain_street": [
+   {
+    "src": "episodes/episode-007-capernaum/film/zain_street_1.mp4",
+    "ms": 3507
+   }
+  ],
+  "locked_shack": [
+   {
+    "src": "episodes/episode-007-capernaum/film/locked_shack_1.mp4",
+    "ms": 924
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/locked_shack_2.mp4",
+    "ms": 924
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/locked_shack_3.mp4",
+    "ms": 966
+   }
+  ],
+  "leaving_yonas": [
+   {
+    "src": "episodes/episode-007-capernaum/film/leaving_yonas_1.mp4",
+    "ms": 1632
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/leaving_yonas_2.mp4",
+    "ms": 1548
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/leaving_yonas_3.mp4",
+    "ms": 966
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/leaving_yonas_4.mp4",
+    "ms": 882
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/leaving_yonas_5.mp4",
+    "ms": 966
+   }
+  ],
+  "aspro": [
+   {
+    "src": "episodes/episode-007-capernaum/film/aspro_1.mp4",
+    "ms": 1548
+   }
+  ],
+  "goodbye": [
+   {
+    "src": "episodes/episode-007-capernaum/film/goodbye_1.mp4",
+    "ms": 1257
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/goodbye_2.mp4",
+    "ms": 466
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/goodbye_3.mp4",
+    "ms": 1632
+   }
+  ],
+  "father": [
+   {
+    "src": "episodes/episode-007-capernaum/film/father_1.mp4",
+    "ms": 1632
+   }
+  ],
+  "zain_court": [
+   {
+    "src": "episodes/episode-007-capernaum/film/zain_court_1.mp4",
+    "ms": 1215
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/zain_court_2.mp4",
+    "ms": 3950
+   }
+  ],
+  "prison_call": [
+   {
+    "src": "episodes/episode-007-capernaum/film/prison_call_1.mp4",
+    "ms": 2298
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/prison_call_2.mp4",
+    "ms": 1132
+   }
+  ],
+  "mother": [
+   {
+    "src": "episodes/episode-007-capernaum/film/mother_1.mp4",
+    "ms": 1340
+   }
+  ],
+  "courtroom": [
+   {
+    "src": "episodes/episode-007-capernaum/film/courtroom_1.mp4",
+    "ms": 1383
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/courtroom_2.mp4",
+    "ms": 1925
+   }
+  ],
+  "plea": [
+   {
+    "src": "episodes/episode-007-capernaum/film/plea_1.mp4",
+    "ms": 1800
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/plea_2.mp4",
+    "ms": 3950
+   }
+  ],
+  "yonas_reunion": [
+   {
+    "src": "episodes/episode-007-capernaum/film/yonas_reunion_1.mp4",
+    "ms": 1590
+   },
+   {
+    "src": "episodes/episode-007-capernaum/film/yonas_reunion_2.mp4",
+    "ms": 798
+   }
+  ]
+ }
+}

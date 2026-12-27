@@ -27,6 +27,16 @@ const BOY = staticFile('models3d/street_boy.glb'), SEDAN = staticFile('models3d/
 const HANDS: V3 = [0, 0.76, 0.27];
 /** beats, in frames */
 export const T = {look: 70, green: 160, go: 180, red: 336, end: 390};
+/** voice sync: [frame in the beat, story frame] pairs. The story plays at normal speed after each cue and waits before the next one;
+ *  rain, breathing and camera keep running on the real clock. */
+export type StoryMap = [number, number][];
+const Story = React.createContext<StoryMap | null>(null);
+const useStory = () => {
+  const f = useCurrentFrame(), m = React.useContext(Story); if (!m) return f;
+  const k = [[0, 0] as [number, number], ...m]; let i = 0; while (i < k.length - 1 && f >= k[i + 1][0]) i++;
+  const [a, s] = k[i], n = k[i + 1]; const real = n ? n[0] - a : Infinity, plan = n ? n[1] - s : T.end - s;
+  return s + Math.min((f - a) * (plan > real ? plan / real : 1), plan - 0.001);
+};
 /** distance driven, metres */
 const drive = (f: number, start: number) => { const t = Math.max(0, f - start) / 30; return t < 2.4 ? 1.6 * t * t : 9.216 + 7.68 * (t - 2.4); };
 
@@ -124,7 +134,7 @@ const Cables: React.FC = () => {
 
 // ---------- models ----------
 const Boy: React.FC<{pos: V3; ry: number}> = ({pos, ry}) => {
-  const f = useCurrentFrame();
+  const f = useCurrentFrame(), sf = useStory();
   const {scene} = useGLTF(BOY);
   const meshes = useMemo(() => {
     const o: THREE.Mesh[] = [];
@@ -138,8 +148,8 @@ const Boy: React.FC<{pos: V3; ry: number}> = ({pos, ry}) => {
     return o;
   }, [scene]);
   // looks at the driver, then follows the car a little, then down again
-  const turn = interpolate(f, [T.look, T.look + 34, T.go + 30, T.go + 70, T.red - 40, T.red + 6], [0, 0.85, 0.85, 1.15, 0.5, 0], ease);
-  const v = {turn, breathe: 0.5 + 0.5 * Math.sin(f / 13), shift: Math.sin(f / 41) * 0.6 + interpolate(f, [T.look, T.look + 40], [0, 0.5], ease)};
+  const turn = interpolate(sf, [T.look, T.look + 34, T.go + 30, T.go + 70, T.red - 40, T.red + 6], [0, 0.85, 0.85, 1.15, 0.5, 0], ease);
+  const v = {turn, breathe: 0.5 + 0.5 * Math.sin(f / 13), shift: Math.sin(f / 41) * 0.6 + interpolate(sf, [T.look, T.look + 40], [0, 0.5], ease)};
   meshes.forEach((m) => { const d = m.morphTargetDictionary; if (d) Object.entries(v).forEach(([k, q]) => { if (d[k] !== undefined) m.morphTargetInfluences![d[k]] = q; }); });
   return (
     <group position={pos} rotation={[0, ry, 0]}>
@@ -156,7 +166,7 @@ const Boy: React.FC<{pos: V3; ry: number}> = ({pos, ry}) => {
 };
 
 const Car: React.FC<{x: number; z: number; go: number; color: string; shadow?: boolean; lights?: boolean; rust?: number}> = ({x, z, go, color, shadow, lights = true}) => {
-  const f = useCurrentFrame();
+  const real = useCurrentFrame(), f = useStory();
   const {scene} = useGLTF(SEDAN);
   const obj = useMemo(() => {
     const s = scene.clone(true);
@@ -176,7 +186,7 @@ const Car: React.FC<{x: number; z: number; go: number; color: string; shadow?: b
   const d = drive(f, go), acc = f > go && f < go + 70 ? 0.012 : 0; // nose lifts a little when it pulls away
   return (
     <group position={[x, 0, z + d]}>
-      <group rotation={[-interpolate(f, [go, go + 14, go + 70, go + 90], [0, acc || 0.012, 0.012, 0], clamp), 0, 0]} position={[0, Math.sin(f * 1.9 + x) * 0.0012, 0]}><primitive object={obj} /></group>
+      <group rotation={[-interpolate(f, [go, go + 14, go + 70, go + 90], [0, acc || 0.012, 0.012, 0], clamp), 0, 0]} position={[0, Math.sin(real * 1.9 + x) * 0.0012, 0]}><primitive object={obj} /></group>
       {lights && [-0.52, 0.52].map((dx) => <Beam key={dx} pos={[dx, 0.67, 2.3]} rot={[-Math.PI / 2 + 0.05, 0, dx * 0.08]} r0={0.12} r1={1.25} len={6} color="#ffd9a0" k={0.04} />)}
       {lights && <SpotTo pos={[0, 0.72, 2.45]} to={[x < 0 ? 0.9 : -0.9, 0.95, 9]} color="#ffdcab" intensity={shadow ? 34 : 14} angle={0.6} shadow={!!shadow} penumbra={0.85} />}
     </group>
@@ -184,7 +194,7 @@ const Car: React.FC<{x: number; z: number; go: number; color: string; shadow?: b
 };
 
 const Signal: React.FC<{pos: V3; ry: number}> = ({pos, ry}) => {
-  const f = useCurrentFrame(); const green = f >= T.green && f < T.red;
+  const f = useStory(); const green = f >= T.green && f < T.red;
   const on = green ? '#1cff8a' : '#ff2412';
   return (
     <group position={pos} rotation={[0, ry, 0]}>
@@ -277,9 +287,9 @@ const Lens: React.FC<{focus: number}> = ({focus}) => {
 };
 
 const Scene: React.FC = () => {
-  const f = useCurrentFrame();
+  const f = useCurrentFrame(), sf = useStory(); const {durationInFrames: D} = useVideoConfig();
   const maps = useMemo(() => { const m = makeMaps(); m.roadN.repeat.set(7, 40); m.roadCol.repeat.set(3, 12); m.roadR.repeat.set(3, 12); return m; }, []);
-  const push = interpolate(f, [0, T.end], [0, 1], {...clamp, easing: Easing.bezier(0.3, 0, 0.5, 1)});
+  const push = interpolate(f, [0, D], [0, 1], {...clamp, easing: Easing.bezier(0.3, 0, 0.5, 1)});
   const cam: V3 = [interpolate(push, [0, 1], [0.75, 0.25]) + Math.sin(f / 37) * 0.012, 0.98 + Math.sin(f / 29) * 0.009, interpolate(push, [0, 1], [4.5, 3.75])];
   const boy: V3 = [-0.62, 0, 0.15];
   const cars: {x: number; z: number; go: number; color: string; shadow?: boolean}[] = [
@@ -330,7 +340,7 @@ const Scene: React.FC = () => {
       <Lamp x={-4.95} z={0.6} shadow /><Lamp x={4.95} z={-8} /><Lamp x={-4.95} z={-16} /><Lamp x={4.95} z={-24} />
       <Signal pos={[3.2, 0, -3.7]} ry={-0.2} />
       <Boy pos={boy} ry={Math.PI - 0.16} />
-      <Rain lamps={[[-3.6, 0.6], [3.6, -8]]} cars={cars.slice(0, 2).map((c) => [c.x, c.z + drive(f, c.go)])} />
+      <Rain lamps={[[-3.6, 0.6], [3.6, -8]]} cars={cars.slice(0, 2).map((c) => [c.x, c.z + drive(sf, c.go)])} />
       <Splashes />
       <Cam fov={35} pos={cam} look={[interpolate(push, [0, 1], [0.42, 0.12]), 1.2, -2]} />
       <Lens focus={Math.hypot(cam[0] - boy[0], cam[2] - boy[2])} />
@@ -338,11 +348,11 @@ const Scene: React.FC = () => {
   );
 };
 
-/** Ep7 hero shot, T.end frames */
-export const StreetHero: React.FC = () => {
+/** Ep7 hero shot, T.end frames; `map` retimes the story to a narration */
+export const StreetHero: React.FC<{map?: StoryMap}> = ({map}) => {
   const {width, height} = useVideoConfig();
   const [ready, setReady] = useState(false);
   const [h] = useState(() => delayRender('sign font'));
   React.useEffect(() => { document.fonts.load(`900 80px ${F.ar}`, 'بقالة').finally(() => { setReady(true); continueRender(h); }); }, [h]);
-  return <AbsoluteFill style={{background: '#05070d'}}>{ready && <ThreeCanvas width={width} height={height} shadows="soft" gl={{antialias: false}}><Scene /></ThreeCanvas>}</AbsoluteFill>;
+  return <AbsoluteFill style={{background: '#05070d'}}>{ready && <ThreeCanvas width={width} height={height} shadows="soft" gl={{antialias: false}}><Story.Provider value={map ?? null}><Scene /></Story.Provider></ThreeCanvas>}</AbsoluteFill>;
 };

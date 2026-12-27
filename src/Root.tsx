@@ -62,7 +62,8 @@ export const Root: React.FC = () => (
       <Composition id="ThreeICU2" component={ThreeICU2} durationInFrames={180} fps={30} width={1920} height={1080} />
       <Composition id="ThreeStreet" component={ThreeStreet} durationInFrames={180} fps={30} width={1920} height={1080} />
       <Composition id="StreetHero" component={StreetHero} durationInFrames={390} fps={30} width={1920} height={1080} />
-      <Composition id="HookMorph" component={HookMorph} durationInFrames={300} fps={30} width={1920} height={1080} />
+      <Composition id="Ep7Street" component={StreetHero} defaultProps={{map: [[164, 70], [414, 160], [589, 336]]}} durationInFrames={871} fps={30} width={1920} height={1080} />
+      <Composition id="HookMorph" component={HookMorph} durationInFrames={320} fps={30} width={1920} height={1080} />
       <Composition id="TextMorphDemo" component={TextMorphDemo} durationInFrames={290} fps={30} width={1920} height={1080} />
       <Composition id="ThreeStreetBreakdown" component={ThreeStreetBreakdown} durationInFrames={330} fps={30} width={1920} height={1080} />
       <Composition id="ThreeTower" component={ThreeTower} durationInFrames={210} fps={30} width={1920} height={1080} />

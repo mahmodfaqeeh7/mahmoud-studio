@@ -60,7 +60,7 @@
               "endMs": 3017
             },
             {
-              "text": "قاضي",
+              "text": "قاضي.",
               "startMs": 3057,
               "endMs": 3337
             }
@@ -141,7 +141,7 @@
               "endMs": 4990
             },
             {
-              "text": "انولد",
+              "text": "انولد.",
               "startMs": 5030,
               "endMs": 5390
             }
@@ -192,7 +192,7 @@
               "endMs": 2638
             },
             {
-              "text": "أهلك",
+              "text": "أهلك؟",
               "startMs": 2678,
               "endMs": 3118
             }
@@ -253,7 +253,7 @@
               "endMs": 4322
             },
             {
-              "text": "الدنيا",
+              "text": "الدنيا.",
               "startMs": 4362,
               "endMs": 4722
             }
@@ -294,7 +294,7 @@
               "endMs": 2153
             },
             {
-              "text": "«كَفَرناحوم",
+              "text": "«كفرناحوم».",
               "startMs": 2193,
               "endMs": 2873
             }
@@ -302,61 +302,14 @@
           "spoken": "الولد اسمه زين. وهاد فيلم «كَفَرناحوم»."
         }
       ],
-      "estSeconds": 20,
+      "estSeconds": 20.0,
       "visual": {
         "type": "remotion",
-        "component": "HookMorph",
-        "props": {},
-        "plan": "retime every morph to the spoken word (dot, Zain + judge, empty certificate, gavel, answer, his name)"
+        "component": "Ep7Hook",
+        "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:05.535Z",
-          "what": "voice-chapter",
-          "line": "c0-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_1"
-        },
-        {
-          "at": "2026-12-27T18:14:05.652Z",
-          "what": "voice-chapter",
-          "line": "c0-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_1"
-        },
-        {
-          "at": "2026-12-27T18:14:05.761Z",
-          "what": "voice-chapter",
-          "line": "c0-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_1"
-        },
-        {
-          "at": "2026-12-27T18:14:13.455Z",
-          "what": "voice-chapter",
-          "line": "c0-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_2"
-        },
-        {
-          "at": "2026-12-27T18:14:13.563Z",
-          "what": "voice-chapter",
-          "line": "c0-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B02",
@@ -458,7 +411,7 @@
               "endMs": 7076
             },
             {
-              "text": "كله",
+              "text": "كله.",
               "startMs": 7156,
               "endMs": 7396
             }
@@ -469,25 +422,34 @@
       "estSeconds": 7.8,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "القصة مش حقيقية",
-          "sub": "بس الولاد حقيقيين"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/zain_face_1.mp4",
+              "ms": 1215
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/zain_face_2.mp4",
+              "ms": 1257
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/zain_face_3.mp4",
+              "ms": 965
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/zain_face_4.mp4",
+              "ms": 2298
+            }
+          ],
+          "title": "القصة مش حقيقية",
+          "sub": "بس الولاد حقيقيين",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "zain_face"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:13.694Z",
-          "what": "voice-chapter",
-          "line": "c0-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B03",
@@ -564,7 +526,7 @@
               "endMs": 4020
             },
             {
-              "text": "السؤال",
+              "text": "السؤال.",
               "startMs": 4060,
               "endMs": 4500
             }
@@ -582,17 +544,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:19.727Z",
-          "what": "voice-chapter",
-          "line": "c0-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B04",
@@ -649,7 +601,7 @@
               "endMs": 2702
             },
             {
-              "text": "النهاية",
+              "text": "النهاية.",
               "startMs": 2742,
               "endMs": 3182
             }
@@ -667,17 +619,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:19.834Z",
-          "what": "voice-chapter",
-          "line": "c0-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B05",
@@ -739,7 +681,7 @@
               "endMs": 4101
             },
             {
-              "text": "ببساطة",
+              "text": "ببساطة.",
               "startMs": 4181,
               "endMs": 4741
             }
@@ -754,17 +696,7 @@
         "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:19.946Z",
-          "what": "voice-chapter",
-          "line": "c0-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B06",
@@ -831,7 +763,7 @@
               "endMs": 4647
             },
             {
-              "text": "ببيروت",
+              "text": "ببيروت.",
               "startMs": 4727,
               "endMs": 5207
             }
@@ -842,25 +774,30 @@
       "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "بيروت",
-          "sub": "حارة فقيرة"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/beirut_1.mp4",
+              "ms": 1925
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/beirut_2.mp4",
+              "ms": 1590
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/beirut_3.mp4",
+              "ms": 1508
+            }
+          ],
+          "title": "بيروت",
+          "sub": "حارة فقيرة",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
-        "plan": "3D: flight over the alleys at dusk, down to his window"
+        "film": "beirut"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:27.588Z",
-          "what": "voice-chapter",
-          "line": "c1-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B07",
@@ -927,7 +864,7 @@
               "endMs": 4367
             },
             {
-              "text": "شرشف",
+              "text": "شرشف.",
               "startMs": 4447,
               "endMs": 4927
             }
@@ -938,25 +875,26 @@
       "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "غرفة وحدة",
-          "sub": "للكل"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/family_room_1.mp4",
+              "ms": 1798
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/family_room_2.mp4",
+              "ms": 1298
+            }
+          ],
+          "title": "غرفة وحدة",
+          "sub": "للكل",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "family_room"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:27.704Z",
-          "what": "voice-chapter",
-          "line": "c1-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B08",
@@ -1033,7 +971,7 @@
               "endMs": 4629
             },
             {
-              "text": "موجود",
+              "text": "موجود.",
               "startMs": 4669,
               "endMs": 5189
             }
@@ -1056,17 +994,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:27.820Z",
-          "what": "voice-chapter",
-          "line": "c1-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B09",
@@ -1123,7 +1051,7 @@
               "endMs": 2645
             },
             {
-              "text": "البيت",
+              "text": "البيت.",
               "startMs": 2685,
               "endMs": 3045
             }
@@ -1141,17 +1069,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:34.926Z",
-          "what": "voice-chapter",
-          "line": "c1-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B10",
@@ -1238,7 +1156,7 @@
               "endMs": 5652
             },
             {
-              "text": "إخوته",
+              "text": "إخوته.",
               "startMs": 5732,
               "endMs": 6052
             }
@@ -1249,25 +1167,30 @@
       "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "بيشتغل",
-          "sub": "من الصبح"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/gas_canister_1.mp4",
+              "ms": 1590
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/gas_canister_2.mp4",
+              "ms": 1965
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/gas_canister_3.mp4",
+              "ms": 1383
+            }
+          ],
+          "title": "بيشتغل",
+          "sub": "من الصبح",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "gas_canister"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:35.044Z",
-          "what": "voice-chapter",
-          "line": "c1-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B11",
@@ -1339,7 +1262,7 @@
               "endMs": 5308
             },
             {
-              "text": "جديدة",
+              "text": "جديدة.",
               "startMs": 5348,
               "endMs": 5708
             }
@@ -1360,17 +1283,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:35.163Z",
-          "what": "voice-chapter",
-          "line": "c1-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B12",
@@ -1432,7 +1345,7 @@
               "endMs": 4555
             },
             {
-              "text": "مصاري",
+              "text": "مصاري.",
               "startMs": 4635,
               "endMs": 4955
             }
@@ -1450,17 +1363,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:41.799Z",
-          "what": "voice-chapter",
-          "line": "c1-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B13",
@@ -1537,7 +1440,7 @@
               "endMs": 4336
             },
             {
-              "text": "ياكلوا",
+              "text": "ياكلوا.",
               "startMs": 4416,
               "endMs": 4736
             }
@@ -1555,17 +1458,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:41.912Z",
-          "what": "voice-chapter",
-          "line": "c1-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B14",
@@ -1642,7 +1535,7 @@
               "endMs": 4328
             },
             {
-              "text": "كمان",
+              "text": "كمان.",
               "startMs": 4408,
               "endMs": 4728
             }
@@ -1653,25 +1546,15 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "TitleCard",
         "props": {
-          "text": "بدّه يتعلّم",
-          "sub": "ويضل يشتغل"
-        },
-        "film": "school_kids"
+          "line": "يروح على المدرسة… ويضل يشتغل",
+          "highlight": "المدرسة",
+          "kicker": "طلب صغير"
+        }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:42.025Z",
-          "what": "voice-chapter",
-          "line": "c1-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B15",
@@ -1738,7 +1621,7 @@
               "endMs": 4414
             },
             {
-              "text": "أحسن",
+              "text": "أحسن.",
               "startMs": 4454,
               "endMs": 4814
             }
@@ -1765,17 +1648,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:48.877Z",
-          "what": "voice-chapter",
-          "line": "c1-10",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B16",
@@ -1852,7 +1725,7 @@
               "endMs": 4938
             },
             {
-              "text": "خسارة",
+              "text": "خسارة.",
               "startMs": 4978,
               "endMs": 5338
             }
@@ -1870,17 +1743,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:48.995Z",
-          "what": "voice-chapter",
-          "line": "c1-11",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B17",
@@ -1952,7 +1815,7 @@
               "endMs": 4689
             },
             {
-              "text": "سَحَر",
+              "text": "سحر.",
               "startMs": 5009,
               "endMs": 5409
             }
@@ -1963,25 +1826,26 @@
       "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "سحر",
-          "sub": "أخته"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/zain_sahar_1.mp4",
+              "ms": 1258
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/zain_sahar_2.mp4",
+              "ms": 2340
+            }
+          ],
+          "title": "سحر",
+          "sub": "أخته",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "zain_sahar"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:49.111Z",
-          "what": "voice-chapter",
-          "line": "c1-12",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B18",
@@ -1998,7 +1862,7 @@
           },
           "words": [
             {
-              "text": "سَحَر",
+              "text": "سحر",
               "startMs": 280,
               "endMs": 520
             },
@@ -2038,7 +1902,7 @@
               "endMs": 3080
             },
             {
-              "text": "قلبه",
+              "text": "قلبه.",
               "startMs": 3160,
               "endMs": 3400
             }
@@ -2049,25 +1913,26 @@
       "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "سحر",
-          "sub": "11 سنة"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/sahar_face_1.mp4",
+              "ms": 1040
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/sahar_face_2.mp4",
+              "ms": 1140
+            }
+          ],
+          "title": "سحر",
+          "sub": "11 سنة",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "sahar_face"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:56.225Z",
-          "what": "voice-chapter",
-          "line": "c2-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B19",
@@ -2149,7 +2014,7 @@
               "endMs": 5313
             },
             {
-              "text": "بيجوّزوها",
+              "text": "بيجوّزوها.",
               "startMs": 5393,
               "endMs": 6033
             }
@@ -2210,7 +2075,7 @@
               "endMs": 3827
             },
             {
-              "text": "يعرف",
+              "text": "يعرف.",
               "startMs": 3867,
               "endMs": 4267
             }
@@ -2228,26 +2093,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:14:56.343Z",
-          "what": "voice-chapter",
-          "line": "c2-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_1"
-        },
-        {
-          "at": "2026-12-27T18:14:56.459Z",
-          "what": "voice-chapter",
-          "line": "c2-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B20",
@@ -2269,7 +2115,7 @@
               "endMs": 392
             },
             {
-              "text": "سَحَر",
+              "text": "سحر",
               "startMs": 419,
               "endMs": 632
             },
@@ -2334,7 +2180,7 @@
               "endMs": 5432
             },
             {
-              "text": "وحلو",
+              "text": "وحلو.",
               "startMs": 5472,
               "endMs": 5752
             }
@@ -2385,7 +2231,7 @@
               "endMs": 3398
             },
             {
-              "text": "بالعرس",
+              "text": "بالعرس.",
               "startMs": 3478,
               "endMs": 3878
             }
@@ -2393,7 +2239,7 @@
           "spoken": "تخيّل. هي بتفكّر بالأندومي، والكبار عم يفكّروا بالعرس."
         }
       ],
-      "estSeconds": 10,
+      "estSeconds": 10.0,
       "visual": {
         "type": "remotion",
         "component": "SplitVerdict",
@@ -2412,26 +2258,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:05.273Z",
-          "what": "voice-chapter",
-          "line": "c2-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_2"
-        },
-        {
-          "at": "2026-12-27T18:15:05.384Z",
-          "what": "voice-chapter",
-          "line": "c2-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B21",
@@ -2523,7 +2350,7 @@
               "endMs": 4635
             },
             {
-              "text": "أسعد",
+              "text": "أسعد.",
               "startMs": 4715,
               "endMs": 5115
             }
@@ -2531,28 +2358,29 @@
           "spoken": "فصار زين يسرقلها من الدكان كل اللي نفسها فيه. بس عشان ما تحتاج إشي من أسعد."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 7.0,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "دكان أسعد",
-          "sub": "بيسرق عشانها"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/assad_shop_1.mp4",
+              "ms": 1340
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/assad_shop_2.mp4",
+              "ms": 966
+            }
+          ],
+          "title": "دكان أسعد",
+          "sub": "بيسرق عشانها",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "assad_shop"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:05.506Z",
-          "what": "voice-chapter",
-          "line": "c2-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B22",
@@ -2619,7 +2447,7 @@
               "endMs": 5025
             },
             {
-              "text": "إيدها",
+              "text": "إيدها.",
               "startMs": 5065,
               "endMs": 5345
             }
@@ -2637,17 +2465,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:13.290Z",
-          "what": "voice-chapter",
-          "line": "c2-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B23",
@@ -2694,7 +2512,7 @@
               "endMs": 2425
             },
             {
-              "text": "فيها",
+              "text": "فيها.",
               "startMs": 2505,
               "endMs": 2745
             }
@@ -2702,27 +2520,24 @@
           "spoken": "مسح المكياج عن وجهها، وقرّر يهرب فيها."
         }
       ],
-      "estSeconds": 3,
+      "estSeconds": 3.0,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "مسحه بإيده"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/sahar_makeup_1.mp4",
+              "ms": 1423
+            }
+          ],
+          "title": "مسحه بإيده",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "sahar_makeup"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:13.396Z",
-          "what": "voice-chapter",
-          "line": "c2-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B24",
@@ -2804,7 +2619,7 @@
               "endMs": 5402
             },
             {
-              "text": "وحدة",
+              "text": "وحدة.",
               "startMs": 5562,
               "endMs": 5722
             }
@@ -2826,17 +2641,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:13.513Z",
-          "what": "voice-chapter",
-          "line": "c2-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B25",
@@ -2908,7 +2713,7 @@
               "endMs": 4451
             },
             {
-              "text": "لأسعد",
+              "text": "لأسعد.",
               "startMs": 4477,
               "endMs": 4984
             }
@@ -2974,7 +2779,7 @@
               "endMs": 3778
             },
             {
-              "text": "موتور",
+              "text": "موتور.",
               "startMs": 3818,
               "endMs": 4178
             }
@@ -2982,36 +2787,40 @@
           "spoken": "وزين بيركض وراهم وبيبكي. بس ولد على رجليه، ما بيلحق موتور."
         }
       ],
-      "estSeconds": 10,
+      "estSeconds": 10.0,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "أخدوها"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/sahar_taken_1.mp4",
+              "ms": 882
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/sahar_taken_2.mp4",
+              "ms": 923
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/sahar_taken_3.mp4",
+              "ms": 1173
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/sahar_taken_4.mp4",
+              "ms": 1007
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/sahar_taken_5.mp4",
+              "ms": 1632
+            }
+          ],
+          "title": "أخدوها",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "sahar_taken"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:21.854Z",
-          "what": "voice-chapter",
-          "line": "c2-10",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_4"
-        },
-        {
-          "at": "2026-12-27T18:15:21.965Z",
-          "what": "voice-chapter",
-          "line": "c2-11",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B26",
@@ -3093,7 +2902,7 @@
               "endMs": 5062
             },
             {
-              "text": "رجع",
+              "text": "رجع.",
               "startMs": 5262,
               "endMs": 5462
             }
@@ -3104,23 +2913,11 @@
       "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
-        "props": {
-          "text": "البيت اللي ما بيحمي أخته… مش بيت"
-        }
+        "component": "Ep7Home",
+        "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:22.084Z",
-          "what": "voice-chapter",
-          "line": "c2-12",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B27",
@@ -3192,7 +2989,7 @@
               "endMs": 4453
             },
             {
-              "text": "لعبة",
+              "text": "لعبة.",
               "startMs": 4507,
               "endMs": 4720
             }
@@ -3203,26 +3000,30 @@
       "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "مدينة ملاهي",
-          "sub": "ونام جوّا لعبة"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/luna_park_1.mp4",
+              "ms": 2342
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/luna_park_2.mp4",
+              "ms": 882
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/luna_park_3.mp4",
+              "ms": 1467
+            }
+          ],
+          "title": "مدينة ملاهي",
+          "sub": "ونام جوّا لعبة",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
-        "film": "luna_park",
-        "plan": "3D: ferris wheel at night, tiny Zain under it"
+        "film": "luna_park"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:29.549Z",
-          "what": "voice-chapter",
-          "line": "c3-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B28",
@@ -3284,7 +3085,7 @@
               "endMs": 3530
             },
             {
-              "text": "كتير",
+              "text": "كتير.",
               "startMs": 3610,
               "endMs": 3930
             }
@@ -3365,7 +3166,7 @@
               "endMs": 4975
             },
             {
-              "text": "بيصرف",
+              "text": "بيصرف.",
               "startMs": 5055,
               "endMs": 5455
             }
@@ -3392,26 +3193,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:29.661Z",
-          "what": "voice-chapter",
-          "line": "c3-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_1"
-        },
-        {
-          "at": "2026-12-27T18:15:29.778Z",
-          "what": "voice-chapter",
-          "line": "c3-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B29",
@@ -3483,7 +3265,7 @@
               "endMs": 4458
             },
             {
-              "text": "جوعان",
+              "text": "جوعان.",
               "startMs": 4538,
               "endMs": 4938
             }
@@ -3494,23 +3276,30 @@
       "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "هم بيلعبوا… وهو جوعان"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/watching_1.mp4",
+              "ms": 923
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/watching_2.mp4",
+              "ms": 1467
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/watching_3.mp4",
+              "ms": 1300
+            }
+          ],
+          "title": "هم بيلعبوا",
+          "sub": "وهو جوعان",
+          "credit": "Capernaum · Nadine Labaki (2018)"
+        },
+        "film": "watching"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:37.747Z",
-          "what": "voice-chapter",
-          "line": "c3-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B30",
@@ -3577,7 +3366,7 @@
               "endMs": 4340
             },
             {
-              "text": "أوراق",
+              "text": "أوراق.",
               "startMs": 4420,
               "endMs": 4820
             }
@@ -3588,25 +3377,30 @@
       "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "رحيل",
-          "sub": "كمان بدون أوراق"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/rahil_1.mp4",
+              "ms": 1673
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/rahil_2.mp4",
+              "ms": 1298
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/rahil_3.mp4",
+              "ms": 1048
+            }
+          ],
+          "title": "رحيل",
+          "sub": "كمان بدون أوراق",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "rahil"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:37.861Z",
-          "what": "voice-chapter",
-          "line": "c3-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B31",
@@ -3683,7 +3477,7 @@
               "endMs": 4568
             },
             {
-              "text": "يطردوها",
+              "text": "يطردوها.",
               "startMs": 4608,
               "endMs": 5128
             }
@@ -3694,25 +3488,30 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "يوناس",
-          "sub": "مخبّى عن الكل"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/yonas_1.mp4",
+              "ms": 966
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/yonas_2.mp4",
+              "ms": 1175
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/yonas_3.mp4",
+              "ms": 1300
+            }
+          ],
+          "title": "يوناس",
+          "sub": "مخبّى عن الكل",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "yonas"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:37.976Z",
-          "what": "voice-chapter",
-          "line": "c3-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B32",
@@ -3779,7 +3578,7 @@
               "endMs": 4551
             },
             {
-              "text": "دافي",
+              "text": "دافي.",
               "startMs": 4591,
               "endMs": 4951
             }
@@ -3840,7 +3639,7 @@
               "endMs": 3074
             },
             {
-              "text": "بسنين",
+              "text": "بسنين.",
               "startMs": 3194,
               "endMs": 3554
             }
@@ -3858,26 +3657,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:44.767Z",
-          "what": "voice-chapter",
-          "line": "c3-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_3"
-        },
-        {
-          "at": "2026-12-27T18:15:44.874Z",
-          "what": "voice-chapter",
-          "line": "c3-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B33",
@@ -3964,7 +3744,7 @@
               "endMs": 4931
             },
             {
-              "text": "المطعم",
+              "text": "المطعم.",
               "startMs": 5011,
               "endMs": 5411
             }
@@ -3975,25 +3755,30 @@
       "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "عيد ميلاد",
-          "sub": "ببقايا كيكة"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/birthday_1.mp4",
+              "ms": 1759
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/birthday_2.mp4",
+              "ms": 1300
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/birthday_3.mp4",
+              "ms": 1298
+            }
+          ],
+          "title": "عيد ميلاد",
+          "sub": "ببقايا كيكة",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "birthday"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:44.995Z",
-          "what": "voice-chapter",
-          "line": "c3-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B34",
@@ -4080,7 +3865,7 @@
               "endMs": 5586
             },
             {
-              "text": "انعكاسها",
+              "text": "انعكاسها.",
               "startMs": 5666,
               "endMs": 6226
             }
@@ -4161,7 +3946,7 @@
               "endMs": 4926
             },
             {
-              "text": "غيره",
+              "text": "غيره.",
               "startMs": 5046,
               "endMs": 5246
             }
@@ -4172,34 +3957,11 @@
       "estSeconds": 12.6,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
-        "props": {
-          "text": "طفولته… بمراية",
-          "sub": "من بيت غيره"
-        },
-        "plan": "morph: mirror on the sill, cartoon light on two small silhouettes (our own drawing, no real cartoon)"
+        "component": "Ep7Mirror",
+        "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:54.130Z",
-          "what": "voice-chapter",
-          "line": "c3-10",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_4"
-        },
-        {
-          "at": "2026-12-27T18:15:54.252Z",
-          "what": "voice-chapter",
-          "line": "c3-11",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B35",
@@ -4276,7 +4038,7 @@
               "endMs": 4613
             },
             {
-              "text": "أيامه",
+              "text": "أيامه.",
               "startMs": 4653,
               "endMs": 5093
             }
@@ -4294,17 +4056,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:15:54.368Z",
-          "what": "voice-chapter",
-          "line": "c3-12",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B36",
@@ -4371,7 +4123,7 @@
               "endMs": 5095
             },
             {
-              "text": "بيعرف",
+              "text": "بيعرف.",
               "startMs": 5175,
               "endMs": 5575
             }
@@ -4432,7 +4184,7 @@
               "endMs": 3264
             },
             {
-              "text": "منها",
+              "text": "منها.",
               "startMs": 3344,
               "endMs": 3584
             }
@@ -4443,33 +4195,37 @@
       "estSeconds": 9.1,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "ما رجعت"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/rahil_arrest_1.mp4",
+              "ms": 1091
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/rahil_arrest_2.mp4",
+              "ms": 924
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/rahil_arrest_3.mp4",
+              "ms": 674
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/rahil_arrest_4.mp4",
+              "ms": 883
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/rahil_arrest_5.mp4",
+              "ms": 1133
+            }
+          ],
+          "title": "ما رجعت",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "rahil_arrest"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:01.266Z",
-          "what": "voice-chapter",
-          "line": "c4-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_1"
-        },
-        {
-          "at": "2026-12-27T18:16:01.377Z",
-          "what": "voice-chapter",
-          "line": "c4-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B37",
@@ -4521,7 +4277,7 @@
               "endMs": 2305
             },
             {
-              "text": "الجوع",
+              "text": "الجوع.",
               "startMs": 2385,
               "endMs": 2705
             }
@@ -4532,25 +4288,22 @@
       "estSeconds": 3.5,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "لحاله",
-          "sub": "مع طفل جوعان"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/zain_yonas_1.mp4",
+              "ms": 2215
+            }
+          ],
+          "title": "لحاله",
+          "sub": "مع طفل جوعان",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "zain_yonas"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:01.484Z",
-          "what": "voice-chapter",
-          "line": "c4-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B38",
@@ -4607,43 +4360,13 @@
               "endMs": 3468
             },
             {
-              "text": "سكر",
+              "text": "سكر.",
               "startMs": 3508,
               "endMs": 3908
             }
           ],
           "spoken": "خلص الأكل؟ بيطلّع تلج من الفريزر، وبيرش عليه سكر."
-        }
-      ],
-      "estSeconds": 3.9,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "line": "تلج… وعليه سكر",
-          "highlight": "سكر"
         },
-        "plan": "BOARD+MORPH 1/4: ice cube"
-      },
-      "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:08.283Z",
-          "what": "voice-chapter",
-          "line": "c4-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_2"
-        }
-      ]
-    },
-    {
-      "id": "B39",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
-      "lines": [
         {
           "id": "c4-5",
           "text": "ما في عرباية؟ بياخد لوح تزلّج، وبيربط عليه طنجرة، وبيجرّ يوناس بالشارع.",
@@ -4708,43 +4431,13 @@
               "endMs": 4508
             },
             {
-              "text": "بالشارع",
+              "text": "بالشارع.",
               "startMs": 4588,
               "endMs": 5068
             }
           ],
           "spoken": "ما في عرباية؟ بياخد لوح تزلّج، وبيربط عليه طنجرة، وبيجرّ يوناس بالشارع."
-        }
-      ],
-      "estSeconds": 5.2,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "line": "طنجرة على لوح تزلّج",
-          "highlight": "طنجرة"
         },
-        "plan": "BOARD+MORPH 2/4: cube turns into the pot on wheels"
-      },
-      "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:08.400Z",
-          "what": "voice-chapter",
-          "line": "c4-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_2"
-        }
-      ]
-    },
-    {
-      "id": "B40",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
-      "lines": [
         {
           "id": "c4-6",
           "text": "في منظمة بتوزّع أكل للاجئين السوريين؟ بيسهر طول الليل، يتدرّب على لهجتهم.",
@@ -4809,7 +4502,7 @@
               "endMs": 4980
             },
             {
-              "text": "لهجتهم",
+              "text": "لهجتهم.",
               "startMs": 5060,
               "endMs": 5540
             }
@@ -4880,52 +4573,13 @@
               "endMs": 4096
             },
             {
-              "text": "ياكل",
+              "text": "ياكل.",
               "startMs": 4176,
               "endMs": 4576
             }
           ],
           "spoken": "يعني ولد لبناني، ببلده، لازم يعمل حاله من بلد تانية عشان ياكل."
-        }
-      ],
-      "estSeconds": 10.4,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "line": "لبناني… ولازم يعمل حاله من بلد تانية",
-          "highlight": "من بلد تانية"
         },
-        "plan": "BOARD+MORPH 3/4: pot turns into the aid box, two speech bubbles"
-      },
-      "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:08.523Z",
-          "what": "voice-chapter",
-          "line": "c4-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_2"
-        },
-        {
-          "at": "2026-12-27T18:16:15.463Z",
-          "what": "voice-chapter",
-          "line": "c4-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_3"
-        }
-      ]
-    },
-    {
-      "id": "B41",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
-      "lines": [
         {
           "id": "c4-8",
           "text": "والناس بتمرق من جنبهم. عادي، كأنهم حيطة.",
@@ -4965,42 +4619,13 @@
               "endMs": 2551
             },
             {
-              "text": "حيطة",
+              "text": "حيطة.",
               "startMs": 2631,
               "endMs": 2871
             }
           ],
           "spoken": "والناس بتمرق من جنبهم. عادي، كأنهم حيطة."
-        }
-      ],
-      "estSeconds": 3,
-      "visual": {
-        "type": "remotion",
-        "component": "MoodScene",
-        "props": {
-          "text": "كأنهم حيطة"
         },
-        "plan": "BOARD+MORPH 4/4: box turns into passers-by, they turn into a wall, then pull back to the whole path"
-      },
-      "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:15.573Z",
-          "what": "voice-chapter",
-          "line": "c4-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_3"
-        }
-      ]
-    },
-    {
-      "id": "B42",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
-      "lines": [
         {
           "id": "c4-9",
           "text": "ولما سكّرت كل الأبواب، رجع للإشي الوحيد اللي علّموه ياه أهله. الوصفة المزوّرة.",
@@ -5070,7 +4695,7 @@
               "endMs": 4879
             },
             {
-              "text": "المزوّرة",
+              "text": "المزوّرة.",
               "startMs": 4959,
               "endMs": 5599
             }
@@ -5078,30 +4703,17 @@
           "spoken": "ولما سكّرت كل الأبواب، رجع للإشي الوحيد اللي علّموه ياه أهله. الوصفة المزوّرة."
         }
       ],
-      "estSeconds": 5.7,
+      "estSeconds": 28.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "line": "الإشي الوحيد اللي علّموه ياه أهله",
-          "highlight": "أهله"
-        }
+        "component": "Ep7Board",
+        "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:15.698Z",
-          "what": "voice-chapter",
-          "line": "c4-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B43",
+      "id": "B39",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
@@ -5175,7 +4787,7 @@
               "endMs": 4389
             },
             {
-              "text": "هون",
+              "text": "هون.",
               "startMs": 4429,
               "endMs": 4629
             }
@@ -5186,27 +4798,24 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "ليرة فوق ليرة"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/zain_street_1.mp4",
+              "ms": 3507
+            }
+          ],
+          "title": "ليرة فوق ليرة",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "zain_street"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:23.439Z",
-          "what": "voice-chapter",
-          "line": "c4-10",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_4"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B44",
+      "id": "B40",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
@@ -5280,7 +4889,7 @@
               "endMs": 5921
             },
             {
-              "text": "جوّا",
+              "text": "جوّا.",
               "startMs": 6001,
               "endMs": 6401
             }
@@ -5291,28 +4900,33 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "مسكّر بجنزير",
-          "sub": "والمصاري جوّا"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/locked_shack_1.mp4",
+              "ms": 924
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/locked_shack_2.mp4",
+              "ms": 924
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/locked_shack_3.mp4",
+              "ms": 966
+            }
+          ],
+          "title": "مسكّر بجنزير",
+          "sub": "والمصاري جوّا",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "locked_shack"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:23.565Z",
-          "what": "voice-chapter",
-          "line": "c4-11",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_4"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B45",
+      "id": "B41",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
@@ -5391,7 +5005,7 @@
               "endMs": 5387
             },
             {
-              "text": "وراه",
+              "text": "وراه.",
               "startMs": 5467,
               "endMs": 5707
             }
@@ -5467,7 +5081,7 @@
               "endMs": 5407
             },
             {
-              "text": "أخده",
+              "text": "أخده.",
               "startMs": 5527,
               "endMs": 5807
             }
@@ -5478,36 +5092,40 @@
       "estSeconds": 11.7,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "ما قدر"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/leaving_yonas_1.mp4",
+              "ms": 1632
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/leaving_yonas_2.mp4",
+              "ms": 1548
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/leaving_yonas_3.mp4",
+              "ms": 966
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/leaving_yonas_4.mp4",
+              "ms": 882
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/leaving_yonas_5.mp4",
+              "ms": 966
+            }
+          ],
+          "title": "ما قدر",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "leaving_yonas"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:23.688Z",
-          "what": "voice-chapter",
-          "line": "c4-12",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_4"
-        },
-        {
-          "at": "2026-12-27T18:16:33.174Z",
-          "what": "voice-chapter",
-          "line": "c4-13",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_5"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B46",
+      "id": "B42",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
@@ -5596,7 +5214,7 @@
               "endMs": 5690
             },
             {
-              "text": "غيره",
+              "text": "غيره.",
               "startMs": 5810,
               "endMs": 6010
             }
@@ -5604,7 +5222,7 @@
           "spoken": "انتبه لهاي اللحظة. أهله الكبار تخلّوا عن بنتهم. وهو طفل، ومش قادر يتخلّى عن ابن غيره."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 7.0,
       "visual": {
         "type": "remotion",
         "component": "SplitVerdict",
@@ -5622,20 +5240,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:33.299Z",
-          "what": "voice-chapter",
-          "line": "c4-14",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_5"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B47",
+      "id": "B43",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
@@ -5709,7 +5317,7 @@
               "endMs": 5434
             },
             {
-              "text": "لزين",
+              "text": "لزين.",
               "startMs": 5514,
               "endMs": 5834
             }
@@ -5720,28 +5328,25 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "أسبرو",
-          "sub": "مهرّب"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/aspro_1.mp4",
+              "ms": 1548
+            }
+          ],
+          "title": "أسبرو",
+          "sub": "مهرّب",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "aspro"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:33.422Z",
-          "what": "voice-chapter",
-          "line": "c4-15",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_5"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B48",
+      "id": "B44",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
@@ -5810,7 +5415,7 @@
               "endMs": 4872
             },
             {
-              "text": "لهون",
+              "text": "لهون.",
               "startMs": 4992,
               "endMs": 5272
             }
@@ -5821,27 +5426,32 @@
       "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "مين وصّله لهون؟"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/goodbye_1.mp4",
+              "ms": 1257
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/goodbye_2.mp4",
+              "ms": 466
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/goodbye_3.mp4",
+              "ms": 1632
+            }
+          ],
+          "title": "مين وصّله لهون؟",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "goodbye"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:38.667Z",
-          "what": "voice-chapter",
-          "line": "c4-16",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_6"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B49",
+      "id": "B45",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الورقة",
@@ -5900,7 +5510,7 @@
               "endMs": 3905
             },
             {
-              "text": "هو",
+              "text": "هو.",
               "startMs": 4025,
               "endMs": 4145
             }
@@ -5971,7 +5581,7 @@
               "endMs": 3460
             },
             {
-              "text": "الأوراق",
+              "text": "الأوراق.",
               "startMs": 3540,
               "endMs": 4020
             }
@@ -5989,33 +5599,13 @@
             "الاسم: ؟",
             "الصورة: ؟"
           ]
-        },
-        "plan": "morph: the empty certificate from the hook comes back"
+        }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:48.482Z",
-          "what": "voice-chapter",
-          "line": "c5-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_1"
-        },
-        {
-          "at": "2026-12-27T18:16:48.594Z",
-          "what": "voice-chapter",
-          "line": "c5-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B50",
+      "id": "B46",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الورقة",
@@ -6104,7 +5694,7 @@
               "endMs": 5853
             },
             {
-              "text": "موجود",
+              "text": "موجود.",
               "startMs": 5893,
               "endMs": 6333
             }
@@ -6112,33 +5702,28 @@
           "spoken": "وأبوه فرجاه كل اللي عندهم. ورق إيجار، وورق مستشفى. ولا ورقة وحدة بتحكي إنه زين موجود."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 7.0,
       "visual": {
         "type": "remotion",
-        "component": "Checklist",
+        "component": "FilmReel",
         "props": {
-          "title": "الأوراق اللي بالبيت",
-          "items": [
-            "ورق إيجار",
-            "ورق مستشفى"
-          ]
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/father_1.mp4",
+              "ms": 1632
+            }
+          ],
+          "title": "ورق إيجار",
+          "sub": "وورق مستشفى",
+          "credit": "Capernaum · Nadine Labaki (2018)"
+        },
+        "film": "father"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:48.717Z",
-          "what": "voice-chapter",
-          "line": "c5-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B51",
+      "id": "B47",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الورقة",
@@ -6192,7 +5777,7 @@
               "endMs": 3663
             },
             {
-              "text": "بالمستشفى",
+              "text": "بالمستشفى؟",
               "startMs": 3743,
               "endMs": 4303
             }
@@ -6209,20 +5794,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:56.590Z",
-          "what": "voice-chapter",
-          "line": "c5-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B52",
+      "id": "B48",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الورقة",
@@ -6236,17 +5811,17 @@
           },
           "words": [
             {
-              "text": "سَحَر.",
+              "text": "سحر.",
               "startMs": 218,
               "endMs": 1018
             },
             {
-              "text": "سَحَر",
+              "text": "سحر",
               "startMs": 1058,
               "endMs": 1338
             },
             {
-              "text": "ماتت",
+              "text": "ماتت.",
               "startMs": 1498,
               "endMs": 1818
             }
@@ -6263,20 +5838,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:56.698Z",
-          "what": "voice-chapter",
-          "line": "c5-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B53",
+      "id": "B49",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الورقة",
@@ -6350,46 +5915,13 @@
               "endMs": 5767
             },
             {
-              "text": "أوراق",
+              "text": "أوراق.",
               "startMs": 6007,
               "endMs": 6247
             }
           ],
           "spoken": "حملت وهي طفلة، ونزفت. ووصلت لباب المستشفى، وما دخّلوها. لأنه ما معها أوراق."
-        }
-      ],
-      "estSeconds": 5.7,
-      "visual": {
-        "type": "remotion",
-        "component": "DocumentCard",
-        "props": {
-          "header": "باب المستشفى",
-          "lines": [
-            "طفلة حامل · نزيف",
-            "الأوراق: ما في"
-          ],
-          "stamp": "ممنوع الدخول"
-        }
-      },
-      "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:16:56.819Z",
-          "what": "voice-chapter",
-          "line": "c5-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_2"
-        }
-      ]
-    },
-    {
-      "id": "B54",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٥ · الورقة",
-      "lines": [
+        },
         {
           "id": "c5-7",
           "text": "نفس الورقة الناقصة. منعت زين يسافر، ومنعت أخته تعيش.",
@@ -6439,7 +5971,7 @@
               "endMs": 3828
             },
             {
-              "text": "تعيش",
+              "text": "تعيش.",
               "startMs": 3908,
               "endMs": 4308
             }
@@ -6447,39 +5979,17 @@
           "spoken": "نفس الورقة الناقصة. منعت زين يسافر، ومنعت أخته تعيش."
         }
       ],
-      "estSeconds": 3.9,
+      "estSeconds": 9.6,
       "visual": {
         "type": "remotion",
-        "component": "SplitVerdict",
-        "props": {
-          "left": {
-            "who": "زين",
-            "verdict": "ما بيقدر يسافر",
-            "ok": false
-          },
-          "right": {
-            "who": "سحر",
-            "verdict": "ما قدرت تعيش",
-            "ok": false
-          },
-          "question": "نفس الورقة"
-        }
+        "component": "Ep7Door",
+        "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:03.805Z",
-          "what": "voice-chapter",
-          "line": "c5-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B55",
+      "id": "B50",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الورقة",
@@ -6543,7 +6053,7 @@
               "endMs": 4561
             },
             {
-              "text": "سنين",
+              "text": "سنين.",
               "startMs": 4641,
               "endMs": 4881
             }
@@ -6554,27 +6064,28 @@
       "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "خمس سنين"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/zain_court_1.mp4",
+              "ms": 1215
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/zain_court_2.mp4",
+              "ms": 3950
+            }
+          ],
+          "title": "خمس سنين",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "zain_court"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:03.927Z",
-          "what": "voice-chapter",
-          "line": "c5-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B56",
+      "id": "B51",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -6643,7 +6154,7 @@
               "endMs": 5491
             },
             {
-              "text": "سَحَر",
+              "text": "سحر.",
               "startMs": 5531,
               "endMs": 5891
             }
@@ -6654,28 +6165,25 @@
       "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "خبر",
-          "sub": "رح تسمّيها سحر"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/mother_1.mp4",
+              "ms": 1340
+            }
+          ],
+          "title": "خبر",
+          "sub": "رح تسمّيها سحر",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
-        "film": "mother_visit"
+        "film": "mother"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:10.529Z",
-          "what": "voice-chapter",
-          "line": "c6-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B57",
+      "id": "B52",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -6729,7 +6237,7 @@
               "endMs": 3300
             },
             {
-              "text": "بداله",
+              "text": "بداله.",
               "startMs": 3380,
               "endMs": 3700
             }
@@ -6747,20 +6255,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:10.641Z",
-          "what": "voice-chapter",
-          "line": "c6-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B58",
+      "id": "B53",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -6824,7 +6322,7 @@
               "endMs": 3366
             },
             {
-              "text": "تانية",
+              "text": "تانية.",
               "startMs": 3406,
               "endMs": 3766
             }
@@ -6841,20 +6339,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:10.751Z",
-          "what": "voice-chapter",
-          "line": "c6-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B59",
+      "id": "B54",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -6923,7 +6411,7 @@
               "endMs": 4381
             },
             {
-              "text": "السجن",
+              "text": "السجن.",
               "startMs": 4421,
               "endMs": 4781
             }
@@ -6934,28 +6422,29 @@
       "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "على الهوا",
-          "sub": "من جوّا السجن"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/prison_call_1.mp4",
+              "ms": 2298
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/prison_call_2.mp4",
+              "ms": 1132
+            }
+          ],
+          "title": "على الهوا",
+          "sub": "من جوّا السجن",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "prison_call"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:17.294Z",
-          "what": "voice-chapter",
-          "line": "c6-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B60",
+      "id": "B55",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -7034,7 +6523,7 @@
               "endMs": 5311
             },
             {
-              "text": "الضرب",
+              "text": "الضرب.",
               "startMs": 5391,
               "endMs": 5791
             }
@@ -7052,20 +6541,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:17.413Z",
-          "what": "voice-chapter",
-          "line": "c6-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B61",
+      "id": "B56",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -7124,7 +6603,7 @@
               "endMs": 3339
             },
             {
-              "text": "يجيبه",
+              "text": "يجيبه.",
               "startMs": 3419,
               "endMs": 3739
             }
@@ -7135,26 +6614,17 @@
       "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "TitleCard",
         "props": {
-          "text": "اللي مش قادر يربّي ولد… لا يجيبه"
+          "line": "اللي مش قادر يربّي ولد… لا يجيبه",
+          "highlight": "لا يجيبه"
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:17.522Z",
-          "what": "voice-chapter",
-          "line": "c6-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B62",
+      "id": "B57",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -7198,7 +6668,7 @@
               "endMs": 2980
             },
             {
-              "text": "فيها",
+              "text": "فيها.",
               "startMs": 3060,
               "endMs": 3300
             }
@@ -7206,30 +6676,31 @@
           "spoken": "وهيك وصلنا للمحكمة، وللجملة اللي بلّشنا فيها."
         }
       ],
-      "estSeconds": 3,
+      "estSeconds": 3.0,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "المحكمة"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/plea_1.mp4",
+              "ms": 1800
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/plea_2.mp4",
+              "ms": 3950
+            }
+          ],
+          "title": "المحكمة",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
-        "film": "courtroom"
+        "film": "plea"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:26.761Z",
-          "what": "voice-chapter",
-          "line": "c6-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B63",
+      "id": "B58",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -7318,7 +6789,7 @@
               "endMs": 5395
             },
             {
-              "text": "تانيين",
+              "text": "تانيين.",
               "startMs": 5435,
               "endMs": 5875
             }
@@ -7404,7 +6875,7 @@
               "endMs": 4329
             },
             {
-              "text": "حياته",
+              "text": "حياته.",
               "startMs": 4409,
               "endMs": 4809
             }
@@ -7426,29 +6897,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:26.878Z",
-          "what": "voice-chapter",
-          "line": "c6-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_3"
-        },
-        {
-          "at": "2026-12-27T18:17:26.991Z",
-          "what": "voice-chapter",
-          "line": "c6-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B64",
+      "id": "B59",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -7502,7 +6954,7 @@
               "endMs": 3022
             },
             {
-              "text": "كله",
+              "text": "كله.",
               "startMs": 3102,
               "endMs": 3342
             }
@@ -7573,7 +7025,7 @@
               "endMs": 3635
             },
             {
-              "text": "بهالقسوة",
+              "text": "بهالقسوة؟",
               "startMs": 3675,
               "endMs": 4195
             }
@@ -7584,37 +7036,14 @@
       "estSeconds": 9.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "line": "إذا مش قادر تأمّن حياة كريمة… صح تجيبهم؟",
-          "highlight": "صح تجيبهم؟",
-          "kicker": "سؤال الفيلم"
-        }
+        "component": "Ep7Question",
+        "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:34.335Z",
-          "what": "voice-chapter",
-          "line": "c6-10",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_4"
-        },
-        {
-          "at": "2026-12-27T18:17:34.445Z",
-          "what": "voice-chapter",
-          "line": "c6-11",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_4"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B65",
+      "id": "B60",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -7693,7 +7122,7 @@
               "endMs": 5232
             },
             {
-              "text": "الرزق",
+              "text": "الرزق.",
               "startMs": 5272,
               "endMs": 5632
             }
@@ -7711,20 +7140,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:34.566Z",
-          "what": "voice-chapter",
-          "line": "c6-12",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_4"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B66",
+      "id": "B61",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -7818,7 +7237,7 @@
               "endMs": 6271
             },
             {
-              "text": "معهم",
+              "text": "معهم.",
               "startMs": 6351,
               "endMs": 6591
             }
@@ -7836,20 +7255,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:44.026Z",
-          "what": "voice-chapter",
-          "line": "c6-13",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_5"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B67",
+      "id": "B62",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -7928,7 +7337,7 @@
               "endMs": 4812
             },
             {
-              "text": "للشارع",
+              "text": "للشارع.",
               "startMs": 4892,
               "endMs": 5292
             }
@@ -7946,20 +7355,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:44.147Z",
-          "what": "voice-chapter",
-          "line": "c6-14",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_5"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B68",
+      "id": "B63",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -8033,7 +7432,7 @@
               "endMs": 4142
             },
             {
-              "text": "بيته",
+              "text": "بيته.",
               "startMs": 4222,
               "endMs": 4462
             }
@@ -8052,20 +7451,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:44.262Z",
-          "what": "voice-chapter",
-          "line": "c6-15",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_5"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B69",
+      "id": "B64",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -8139,7 +7528,7 @@
               "endMs": 4294
             },
             {
-              "text": "عليه",
+              "text": "عليه.",
               "startMs": 4414,
               "endMs": 4694
             }
@@ -8165,20 +7554,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:51.862Z",
-          "what": "voice-chapter",
-          "line": "c6-16",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_6"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B70",
+      "id": "B65",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -8252,7 +7631,7 @@
               "endMs": 3704
             },
             {
-              "text": "اختارتها",
+              "text": "اختارتها.",
               "startMs": 3784,
               "endMs": 4264
             }
@@ -8263,27 +7642,28 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "دفاع الأم"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/courtroom_1.mp4",
+              "ms": 1383
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/courtroom_2.mp4",
+              "ms": 1925
+            }
+          ],
+          "title": "دفاع الأم",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
-        "film": "mother_court"
+        "film": "courtroom"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:51.973Z",
-          "what": "voice-chapter",
-          "line": "c6-17",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_6"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B71",
+      "id": "B66",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · القضية",
@@ -8347,7 +7727,7 @@
               "endMs": 4092
             },
             {
-              "text": "بنتك",
+              "text": "بنتك.",
               "startMs": 4132,
               "endMs": 4572
             }
@@ -8365,20 +7745,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:52.088Z",
-          "what": "voice-chapter",
-          "line": "c6-18",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_6"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B72",
+      "id": "B67",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الولد اللي على الإشارة",
@@ -8472,7 +7842,7 @@
               "endMs": 6231
             },
             {
-              "text": "الفيلم",
+              "text": "الفيلم.",
               "startMs": 6311,
               "endMs": 6631
             }
@@ -8490,20 +7860,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:58.932Z",
-          "what": "voice-chapter",
-          "line": "c7-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B73",
+      "id": "B68",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الولد اللي على الإشارة",
@@ -8547,42 +7907,13 @@
               "endMs": 2400
             },
             {
-              "text": "عايش",
+              "text": "عايش؟",
               "startMs": 2480,
               "endMs": 2800
             }
           ],
           "spoken": "وكانت تسأل الولاد: إنت مبسوط إنك عايش؟"
-        }
-      ],
-      "estSeconds": 3,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "line": "إنت مبسوط إنك عايش؟",
-          "highlight": "مبسوط"
-        }
-      },
-      "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:59.040Z",
-          "what": "voice-chapter",
-          "line": "c7-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_1"
-        }
-      ]
-    },
-    {
-      "id": "B74",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٧ · الولد اللي على الإشارة",
-      "lines": [
+        },
         {
           "id": "c7-3",
           "text": "وكتير منهم جاوبوا بكلمة وحدة. لأ.",
@@ -8617,7 +7948,7 @@
               "endMs": 2402
             },
             {
-              "text": "لأ",
+              "text": "لأ.",
               "startMs": 2482,
               "endMs": 2722
             }
@@ -8625,29 +7956,17 @@
           "spoken": "وكتير منهم جاوبوا بكلمة وحدة. لأ."
         }
       ],
-      "estSeconds": 2.6,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
-        "props": {
-          "text": "لأ"
-        }
+        "component": "Ep7No",
+        "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:17:59.144Z",
-          "what": "voice-chapter",
-          "line": "c7-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B75",
+      "id": "B69",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الولد اللي على الإشارة",
@@ -8711,7 +8030,7 @@
               "endMs": 4006
             },
             {
-              "text": "حقيقيين",
+              "text": "حقيقيين.",
               "startMs": 4046,
               "endMs": 4646
             }
@@ -8737,20 +8056,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:18:06.596Z",
-          "what": "voice-chapter",
-          "line": "c7-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B76",
+      "id": "B70",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الولد اللي على الإشارة",
@@ -8779,7 +8088,7 @@
               "endMs": 1502
             },
             {
-              "text": "اليونيسِف",
+              "text": "اليونيسف",
               "startMs": 1582,
               "endMs": 2142
             },
@@ -8839,7 +8148,7 @@
               "endMs": 6142
             },
             {
-              "text": "مسجّلين",
+              "text": "مسجّلين.",
               "startMs": 6222,
               "endMs": 6702
             }
@@ -8885,7 +8194,7 @@
               "endMs": 3416
             },
             {
-              "text": "موجودين",
+              "text": "موجودين.",
               "startMs": 3456,
               "endMs": 3976
             }
@@ -8893,41 +8202,17 @@
           "spoken": "مية وخمسين مليون زين. موجودين، ومش موجودين."
         }
       ],
-      "estSeconds": 10,
+      "estSeconds": 10.0,
       "visual": {
         "type": "remotion",
-        "component": "StatCounter",
-        "props": {
-          "value": 150,
-          "label": "مليون طفل تحت 5 سنين… مش مسجّلين · اليونيسف 2024",
-          "suffix": "",
-          "prefix": ""
-        }
+        "component": "Ep7Million",
+        "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:18:06.717Z",
-          "what": "voice-chapter",
-          "line": "c7-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_2"
-        },
-        {
-          "at": "2026-12-27T18:18:06.828Z",
-          "what": "voice-chapter",
-          "line": "c7-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B77",
+      "id": "B71",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الولد اللي على الإشارة",
@@ -8986,7 +8271,7 @@
               "endMs": 3371
             },
             {
-              "text": "عليها",
+              "text": "عليها.",
               "startMs": 3491,
               "endMs": 3691
             }
@@ -9047,7 +8332,7 @@
               "endMs": 3309
             },
             {
-              "text": "عملت",
+              "text": "عملت؟",
               "startMs": 3429,
               "endMs": 3709
             }
@@ -9103,7 +8388,7 @@
               "endMs": 3732
             },
             {
-              "text": "غيرنا",
+              "text": "غيرنا.",
               "startMs": 3892,
               "endMs": 4132
             }
@@ -9154,7 +8439,7 @@
               "endMs": 3385
             },
             {
-              "text": "مكانه",
+              "text": "مكانه.",
               "startMs": 3585,
               "endMs": 3945
             }
@@ -9215,7 +8500,7 @@
               "endMs": 3941
             },
             {
-              "text": "جديد",
+              "text": "جديد.",
               "startMs": 4021,
               "endMs": 4421
             }
@@ -9301,7 +8586,7 @@
               "endMs": 5037
             },
             {
-              "text": "اسمه",
+              "text": "اسمه.",
               "startMs": 5117,
               "endMs": 5357
             }
@@ -9309,73 +8594,32 @@
           "spoken": "وأصعب إشي بيومه مش الشمس ولا الجوع. إنه طول النهار، ما حدا سأله شو اسمه."
         }
       ],
-      "estSeconds": 27,
+      "estSeconds": 27.0,
       "visual": {
         "type": "remotion",
         "component": "StreetHero",
-        "props": {},
-        "plan": "stretch the beats to the voice: knock, look, green on c7-10, red on c7-11, slow push on c7-12"
+        "props": {
+          "map": [
+            [
+              164,
+              70
+            ],
+            [
+              414,
+              160
+            ],
+            [
+              589,
+              336
+            ]
+          ]
+        }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:18:14.829Z",
-          "what": "voice-chapter",
-          "line": "c7-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_3"
-        },
-        {
-          "at": "2026-12-27T18:18:14.937Z",
-          "what": "voice-chapter",
-          "line": "c7-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_3"
-        },
-        {
-          "at": "2026-12-27T18:18:15.049Z",
-          "what": "voice-chapter",
-          "line": "c7-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_3"
-        },
-        {
-          "at": "2026-12-27T18:18:22.342Z",
-          "what": "voice-chapter",
-          "line": "c7-10",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_4"
-        },
-        {
-          "at": "2026-12-27T18:18:22.462Z",
-          "what": "voice-chapter",
-          "line": "c7-11",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_4"
-        },
-        {
-          "at": "2026-12-27T18:18:22.581Z",
-          "what": "voice-chapter",
-          "line": "c7-12",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_4"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B78",
+      "id": "B72",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · أول ابتسامة",
@@ -9439,7 +8683,7 @@
               "endMs": 4394
             },
             {
-              "text": "إمه",
+              "text": "إمه.",
               "startMs": 4434,
               "endMs": 4714
             }
@@ -9450,27 +8694,28 @@
       "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "FilmReel",
         "props": {
-          "text": "رجع لحضن إمه"
+          "clips": [
+            {
+              "src": "episodes/episode-007-capernaum/film/yonas_reunion_1.mp4",
+              "ms": 1590
+            },
+            {
+              "src": "episodes/episode-007-capernaum/film/yonas_reunion_2.mp4",
+              "ms": 798
+            }
+          ],
+          "title": "رجع لحضن إمه",
+          "credit": "Capernaum · Nadine Labaki (2018)"
         },
         "film": "yonas_reunion"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:18:30.127Z",
-          "what": "voice-chapter",
-          "line": "c8-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B79",
+      "id": "B73",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · أول ابتسامة",
@@ -9529,7 +8774,7 @@
               "endMs": 4401
             },
             {
-              "text": "بحياته",
+              "text": "بحياته.",
               "startMs": 4481,
               "endMs": 4961
             }
@@ -9600,51 +8845,13 @@
               "endMs": 4004
             },
             {
-              "text": "يبتسم",
+              "text": "يبتسم.",
               "startMs": 4084,
               "endMs": 4484
             }
           ],
           "spoken": "وجهه مكشّر، زي ما عرفناه من أول الفيلم. والمصوّر طلب منه يبتسم."
-        }
-      ],
-      "estSeconds": 9.6,
-      "visual": {
-        "type": "remotion",
-        "component": "MoodScene",
-        "props": {
-          "text": "صورة هوية"
         },
-        "film": "id_photo"
-      },
-      "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:18:30.240Z",
-          "what": "voice-chapter",
-          "line": "c8-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_1"
-        },
-        {
-          "at": "2026-12-27T18:18:30.353Z",
-          "what": "voice-chapter",
-          "line": "c8-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_1"
-        }
-      ]
-    },
-    {
-      "id": "B80",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٨ · أول ابتسامة",
-      "lines": [
         {
           "id": "c8-4",
           "text": "وزين ابتسم. لأول مرة.",
@@ -9669,43 +8876,13 @@
               "endMs": 1817
             },
             {
-              "text": "مرة",
+              "text": "مرة.",
               "startMs": 1897,
               "endMs": 2217
             }
           ],
           "spoken": "وزين ابتسم. لأول مرة."
-        }
-      ],
-      "estSeconds": 1.7,
-      "visual": {
-        "type": "remotion",
-        "component": "MoodScene",
-        "props": {
-          "text": "ابتسم",
-          "sub": "لأول مرة"
         },
-        "film": "zain_smile"
-      },
-      "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:18:38.755Z",
-          "what": "voice-chapter",
-          "line": "c8-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_2"
-        }
-      ]
-    },
-    {
-      "id": "B81",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٨ · أول ابتسامة",
-      "lines": [
         {
           "id": "c8-5",
           "text": "ابتسم لأنه صار مواطن. صار عنده اسم على ورقة، وبلد بتعترف فيه.",
@@ -9770,7 +8947,7 @@
               "endMs": 4342
             },
             {
-              "text": "فيه",
+              "text": "فيه.",
               "startMs": 4422,
               "endMs": 4582
             }
@@ -9778,35 +8955,17 @@
           "spoken": "ابتسم لأنه صار مواطن. صار عنده اسم على ورقة، وبلد بتعترف فيه."
         }
       ],
-      "estSeconds": 5.2,
+      "estSeconds": 16.5,
       "visual": {
         "type": "remotion",
-        "component": "DocumentCard",
-        "props": {
-          "header": "بطاقة هوية",
-          "lines": [
-            "الاسم: زين",
-            "الجنسية: لبناني"
-          ],
-          "stamp": "مواطن"
-        },
-        "plan": "morph: the empty certificate from the hook fills in and becomes his ID"
+        "component": "Ep7Id",
+        "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:18:38.867Z",
-          "what": "voice-chapter",
-          "line": "c8-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B82",
+      "id": "B74",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · أول ابتسامة",
@@ -9900,7 +9059,7 @@
               "endMs": 6828
             },
             {
-              "text": "السفر",
+              "text": "السفر.",
               "startMs": 6868,
               "endMs": 7228
             }
@@ -9922,20 +9081,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:18:38.995Z",
-          "what": "voice-chapter",
-          "line": "c8-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B83",
+      "id": "B75",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · أول ابتسامة",
@@ -10029,7 +9178,7 @@
               "endMs": 4857
             },
             {
-              "text": "مبارح",
+              "text": "مبارح.",
               "startMs": 4897,
               "endMs": 5257
             }
@@ -10085,7 +9234,7 @@
               "endMs": 2262
             },
             {
-              "text": "هالاحتمال",
+              "text": "هالاحتمال.",
               "startMs": 2315,
               "endMs": 2822
             }
@@ -10102,29 +9251,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:18:45.824Z",
-          "what": "voice-chapter",
-          "line": "c8-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_3"
-        },
-        {
-          "at": "2026-12-27T18:18:45.931Z",
-          "what": "voice-chapter",
-          "line": "c8-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B84",
+      "id": "B76",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · أول ابتسامة",
@@ -10198,7 +9328,7 @@
               "endMs": 4562
             },
             {
-              "text": "هالابتسامة",
+              "text": "هالابتسامة.",
               "startMs": 4642,
               "endMs": 5282
             }
@@ -10216,20 +9346,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:18:46.047Z",
-          "what": "voice-chapter",
-          "line": "c8-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B85",
+      "id": "B77",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · أول ابتسامة",
@@ -10308,7 +9428,7 @@
               "endMs": 5390
             },
             {
-              "text": "بالتعليقات",
+              "text": "بالتعليقات.",
               "startMs": 5470,
               "endMs": 6110
             }
@@ -10326,20 +9446,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:18:51.884Z",
-          "what": "voice-chapter",
-          "line": "c8-10",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_4"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B86",
+      "id": "B78",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · أول ابتسامة",
@@ -10388,7 +9498,7 @@
               "endMs": 2793
             },
             {
-              "text": "بالقناة",
+              "text": "بالقناة.",
               "startMs": 2873,
               "endMs": 3193
             }
@@ -10404,7 +9514,7 @@
           },
           "words": [
             {
-              "text": "بيس",
+              "text": "Peace.",
               "startMs": 289,
               "endMs": 649
             }
@@ -10422,26 +9532,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-27T18:18:51.998Z",
-          "what": "voice-chapter",
-          "line": "c8-11",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_4"
-        },
-        {
-          "at": "2026-12-27T18:18:52.093Z",
-          "what": "voice-chapter",
-          "line": "c8-12",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_4"
-        }
-      ]
+      "history": []
     }
   ],
   "shorts": [],

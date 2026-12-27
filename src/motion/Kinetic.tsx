@@ -19,6 +19,12 @@ export const KineticProvider: React.FC<{scene: Scene; on?: boolean; children: Re
   return <Ctx.Provider value={v}>{children}</Ctx.Provider>;
 };
 
+/** cue('ورقة') = the frame where the voice says that word in this beat (n = which occurrence, 0-based). For timing morphs to words. */
+export const useCue = () => {
+  const sp = useContext(Ctx);
+  return (w: string, n = 0) => { const k = norm(w), hits = (sp ?? []).filter((x) => x.w === k); if (!hits[n]) throw new Error(`cue «${w}» #${n} not in this beat: ${(sp ?? []).map((x) => x.w).join(' ')}`); return hits[n].f; };
+};
+
 const same = (a: string, b: string) => a === b || (Math.min(a.length, b.length) >= 3 && Math.abs(a.length - b.length) <= 2 && (a.endsWith(b) || b.endsWith(a) || a.startsWith(b) || b.startsWith(a)));
 
 /** Frame of every word of every text, in reading order; null when the episode is not kinetic.
