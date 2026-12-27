@@ -50,6 +50,8 @@ export type Manifest = {
   needsFullRender?: boolean;
   /** Shorts and other cut-downs: no channel intro */
   noIntro?: boolean;
+  /** on-screen text arrives word by word with the voice (src/motion/Kinetic.tsx) */
+  kinetic?: boolean;
 };
 
 export const TRANSITION_FRAMES = 12;

@@ -1,5 +1,6 @@
 import {AbsoluteFill, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, F} from '../brand';
+import {Kinetic, useKinetic} from '../motion/Kinetic';
 import {Backdrop} from '../components/Backdrop';
 
 export type TitleCardProps = {kicker?: string; line: string; highlight?: string};
@@ -21,6 +22,7 @@ export const TitleCard: React.FC<TitleCardProps> = ({kicker, line, highlight}) =
       lineHeight: 1.15, padding: `0 ${size * 0.2}px ${size * 0.147}px`, borderRadius: 18, boxShadow: '0 12px 0 #b35500',
       transform: `scale(${b}) rotate(${(1 - b) * -6}deg)`}}>{highlight}</span>
   );
+  const kin = useKinetic([line], 8);
   return (
     <AbsoluteFill>
       <Backdrop />
@@ -30,8 +32,8 @@ export const TitleCard: React.FC<TitleCardProps> = ({kicker, line, highlight}) =
         )}
         <div style={{display: 'flex', alignItems: 'center', gap: 34, flexWrap: 'wrap', justifyContent: 'center', maxWidth: 1700}}>
           <span style={{fontFamily: F.ar, fontWeight: 900, fontSize: size, color: C.paper, lineHeight: inline ? 1.5 : 1.15, textAlign: 'center',
-            opacity: a, transform: `translateY(${(1 - a) * 40}px)`}}>
-            {inline ? <>{line.slice(0, i)}{box}{line.slice(i + highlight!.length)}</> : line}
+            ...(kin ? {} : {opacity: a, transform: `translateY(${(1 - a) * 40}px)`})}}>
+            {kin ? <Kinetic text={line} at={kin[0]} hi={inline ? highlight : undefined} box={{lineHeight: 1.15, padding: `0 ${size * 0.2}px ${size * 0.147}px`, borderRadius: 18, boxShadow: '0 12px 0 #b35500'}} /> : inline ? <>{line.slice(0, i)}{box}{line.slice(i + highlight!.length)}</> : line}
           </span>
           {highlight && !inline && box}
         </div>

@@ -1,5 +1,6 @@
 import {AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, F} from '../brand';
+import {Kinetic, useKinetic} from '../motion/Kinetic';
 import {Backdrop} from '../components/Backdrop';
 import {pop} from '../lib/anim';
 
@@ -16,6 +17,7 @@ export const MoodScene: React.FC<MoodSceneProps> = ({text, sub, icon}) => {
   const {fps, durationInFrames} = useVideoConfig();
   const t = pop(f, 8, fps, 20);
   const zoom = interpolate(f, [0, durationInFrames], [1, 1.06]);
+  const kin = useKinetic([text, sub ?? ''], 10);
   return (
     <AbsoluteFill>
       <Backdrop glow={0.5} />
@@ -28,8 +30,8 @@ export const MoodScene: React.FC<MoodSceneProps> = ({text, sub, icon}) => {
       <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', gap: 20, transform: `scale(${zoom})`, direction: 'rtl'}}>
         {icon && <div style={{fontSize: 110, opacity: t}}>{icon}</div>}
         <div style={{fontFamily: F.ar, fontWeight: 900, fontSize: 104, color: C.paper, textAlign: 'center', maxWidth: 1500, lineHeight: 1.25,
-          opacity: t, transform: `translateY(${(1 - t) * 30}px)`, textShadow: '0 10px 40px rgba(0,0,0,.6)'}}>{text}</div>
-        {sub && <div style={{fontFamily: F.ar, fontWeight: 700, fontSize: 44, color: C.mist, opacity: pop(f, 20, fps, 20)}}>{sub}</div>}
+          ...(kin ? {} : {opacity: t, transform: `translateY(${(1 - t) * 30}px)`}), textShadow: '0 10px 40px rgba(0,0,0,.6)'}}><Kinetic text={text} at={kin?.[0]} /></div>
+        {sub && <div style={{fontFamily: F.ar, fontWeight: 700, fontSize: 44, color: C.mist, opacity: kin ? 1 : pop(f, 20, fps, 20)}}><Kinetic text={sub} at={kin?.[1]} /></div>}
       </AbsoluteFill>
     </AbsoluteFill>
   );

@@ -138,7 +138,7 @@ scenes = [{'id': f'B{i:02d}', 'version': 1, 'status': 'storyboard', 'chapter': c
           for i, (ls, v) in enumerate(B, 1)]
 m['scenes'] = scenes
 beat = {l['id']: s['id'] for s in scenes for l in s['lines']}
-m['introAfter'] = beat['c0-8']; m['status'] = 'storyboard'
+m['introAfter'] = beat['c0-8']; m['status'] = 'storyboard'; m['kinetic'] = True
 MAN.write_text(json.dumps(m, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
 mp = MAN.with_name('music.json'); mu = json.loads(mp.read_text(encoding='utf-8'))
 mu['chapters'] = {'c0': 'mystery', 'c1': 'tension', 'c2': 'tension', 'c3': 'reflective', 'c4': 'pulse', 'c5': 'tension', 'c6': 'reflective', 'c7': 'reflective', 'c8': 'reflective'}

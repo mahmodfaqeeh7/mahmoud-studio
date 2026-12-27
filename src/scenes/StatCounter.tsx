@@ -1,5 +1,6 @@
 import {AbsoluteFill, Easing, interpolate, spring, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, F} from '../brand';
+import {Kinetic, useKinetic} from '../motion/Kinetic';
 import {Backdrop} from '../components/Backdrop';
 
 export type StatCounterProps = {value: number; prefix?: string; suffix?: string; label: string; decimals?: number};
@@ -10,6 +11,7 @@ export const StatCounter: React.FC<StatCounterProps> = ({value, prefix = '', suf
   const {fps} = useVideoConfig();
   const p = interpolate(f, [6, 50], [0, 1], {extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.cubic)});
   const lab = spring({frame: f - 40, fps, config: {damping: 16}});
+  const kin = useKinetic([label], 34);
   const R = 300, L = 2 * Math.PI * R;
   const text = `${prefix}${value.toFixed(decimals)}${suffix}`;
   const size = text.length <= 5 ? 230 : text.length <= 7 ? 170 : 130;
@@ -26,7 +28,7 @@ export const StatCounter: React.FC<StatCounterProps> = ({value, prefix = '', suf
           {prefix}{(value * p).toFixed(decimals)}{suffix}
         </div>
         <div style={{position: 'absolute', bottom: 120, direction: 'rtl', fontFamily: F.ar, fontWeight: 700, fontSize: 48,
-          color: C.paper, opacity: lab, transform: `translateY(${(1 - lab) * 20}px)`}}>{label}</div>
+          color: C.paper, ...(kin ? {} : {opacity: lab, transform: `translateY(${(1 - lab) * 20}px)`})}}><Kinetic text={label} at={kin?.[0]} /></div>
       </AbsoluteFill>
     </AbsoluteFill>
   );

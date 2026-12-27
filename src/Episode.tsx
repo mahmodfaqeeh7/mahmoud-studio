@@ -14,6 +14,7 @@ import {FALLBACKS} from './fallbacks';
 import {ImageScene} from './scenes/ImageScene';
 import {VideoScene} from './scenes/VideoScene';
 import {C, F} from './brand';
+import {KineticProvider} from './motion/Kinetic';
 
 const Missing: React.FC<{scene: Scene; why: string}> = ({scene, why}) => (
   <AbsoluteFill style={{background: C.night, alignItems: 'center', justifyContent: 'center', direction: 'rtl', gap: 20}}>
@@ -44,14 +45,14 @@ export const SceneVisual: React.FC<{scene: Scene; episodeId: string}> = ({scene,
   return null;
 };
 
-const SceneBlock: React.FC<{scene: Scene; showSubs: boolean; newChapter: boolean; episodeId: string}> = ({scene, showSubs, newChapter, episodeId}) => {
+const SceneBlock: React.FC<{scene: Scene; showSubs: boolean; newChapter: boolean; episodeId: string; kinetic?: boolean}> = ({scene, showSubs, newChapter, episodeId, kinetic}) => {
   const {fps} = useVideoConfig();
   const offsets = lineOffsets(scene);
   // Lines start after the incoming transition has finished.
   const lead = TRANSITION_FRAMES;
   return (
     <AbsoluteFill>
-      <SceneVisual scene={scene} episodeId={episodeId} />
+      <KineticProvider scene={scene} on={kinetic}><SceneVisual scene={scene} episodeId={episodeId} /></KineticProvider>
       {scene.lines.map((l, i) =>
         l.audio ? (
           <Sequence key={l.id} from={lead + Math.round((offsets[i] / 1000) * fps)} durationInFrames={Math.ceil((l.audio.durationMs / 1000) * fps) + 6} layout="none">
@@ -68,7 +69,7 @@ const SceneBlock: React.FC<{scene: Scene; showSubs: boolean; newChapter: boolean
 /** Preview one beat on its own (for the studio and QC stills). */
 export const BeatPreview: React.FC<{manifest: Manifest; beat: string}> = ({manifest, beat}) => {
   const scene = manifest.scenes.find((s) => s.id === beat) ?? manifest.scenes[0];
-  return <SceneBlock scene={scene} showSubs newChapter episodeId={manifest.id} />;
+  return <SceneBlock scene={scene} showSubs newChapter episodeId={manifest.id} kinetic={manifest.kinetic} />;
 };
 
 export type EpisodeProps = {manifest: Manifest; subtitles?: boolean; to?: string; outro?: boolean; music?: MusicPlan};
@@ -98,7 +99,7 @@ export const Episode: React.FC<EpisodeProps> = ({manifest: full, subtitles = tru
           else if (i > 0) items.push(transition(`${s.id}-t`, s.transition));
           items.push(
             <TransitionSeries.Sequence key={s.id} durationInFrames={sceneFrames(s, manifest.fps)}>
-              <SceneBlock scene={s} showSubs={subtitles} newChapter={!prev || prev.chapter !== s.chapter} episodeId={manifest.id} />
+              <SceneBlock scene={s} showSubs={subtitles} newChapter={!prev || prev.chapter !== s.chapter} episodeId={manifest.id} kinetic={manifest.kinetic} />
             </TransitionSeries.Sequence>,
           );
           if (manifest.introAfter === s.id && !introScene) items.push(transition('intro-t', 'fade'), introSeq('intro-after'));

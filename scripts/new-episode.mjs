@@ -19,7 +19,7 @@ for (const d of ['research', 'script', 'storyboard', 'exports']) fs.mkdirSync(`e
 for (const d of ['audio', 'visuals']) fs.mkdirSync(`public/episodes/${id}/${d}`, {recursive: true});
 
 const manifest = {
-  id, title, status: 'research', fps: 30, width: 1920, height: 1080,
+  id, title, status: 'research', kinetic: true, fps: 30, width: 1920, height: 1080,
   introAfter: null, music: null, script: 'script/script.md', videoPriority: [], scenes: [], shorts: [],
 };
 fs.writeFileSync(`episodes/${id}/manifest.json`, JSON.stringify(manifest, null, 2) + '\n');

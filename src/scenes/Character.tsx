@@ -1,5 +1,6 @@
 import {AbsoluteFill, Img, spring, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, F, Pose} from '../brand';
+import {Kinetic, useKinetic} from '../motion/Kinetic';
 import {Backdrop} from '../components/Backdrop';
 
 export type CharacterProps = {pose: Pose; caption?: string; side?: 'left' | 'right'};
@@ -7,6 +8,7 @@ export type CharacterProps = {pose: Pose; caption?: string; side?: 'left' | 'rig
 /** The host on screen with a speech panel. Gentle idle "breathing" so a still pose feels alive. */
 export const Character: React.FC<CharacterProps> = ({pose, caption, side = 'right'}) => {
   const f = useCurrentFrame();
+  const kin = useKinetic([caption ?? ''], 16);
   const {fps} = useVideoConfig();
   const enter = spring({frame: f, fps, config: {damping: 14}});
   const cap = spring({frame: f - 12, fps, config: {damping: 13}});
@@ -25,7 +27,7 @@ export const Character: React.FC<CharacterProps> = ({pose, caption, side = 'righ
           background: C.night, border: `4px solid ${C.cobalt}`, borderRadius: 28, padding: '24px 48px 36px',
           fontFamily: F.ar, fontWeight: 900, fontSize: 96, color: C.paper, lineHeight: 1.25,
           transform: `scale(${cap})`, transformOrigin: onRight ? 'right center' : 'left center'}}>
-          {caption}
+          <Kinetic text={caption} at={kin?.[0]} />
         </div>
       )}
     </AbsoluteFill>
