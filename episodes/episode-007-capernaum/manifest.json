@@ -1,0 +1,2201 @@
+{
+  "id": "episode-007-capernaum",
+  "title": "كفرناحوم | القصة مش حقيقية… بس الوجع حقيقي",
+  "status": "storyboard",
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "introAfter": "B04",
+  "music": null,
+  "script": "script/script.md",
+  "videoPriority": [],
+  "scenes": [
+    {
+      "id": "B01",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-1",
+          "text": "ولد عمره تقريبًا اتناعش سنة، واقف قدّام قاضي."
+        },
+        {
+          "id": "c0-2",
+          "text": "بنحكي «تقريبًا»، لأنه حتى الدكتور خمّن عمره تخمين. ما في ورقة بتحكي إيمتى انولد."
+        },
+        {
+          "id": "c0-3",
+          "text": "القاضي بدّه يفهم: ليش رافع قضية على أهلك؟"
+        },
+        {
+          "id": "c0-4",
+          "text": "وجوابه كان أغرب تهمة ممكن تسمعها. لأنهم جابوني على الدنيا."
+        },
+        {
+          "id": "c0-5",
+          "text": "الولد اسمه زين. وهاد فيلم «كفرناحوم»."
+        }
+      ],
+      "estSeconds": 20.0,
+      "visual": {
+        "type": "remotion",
+        "component": "HookMorph",
+        "props": {},
+        "plan": "retime every morph to the spoken word (dot, Zain + judge, empty certificate, gavel, answer, his name)"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B02",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-6",
+          "text": "القصة مش حقيقية. بس المخرجة قعدت مع ولاد كتار، وسألتهم سؤال واحد. وجوابهم كان أصعب من الفيلم كله."
+        }
+      ],
+      "estSeconds": 7.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "القصة مش حقيقية",
+          "sub": "بس الولاد حقيقيين"
+        },
+        "film": "zain_face"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B03",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-7",
+          "text": "اليوم رح نمشي مع زين خطوة بخطوة. وبالآخر رح تعرف شو كان السؤال."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "شو كان السؤال؟",
+          "highlight": "السؤال"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B04",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-8",
+          "text": "وإذا لسا ما حضرت الفيلم، انتبه: رح نحكي النهاية."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "رح نحكي النهاية",
+          "sub": "انتبه إذا لسا ما حضرته"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B05",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-9",
+          "text": "أنا محمود. وهون بنفهم سوا القصص اللي بتغيّر عالمنا… ببساطة."
+        }
+      ],
+      "estSeconds": 4.3,
+      "visual": {
+        "type": "remotion",
+        "component": "Intro",
+        "props": {}
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B06",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · ولد بدون ورقة",
+      "lines": [
+        {
+          "id": "c1-1",
+          "text": "خلينا نرجع لورا، قبل السجن والمحكمة. شقة ضيقة، بحارة فقيرة ببيروت."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "بيروت",
+          "sub": "حارة فقيرة"
+        },
+        "plan": "3D: flight over the alleys at dusk, down to his window"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B07",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · ولد بدون ورقة",
+      "lines": [
+        {
+          "id": "c1-2",
+          "text": "زين وإخوته وأهله، كلهم بيناموا بغرفة وحدة. وبينهم وبين أهلهم شرشف."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "غرفة وحدة",
+          "sub": "للكل"
+        },
+        "film": "family_room"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B08",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · ولد بدون ورقة",
+      "lines": [
+        {
+          "id": "c1-3",
+          "text": "وأهله ما سجّلوه لما انولد. يعني بيتنفّس وبيتعب، بس على الورق مش موجود."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "شهادة ميلاد",
+          "lines": [
+            "الاسم: زين",
+            "تاريخ الميلاد: ؟",
+            "رقم القيد: ؟"
+          ],
+          "stamp": "مش موجود"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B09",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · ولد بدون ورقة",
+      "lines": [
+        {
+          "id": "c1-4",
+          "text": "أبوه ما بيشتغل. فالولاد هم اللي بيصرفوا على البيت."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "الولاد هم اللي بيصرفوا على البيت",
+          "highlight": "الولاد"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B10",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · ولد بدون ورقة",
+      "lines": [
+        {
+          "id": "c1-5",
+          "text": "زين بيحمل جرار غاز أكبر منه، وبيوصّل طلبات لدكان أسعد. وبيبيع عصير بالشارع مع إخوته."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "بيشتغل",
+          "sub": "من الصبح"
+        },
+        "film": "gas_canister"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B11",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · ولد بدون ورقة",
+      "lines": [
+        {
+          "id": "c1-6",
+          "text": "وأهله بيبعتوه على الصيدليات بوصفات مزوّرة. وبكل صيدلية، لازم يخترع كذبة جديدة."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "Checklist",
+        "props": {
+          "title": "بكل صيدلية كذبة جديدة",
+          "items": [
+            "أبوي مشلول",
+            "إمي مريضة"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B12",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · ولد بدون ورقة",
+      "lines": [
+        {
+          "id": "c1-7",
+          "text": "والدوا مش لمريض. أهله كانوا يهرّبوه للمساجين كمخدرات، مقابل مصاري."
+        }
+      ],
+      "estSeconds": 4.3,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "للمساجين",
+          "sub": "مقابل مصاري"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B13",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · ولد بدون ورقة",
+      "lines": [
+        {
+          "id": "c1-8",
+          "text": "فكّر فيها شوي. أول درس تعلّمه زين من أهله، كيف يكذب عشان ياكلوا."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "أول درس تعلّمه: كيف يكذب عشان ياكلوا",
+          "highlight": "يكذب"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B14",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · ولد بدون ورقة",
+      "lines": [
+        {
+          "id": "c1-9",
+          "text": "وبليلة على العشا، طلب طلب صغير. إنه يروح على المدرسة، ويضل يشتغل كمان."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "بدّه يتعلّم",
+          "sub": "ويضل يشتغل"
+        },
+        "film": "school_kids"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B15",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · ولد بدون ورقة",
+      "lines": [
+        {
+          "id": "c1-10",
+          "text": "وأبوه رفض. بنظره، المدرسة ما بتفيده بإشي. والشغل عند أسعد أحسن."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "المدرسة",
+            "verdict": "ما بتفيده",
+            "ok": false
+          },
+          "right": {
+            "who": "الشغل عند أسعد",
+            "verdict": "أحسن",
+            "ok": true
+          },
+          "question": "رأي أبوه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B16",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · ولد بدون ورقة",
+      "lines": [
+        {
+          "id": "c1-11",
+          "text": "الفقر مش بس جيبة فاضية. الفقر إنه ولد يترجّى يتعلّم، والكبار يشوفوها خسارة."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "الفقر مش بس جيبة فاضية",
+          "highlight": "مش بس"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B17",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ١ · ولد بدون ورقة",
+      "lines": [
+        {
+          "id": "c1-12",
+          "text": "بس كان في حدا بهالبيت، زين مستعد يخسر الدنيا عشانه. أخته سحر."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "سحر",
+          "sub": "أخته"
+        },
+        "film": "zain_sahar"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B18",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · سحر",
+      "lines": [
+        {
+          "id": "c2-1",
+          "text": "سحر عمرها إحدعشر سنة. وهي أقرب حدا على قلبه."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "سحر",
+          "sub": "11 سنة"
+        },
+        "film": "sahar_face"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B19",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · سحر",
+      "lines": [
+        {
+          "id": "c2-2",
+          "text": "وبيوم، زين عرف إنها كبرت. وهو فاهم شو بيصير بالبنت ببيتهم لما تكبر. بيجوّزوها."
+        },
+        {
+          "id": "c2-3",
+          "text": "فساعدها تخبّي السر، وغسل ملابسها بإيده، عشان ما حدا يعرف."
+        }
+      ],
+      "estSeconds": 10.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "سر بينه وبين أخته",
+          "sub": "عشان ما يجوّزوها"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B20",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · سحر",
+      "lines": [
+        {
+          "id": "c2-4",
+          "text": "بس سحر طفلة. كانت شايفة أسعد زلمة منيح، لأنه إذا تجوّزته رح يجيبلها أندومي وحلو."
+        },
+        {
+          "id": "c2-5",
+          "text": "تخيّل. هي بتفكّر بالأندومي، والكبار عم يفكّروا بالعرس."
+        }
+      ],
+      "estSeconds": 10.0,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "سحر",
+            "verdict": "أندومي وحلو",
+            "ok": null
+          },
+          "right": {
+            "who": "الكبار",
+            "verdict": "عرس",
+            "ok": null
+          },
+          "question": "مين بيفكّر بشو؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B21",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · سحر",
+      "lines": [
+        {
+          "id": "c2-6",
+          "text": "فصار زين يسرقلها من الدكان كل اللي نفسها فيه. بس عشان ما تحتاج إشي من أسعد."
+        }
+      ],
+      "estSeconds": 7.0,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "دكان أسعد",
+          "sub": "بيسرق عشانها"
+        },
+        "film": "assad_shop"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B22",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · سحر",
+      "lines": [
+        {
+          "id": "c2-7",
+          "text": "وبيوم رجع، ولقى بالبيت جاجات. وفهم فورًا. أسعد إجا يطلب إيدها."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "جاجات بالبيت… وفهم فورًا",
+          "highlight": "وفهم فورًا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B23",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · سحر",
+      "lines": [
+        {
+          "id": "c2-8",
+          "text": "مسح المكياج عن وجهها، وقرّر يهرب فيها."
+        }
+      ],
+      "estSeconds": 3.0,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "مسحه بإيده"
+        },
+        "film": "sahar_makeup"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B24",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · سحر",
+      "lines": [
+        {
+          "id": "c2-9",
+          "text": "جهّز كيس فيه ملابس وأكل. واتفق مع شوفير الباص يقعّدها بحضنه، ويدفع تذكرة وحدة."
+        }
+      ],
+      "estSeconds": 6.1,
+      "visual": {
+        "type": "remotion",
+        "component": "Checklist",
+        "props": {
+          "title": "خطة الهرب",
+          "items": [
+            "كيس ملابس",
+            "شوية أكل",
+            "تذكرة وحدة لاتنين"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B25",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · سحر",
+      "lines": [
+        {
+          "id": "c2-10",
+          "text": "ولما رجع ياخدها، كانوا أهله كاشفينه. أبوه حملها على الموتور، وأخدها لأسعد."
+        },
+        {
+          "id": "c2-11",
+          "text": "وزين بيركض وراهم وبيبكي. بس ولد على رجليه، ما بيلحق موتور."
+        }
+      ],
+      "estSeconds": 10.0,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "أخدوها"
+        },
+        "film": "sahar_taken"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B26",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٢ · سحر",
+      "lines": [
+        {
+          "id": "c2-12",
+          "text": "بهديك اللحظة، فهم إنه البيت اللي ما بيحمي أخته مش بيت. فطلع، وما رجع."
+        }
+      ],
+      "estSeconds": 6.1,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "البيت اللي ما بيحمي أخته… مش بيت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B27",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · شباك الجيران",
+      "lines": [
+        {
+          "id": "c3-1",
+          "text": "ركب باص وما بيعرف لوين. ونزل عند مدينة ملاهي، ونام جوّا لعبة."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "مدينة ملاهي",
+          "sub": "ونام جوّا لعبة"
+        },
+        "film": "luna_park",
+        "plan": "3D: ferris wheel at night, tiny Zain under it"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B28",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · شباك الجيران",
+      "lines": [
+        {
+          "id": "c3-2",
+          "text": "قضّى نهاره يدوّر على شغل. وكلهم رفضوه، لأنه صغير كتير."
+        },
+        {
+          "id": "c3-3",
+          "text": "شوف المفارقة. عند الغريب هو أصغر من إنه يشتغل. وعند أهله، هو اللي بيصرف."
+        }
+      ],
+      "estSeconds": 10.4,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "عند الغريب",
+            "verdict": "أصغر من إنه يشتغل",
+            "ok": false
+          },
+          "right": {
+            "who": "عند أهله",
+            "verdict": "هو اللي بيصرف",
+            "ok": true
+          },
+          "question": "المفارقة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B29",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · شباك الجيران",
+      "lines": [
+        {
+          "id": "c3-4",
+          "text": "ورجع على الملاهي، ووقف يتفرّج على ولاد بعمره. هم بيلعبوا، وهو جوعان."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "هم بيلعبوا… وهو جوعان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B30",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · شباك الجيران",
+      "lines": [
+        {
+          "id": "c3-5",
+          "text": "وهناك لقته رحيل. عاملة تنظيف من إثيوبيا، وهي كمان بدون أوراق."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "رحيل",
+          "sub": "كمان بدون أوراق"
+        },
+        "film": "rahil"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B31",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · شباك الجيران",
+      "lines": [
+        {
+          "id": "c3-6",
+          "text": "عندها طفل اسمه يوناس، مخبّياه بحمّام الشغل. لأنه لو عرفوا فيه، رح يطردوها."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "يوناس",
+          "sub": "مخبّى عن الكل"
+        },
+        "film": "yonas"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B32",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · شباك الجيران",
+      "lines": [
+        {
+          "id": "c3-7",
+          "text": "ومع هيك أخدت زين على بيتها. حمّمته، وطعمته، ولبّسته إشي دافي."
+        },
+        {
+          "id": "c3-8",
+          "text": "وحدة ما بتعرفه، عملت بليلة اللي أهله ما عملوه بسنين."
+        }
+      ],
+      "estSeconds": 9.1,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "عملت بليلة اللي أهله ما عملوه بسنين",
+          "highlight": "بليلة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B33",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · شباك الجيران",
+      "lines": [
+        {
+          "id": "c3-9",
+          "text": "وصار زين يدير باله على يوناس وهي بالشغل. واحتفلوا بعيد ميلاده ببقايا كيكة من المطعم."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "عيد ميلاد",
+          "sub": "ببقايا كيكة"
+        },
+        "film": "birthday"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B34",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · شباك الجيران",
+      "lines": [
+        {
+          "id": "c3-10",
+          "text": "وكان الجيران عندهم تلفزيون عليه كرتون. فزين حط مراية على الشباك، وصاروا يحضروا من انعكاسها."
+        },
+        {
+          "id": "c3-11",
+          "text": "يمكن هاي أحلى لقطة بالفيلم. طفولة زين كلها، عم يشوفها بمراية، من بيت غيره."
+        }
+      ],
+      "estSeconds": 12.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "طفولته… بمراية",
+          "sub": "من بيت غيره"
+        },
+        "plan": "morph: mirror on the sill, cartoon light on two small silhouettes (our own drawing, no real cartoon)"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B35",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٣ · شباك الجيران",
+      "lines": [
+        {
+          "id": "c3-12",
+          "text": "وإذا وصلت مع زين لهون، اشترك بالقناة. لأنه من هون بتبلّش أصعب أيامه."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "Character",
+        "props": {
+          "pose": "friendly-waving-anime-avatar",
+          "caption": "اشترك بالقناة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B36",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-1",
+          "text": "وبيوم، رحيل طلعت وما رجعت. اعتقلوها عشان الأوراق، وزين ما بيعرف."
+        },
+        {
+          "id": "c4-2",
+          "text": "وهي بالسجن خافت تحكي إنه عندها طفل. خافت ياخدوه منها."
+        }
+      ],
+      "estSeconds": 9.1,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "ما رجعت"
+        },
+        "film": "rahil_arrest"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B37",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-3",
+          "text": "فصار زين لحاله، مع طفل بيبكي من الجوع."
+        }
+      ],
+      "estSeconds": 3.5,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "لحاله",
+          "sub": "مع طفل جوعان"
+        },
+        "film": "zain_yonas"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B38",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-4",
+          "text": "خلص الأكل؟ بيطلّع تلج من الفريزر، وبيرش عليه سكر."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "تلج… وعليه سكر",
+          "highlight": "سكر"
+        },
+        "plan": "BOARD+MORPH 1/4: ice cube"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B39",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-5",
+          "text": "ما في عرباية؟ بياخد لوح تزلّج، وبيربط عليه طنجرة، وبيجرّ يوناس بالشارع."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "طنجرة على لوح تزلّج",
+          "highlight": "طنجرة"
+        },
+        "plan": "BOARD+MORPH 2/4: cube turns into the pot on wheels"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B40",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-6",
+          "text": "في منظمة بتوزّع أكل للاجئين السوريين؟ بيسهر طول الليل، يتدرّب على لهجتهم."
+        },
+        {
+          "id": "c4-7",
+          "text": "يعني ولد لبناني، ببلده، لازم يعمل حاله من بلد تانية عشان ياكل."
+        }
+      ],
+      "estSeconds": 10.4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "لبناني… ولازم يعمل حاله من بلد تانية",
+          "highlight": "من بلد تانية"
+        },
+        "plan": "BOARD+MORPH 3/4: pot turns into the aid box, two speech bubbles"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B41",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-8",
+          "text": "والناس بتمرق من جنبهم. عادي، كأنهم حيطة."
+        }
+      ],
+      "estSeconds": 3.0,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "كأنهم حيطة"
+        },
+        "plan": "BOARD+MORPH 4/4: box turns into passers-by, they turn into a wall, then pull back to the whole path"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B42",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-9",
+          "text": "ولما سكّرت كل الأبواب، رجع للإشي الوحيد اللي علّموه ياه أهله. الوصفة المزوّرة."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "الإشي الوحيد اللي علّموه ياه أهله",
+          "highlight": "أهله"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B43",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-10",
+          "text": "انضرب وانهان بالشارع، بس كان يجمع ليرة فوق ليرة. عشان يطلع من هون."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "ليرة فوق ليرة"
+        },
+        "film": "zain_street"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B44",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-11",
+          "text": "وبيوم رجع، ولقى الباب مسكّر بجنزير، وأغراضهم مرمية بالشارع. وكل المصاري ضلّت جوّا."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "مسكّر بجنزير",
+          "sub": "والمصاري جوّا"
+        },
+        "film": "locked_shack"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B45",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-12",
+          "text": "وهون انكسر. ترك يوناس على الرصيف ومشي. بس كل ما يبعد، بيلاقيه جاي وراه."
+        },
+        {
+          "id": "c4-13",
+          "text": "فربط رجله بعمود، عشان ما يلحقه. ويوناس بيبكي. وزين ما قدر، ورجع أخده."
+        }
+      ],
+      "estSeconds": 11.7,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "ما قدر"
+        },
+        "film": "leaving_yonas"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B46",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-14",
+          "text": "انتبه لهاي اللحظة. أهله الكبار تخلّوا عن بنتهم. وهو طفل، ومش قادر يتخلّى عن ابن غيره."
+        }
+      ],
+      "estSeconds": 7.0,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "أهله الكبار",
+            "verdict": "تخلّوا عن بنتهم",
+            "ok": false
+          },
+          "right": {
+            "who": "زين · 12 سنة",
+            "verdict": "مش قادر يتخلّى",
+            "ok": true
+          }
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B47",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-15",
+          "text": "بالآخر، سلّمه لمهرّب اسمه أسبرو. وعده بعيلة منيحة ليوناس، وبسفرة على السويد لزين."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "أسبرو",
+          "sub": "مهرّب"
+        },
+        "film": "aspro"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B48",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · أب عمره اتناعش سنة",
+      "lines": [
+        {
+          "id": "c4-16",
+          "text": "ودّعه وهو بيبكي. وإذا بدّك تلومه، استنى شوي. اسأل مين وصّله لهون."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "مين وصّله لهون؟"
+        },
+        "film": "goodbye"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B49",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الورقة",
+      "lines": [
+        {
+          "id": "c5-1",
+          "text": "المهرّب طلب منه إشي واحد بس. ورقة بتثبت مين هو."
+        },
+        {
+          "id": "c5-2",
+          "text": "فرجع على بيت أهله بعد كل هالغياب، يدوّر على اسمه بين الأوراق."
+        }
+      ],
+      "estSeconds": 9.6,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "إثبات شخصية",
+          "lines": [
+            "الاسم: ؟",
+            "الصورة: ؟"
+          ]
+        },
+        "plan": "morph: the empty certificate from the hook comes back"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B50",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الورقة",
+      "lines": [
+        {
+          "id": "c5-3",
+          "text": "وأبوه فرجاه كل اللي عندهم. ورق إيجار، وورق مستشفى. ولا ورقة وحدة بتحكي إنه زين موجود."
+        }
+      ],
+      "estSeconds": 7.0,
+      "visual": {
+        "type": "remotion",
+        "component": "Checklist",
+        "props": {
+          "title": "الأوراق اللي بالبيت",
+          "items": [
+            "ورق إيجار",
+            "ورق مستشفى"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B51",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الورقة",
+      "lines": [
+        {
+          "id": "c5-4",
+          "text": "وزين وقف عند كلمة وحدة. مستشفى؟ مين كان بالمستشفى؟"
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "مستشفى؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B52",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الورقة",
+      "lines": [
+        {
+          "id": "c5-5",
+          "text": "سحر. سحر ماتت."
+        }
+      ],
+      "estSeconds": 1.3,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "سحر ماتت"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B53",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الورقة",
+      "lines": [
+        {
+          "id": "c5-6",
+          "text": "حملت وهي طفلة، ونزفت. ووصلت لباب المستشفى، وما دخّلوها. لأنه ما معها أوراق."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "باب المستشفى",
+          "lines": [
+            "طفلة حامل · نزيف",
+            "الأوراق: ما في"
+          ],
+          "stamp": "ممنوع الدخول"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B54",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الورقة",
+      "lines": [
+        {
+          "id": "c5-7",
+          "text": "نفس الورقة الناقصة. منعت زين يسافر، ومنعت أخته تعيش."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "زين",
+            "verdict": "ما بيقدر يسافر",
+            "ok": false
+          },
+          "right": {
+            "who": "سحر",
+            "verdict": "ما قدرت تعيش",
+            "ok": false
+          },
+          "question": "نفس الورقة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B55",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · الورقة",
+      "lines": [
+        {
+          "id": "c5-8",
+          "text": "مسك سكينة، وركض على أسعد. أسعد عاش، وزين انحكم خمس سنين."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "خمس سنين"
+        },
+        "film": "zain_court"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B56",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-1",
+          "text": "وبالسجن، إمه زارته ومعها خبر. حامل، وإذا إجت بنت، رح تسمّيها سحر."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "خبر",
+          "sub": "رح تسمّيها سحر"
+        },
+        "film": "mother_visit"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B57",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-2",
+          "text": "كأنه الولد غرض بالبيت. إذا انكسر، بيجيبوا واحد بداله."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "كأنه الولد غرض بالبيت",
+          "highlight": "غرض"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B58",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-3",
+          "text": "زين رمى الأكل اللي جابته، وحكالها ما بدّه يشوفها مرة تانية."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "ما بدّه يشوفها مرة تانية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B59",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-4",
+          "text": "وبيوم شاف برنامج تلفزيون بيحكي عن وجع الناس. فاتصل فيهم من السجن."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "على الهوا",
+          "sub": "من جوّا السجن"
+        },
+        "film": "prison_call"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B60",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-5",
+          "text": "حكى إنه كان مفكّر، لما يكبر رح تتغيّر الدنيا. وطلعت نفس الدنيا، ونفس الضرب."
+        }
+      ],
+      "estSeconds": 6.1,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "نفس الدنيا… ونفس الضرب",
+          "highlight": "نفس الضرب"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B61",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-6",
+          "text": "ورسالته كانت وحدة. اللي مش قادر يربّي ولد، لا يجيبه."
+        }
+      ],
+      "estSeconds": 4.3,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "اللي مش قادر يربّي ولد… لا يجيبه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B62",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-7",
+          "text": "وهيك وصلنا للمحكمة، وللجملة اللي بلّشنا فيها."
+        }
+      ],
+      "estSeconds": 3.0,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "المحكمة"
+        },
+        "film": "courtroom"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B63",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-8",
+          "text": "القاضي سأله شو بدّه من أهله. ما طلب مصاري، ولا اعتذار. طلب ما يجيبوا ولاد تانيين."
+        },
+        {
+          "id": "c6-9",
+          "text": "وحتى الطفل اللي ببطن إمه، ما كان بدّه إياه يجي. عشان ما يعيش نفس حياته."
+        }
+      ],
+      "estSeconds": 13.5,
+      "visual": {
+        "type": "remotion",
+        "component": "Checklist",
+        "props": {
+          "title": "شو بدّك من أهلك؟",
+          "items": [
+            "مش مصاري",
+            "مش اعتذار",
+            "ما يجيبوا ولاد تانيين"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B64",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-10",
+          "text": "والقاضي ما لقى جواب. لأنه هاد سؤال الفيلم كله."
+        },
+        {
+          "id": "c6-11",
+          "text": "إذا مش قادر تأمّن لولادك حياة كريمة، صح تجيبهم على دنيا بهالقسوة؟"
+        }
+      ],
+      "estSeconds": 9.1,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "إذا مش قادر تأمّن حياة كريمة… صح تجيبهم؟",
+          "highlight": "صح تجيبهم؟",
+          "kicker": "سؤال الفيلم"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B65",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-12",
+          "text": "الفيلم ترك السؤال مفتوح. بس إحنا كمسلمين، عنا بالقرآن جواب على خوفنا من الرزق."
+        }
+      ],
+      "estSeconds": 6.1,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "الخوف من الرزق",
+          "sub": "شو جواب القرآن؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B66",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-13",
+          "text": "بسورة الإسراء، ربنا نهى عن قتل الأولاد خوفًا من الفقر. ووعد إنه هو اللي بيرزقهم، وبيرزقنا معهم."
+        }
+      ],
+      "estSeconds": 7.4,
+      "visual": {
+        "type": "remotion",
+        "component": "VerseCard",
+        "props": {
+          "text": "وَلَا تَقْتُلُوا أَوْلَادَكُمْ خَشْيَةَ إِمْلَاقٍ ۖ نَّحْنُ نَرْزُقُهُمْ وَإِيَّاكُمْ ۚ إِنَّ قَتْلَهُمْ كَانَ خِطْئًا كَبِيرًا",
+          "surah": "سورة الإسراء · الآية ٣١"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B67",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-14",
+          "text": "يعني الولد رزقه على الله، وإحنا بنتوكّل عليه. بس التوكّل مش معناه نتركه للشارع."
+        }
+      ],
+      "estSeconds": 6.1,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "التوكّل مش معناه نتركه للشارع",
+          "highlight": "مش معناه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B68",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-15",
+          "text": "والنبي عليه الصلاة والسلام علّمنا، إنه كل واحد فينا مسؤول عن أهل بيته."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "كل واحد مسؤول عن أهل بيته",
+          "highlight": "مسؤول",
+          "kicker": "من حديث متفق عليه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B69",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-16",
+          "text": "وزين ما حاكم أهله لأنهم فقراء. حاكمهم لأنه ما حدا دار باله عليه."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "فقراء؟",
+            "verdict": "مش هاي التهمة",
+            "ok": null
+          },
+          "right": {
+            "who": "ما حدا دار باله عليه",
+            "verdict": "هاي التهمة",
+            "ok": false
+          }
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B70",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-17",
+          "text": "إمه دافعت عن حالها، وحكت عن الفقر، وعن حياة هي كمان ما اختارتها."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "دفاع الأم"
+        },
+        "film": "mother_court"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B71",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · القضية",
+      "lines": [
+        {
+          "id": "c6-18",
+          "text": "الفقر بيفسّر كتير إشياء. بس أكيد مستحيل يبرّر إنك تبيع بنتك."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "الفقر بيفسّر… بس مستحيل يبرّر",
+          "highlight": "مستحيل يبرّر"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B72",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٧ · الولد اللي على الإشارة",
+      "lines": [
+        {
+          "id": "c7-1",
+          "text": "هسا بنرجع للسؤال اللي وعدتك فيه. المخرجة نادين لبكي زارت سجون أحداث ومحاكم قبل ما تكتب الفيلم."
+        }
+      ],
+      "estSeconds": 7.4,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "هسا… السؤال",
+          "sub": "سجون أحداث ومحاكم"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B73",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٧ · الولد اللي على الإشارة",
+      "lines": [
+        {
+          "id": "c7-2",
+          "text": "وكانت تسأل الولاد: إنت مبسوط إنك عايش؟"
+        }
+      ],
+      "estSeconds": 3.0,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "line": "إنت مبسوط إنك عايش؟",
+          "highlight": "مبسوط"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B74",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٧ · الولد اللي على الإشارة",
+      "lines": [
+        {
+          "id": "c7-3",
+          "text": "وكتير منهم جاوبوا بكلمة وحدة. لأ."
+        }
+      ],
+      "estSeconds": 2.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "لأ"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B75",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٧ · الولد اللي على الإشارة",
+      "lines": [
+        {
+          "id": "c7-4",
+          "text": "يعني القضية مخترعة. بس جملة زين للقاضي، طالعة من ولاد حقيقيين."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "القضية",
+            "verdict": "مخترعة",
+            "ok": null
+          },
+          "right": {
+            "who": "الجملة",
+            "verdict": "من ولاد حقيقيين",
+            "ok": true
+          }
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B76",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٧ · الولد اللي على الإشارة",
+      "lines": [
+        {
+          "id": "c7-5",
+          "text": "والورقة كمان حقيقية. اليونيسف بتحكي إنه مية وخمسين مليون طفل بالعالم، تحت الخمس سنين، مش مسجّلين."
+        },
+        {
+          "id": "c7-6",
+          "text": "مية وخمسين مليون زين. موجودين، ومش موجودين."
+        }
+      ],
+      "estSeconds": 10.0,
+      "visual": {
+        "type": "remotion",
+        "component": "StatCounter",
+        "props": {
+          "value": 150,
+          "label": "مليون طفل تحت 5 سنين… مش مسجّلين · اليونيسف 2024",
+          "suffix": "",
+          "prefix": ""
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B77",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٧ · الولد اللي على الإشارة",
+      "lines": [
+        {
+          "id": "c7-7",
+          "text": "وفي زين أقرب من هيك. فكّر بآخر إشارة وقفت عليها."
+        },
+        {
+          "id": "c7-8",
+          "text": "ولد دق على شباكك، ومعه علكة أو محارم. شو عملت؟"
+        },
+        {
+          "id": "c7-9",
+          "text": "أغلبنا بيطلّع لقدّام، وبيستنى الإشارة تفتح. زينا زي غيرنا."
+        },
+        {
+          "id": "c7-10",
+          "text": "وبتفتح الإشارة، وبتمشي السيارات. وهو بيضل واقف مكانه."
+        },
+        {
+          "id": "c7-11",
+          "text": "وبعد دقيقة، بترجع حمرا. وبيبلّش من الأول، على شباك جديد."
+        },
+        {
+          "id": "c7-12",
+          "text": "وأصعب إشي بيومه مش الشمس ولا الجوع. إنه طول النهار، ما حدا سأله شو اسمه."
+        }
+      ],
+      "estSeconds": 27.0,
+      "visual": {
+        "type": "remotion",
+        "component": "StreetHero",
+        "props": {},
+        "plan": "stretch the beats to the voice: knock, look, green on c7-10, red on c7-11, slow push on c7-12"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B78",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · أول ابتسامة",
+      "lines": [
+        {
+          "id": "c8-1",
+          "text": "بس الفيلم ما خلص بالمحكمة. المهرّب انمسك، ويوناس رجع لحضن إمه."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "رجع لحضن إمه"
+        },
+        "film": "yonas_reunion"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B79",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · أول ابتسامة",
+      "lines": [
+        {
+          "id": "c8-2",
+          "text": "وزين؟ وقف قدّام كاميرا. صورة لهويته، أول ورقة رسمية بحياته."
+        },
+        {
+          "id": "c8-3",
+          "text": "وجهه مكشّر، زي ما عرفناه من أول الفيلم. والمصوّر طلب منه يبتسم."
+        }
+      ],
+      "estSeconds": 9.6,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "صورة هوية"
+        },
+        "film": "id_photo"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B80",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · أول ابتسامة",
+      "lines": [
+        {
+          "id": "c8-4",
+          "text": "وزين ابتسم. لأول مرة."
+        }
+      ],
+      "estSeconds": 1.7,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "ابتسم",
+          "sub": "لأول مرة"
+        },
+        "film": "zain_smile"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B81",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · أول ابتسامة",
+      "lines": [
+        {
+          "id": "c8-5",
+          "text": "ابتسم لأنه صار مواطن. صار عنده اسم على ورقة، وبلد بتعترف فيه."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "DocumentCard",
+        "props": {
+          "header": "بطاقة هوية",
+          "lines": [
+            "الاسم: زين",
+            "الجنسية: لبناني"
+          ],
+          "stamp": "مواطن"
+        },
+        "plan": "morph: the empty certificate from the hook fills in and becomes his ID"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B82",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · أول ابتسامة",
+      "lines": [
+        {
+          "id": "c8-6",
+          "text": "الورقة اللي سكّرت بوجهه كل باب، صارت بإيده. وهي نفسها اللي بتفتح باب المدرسة، والمستشفى، وجواز السفر."
+        }
+      ],
+      "estSeconds": 7.4,
+      "visual": {
+        "type": "remotion",
+        "component": "Checklist",
+        "props": {
+          "title": "الورقة اللي بتفتح الأبواب",
+          "items": [
+            "المدرسة",
+            "المستشفى",
+            "جواز السفر"
+          ]
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B83",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · أول ابتسامة",
+      "lines": [
+        {
+          "id": "c8-7",
+          "text": "ما بنعرف شو صار معه بعدها. بس لأول مرة، في احتمال إنه بكرا يكون أحسن من مبارح."
+        },
+        {
+          "id": "c8-8",
+          "text": "وولد زي زين، ما كان بدّه أكتر من هالاحتمال."
+        }
+      ],
+      "estSeconds": 11.3,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "بكرا… يمكن أحسن من مبارح"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B84",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · أول ابتسامة",
+      "lines": [
+        {
+          "id": "c8-9",
+          "text": "قصته مش حقيقية. بس في ولد هسا، بشارع قريب منك، لسا بيستنى هالابتسامة."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "MoodScene",
+        "props": {
+          "text": "لسا بيستنى هالابتسامة",
+          "sub": "بشارع قريب منك"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B85",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · أول ابتسامة",
+      "lines": [
+        {
+          "id": "c8-10",
+          "text": "وإنت؟ لو كنت القاضي، مين كنت رح تحاكم: الأهل، ولا إحنا كلنا؟ اكتبلي بالتعليقات."
+        }
+      ],
+      "estSeconds": 6.1,
+      "visual": {
+        "type": "remotion",
+        "component": "Character",
+        "props": {
+          "pose": "expressive-cartoon-avatar-explaining-with-open-hands",
+          "caption": "لو كنت القاضي؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B86",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · أول ابتسامة",
+      "lines": [
+        {
+          "id": "c8-11",
+          "text": "وإذا بدّك تكمّل معنا سلسلة الأفلام، اشترك بالقناة."
+        },
+        {
+          "id": "c8-12",
+          "text": "Peace."
+        }
+      ],
+      "estSeconds": 3.9,
+      "visual": {
+        "type": "remotion",
+        "component": "Character",
+        "props": {
+          "pose": "friendly-waving-anime-avatar",
+          "caption": "اشترك بالقناة"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    }
+  ],
+  "shorts": []
+}

@@ -57,6 +57,12 @@
       "comp": "E006",
       "out": "out/episode-006.mp4",
       "title": "عنبر الموت | القانون مش عدالة"
+    },
+    {
+      "id": "episode-007-capernaum",
+      "comp": "E007",
+      "out": "out/episode-007.mp4",
+      "title": "كفرناحوم | القصة مش حقيقية… بس الوجع حقيقي"
     }
   ]
 }

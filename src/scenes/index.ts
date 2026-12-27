@@ -28,11 +28,14 @@ import {VerdictBoard} from './VerdictBoard';
 import {Viewfinder} from './Viewfinder';
 import {Intro} from '../components/Intro';
 import {FilmClip} from './FilmClip';
+import {VerseCard} from './VerseCard';
+import {HookMorph} from '../motion/HookMorph';
+import {StreetHero} from '../three/StreetHero';
 
 // Components the manifest can name in `visual.component`.
 export const SCENES: Record<string, React.FC<any>> = {
   Intro, PriceChart, VoxScene, LogoScene, BoardRun, TitleCard, StatCounter, Timeline, Character, ImageScene, Viewfinder, Checklist, CycleDiagram, SplitVerdict,
   NameMorph, FactCard, NameWall, DocumentCard, Headline, VerdictBoard, MoodScene,
   AIChat, IdentityPrint, DiversityCollapse, FeedSameness, BrainBars,
-  MythStamp, PhoneFeed, WarningLabel, Stopwatch, FilmClip,
+  MythStamp, PhoneFeed, WarningLabel, Stopwatch, FilmClip, VerseCard, HookMorph, StreetHero,
 };
