@@ -51,6 +51,12 @@ Cannes 2018 Jury Prize, 15-min ovation; Oscar nominee; ~$68.6M on a $4M budget, 
 
 ## Draft 2 (Dec 27): from the full film summary Mahmoud supplied (an Egyptian recap channel; paraphrased, not copied)
 Confirms: doctor guesses his age; asks for school at dinner, father refuses; Sahar and the noodles; bus-lap ticket; children playing at Luna Park; mirror + neighbours' cartoon; birthday with leftover cake; ice with sugar; Syrian accent to get refugee aid; shack chained, money locked inside; leaves Yonas, ties his leg to a pole, goes back; hospital paper -> Sahar's death; mother's visit BEFORE the TV call; Assad survives.
-Left out on purpose: harassment of Zain, how the drug mix is made, his request about the mother's pregnancy.
+Left out on purpose: harassment of Zain and how the drug mix is made (the smuggling and the pregnancy request are now one line each, draft 3).
 Ending: ID card photo in most sources ([1], whatsafterthemovie, ukfilmreview); the summary and one textbook (ecampusontario) say passport. Script: ID photo, "the paper that opens" school / hospital / passport.
 All [VERIFY] items resolved. The "Zain watches kids go to school" line was removed.
+
+## Draft 3 (Dec 27): the film's question + the Islamic answer (Mahmoud's request)
+- Al-Isra 17:31, exact text: https://surahquran.com/transliteration-aya-31-sora-17.html (also quran.com/17:31). Tafsir al-Sa'di / al-Muyassar: God forbids killing children out of fear of poverty and takes on everyone's provision: https://equran.me/ntafseer-31-17.html
+- "Every one of you is responsible for those in his care", Bukhari 893 / Muslim 1829: https://hadeethenc.com/ar/browse/hadith/5819
+- The verse is SHOWN on screen in full with its reference (check every letter against the mushaf); the AI voice never recites it, only the meaning in Mahmoud's words. No music and no effects on the verse card.
+- Family smuggling the medicine to prisoners and his request about the pregnancy: one line each, no detail (Mahmoud).
