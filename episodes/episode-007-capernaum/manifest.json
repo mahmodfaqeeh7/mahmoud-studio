@@ -8597,22 +8597,9 @@
       "estSeconds": 27.0,
       "visual": {
         "type": "remotion",
-        "component": "StreetHero",
+        "component": "FullVideo",
         "props": {
-          "map": [
-            [
-              164,
-              70
-            ],
-            [
-              414,
-              160
-            ],
-            [
-              589,
-              336
-            ]
-          ]
+          "src": "episodes/episode-007-capernaum/visuals/street.mp4"
         }
       },
       "transition": "fade",
