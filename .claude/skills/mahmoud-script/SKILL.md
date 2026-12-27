@@ -49,6 +49,18 @@ Mark 3–4 min per episode of explaining passages with `[BOARD]` … `[/BOARD]` 
 ## Naming a phenomenon or an abbreviation (Mahmoud, Dec 2026)
 The first time a syndrome, bias, scientific term **or abbreviation** (NSA, NIST, AI, BIP, RSA…) is named, say it in Arabic and then in English: «تحيّز الرقم الأول»… أو بالإنجليزي: Left-Digit Bias. Write the English in Latin letters in the script and add its Arabic-letter spelling to `config/voice.json` pronunciation (the voice reads Arabic letters; subtitles show the English). After the first time, Arabic only (an abbreviation may stay as the short form after that). Example: «وكالة الأمن القومي الأمريكية… أو بالإنجليزي: NSA».
 
+## Film episodes (learned on Ep7 «كفرناحوم», Dec 27 2026)
+- Follow ONE character from start to end. Actors and the making-of get a line or two at most.
+- Find the object that carries the story (Ep7: the missing paper) and bring it back in every chapter; it also becomes the morph thread on screen.
+- Pull out the film's real question and say it plainly once, at the peak. Then give the opposing view or the answer from our religion when he asks for it.
+- **Raise the problem, don't give solutions** (his call): no advice lists, unless the topic is a scam or something practical.
+- His opinions are firm: «أكيد مستحيل يبرّر», not «بس برأيي ما بيبرّر». Ask him before writing an opinion in his voice.
+- The last scene of the film is the emotional end: its own chapter, short lines, music off for two seconds, then the question to the viewer.
+- Heavy content (drugs, abuse, pregnancy): one line, no details, no methods.
+- He sends the plot summary or watches the film; check it against two other sources and mark the differences.
+- **Quran and hadith:** check the exact text and reference online. The verse is shown on screen in full (`VerseCard`); the voice gives only the meaning, in his words. Keep the full idea (Ep7: trusting God for provision AND being responsible for your children).
+- Names that can be misread get a pronunciation entry («سحر» -> «سَحَر»).
+
 ## Words Mahmoud corrected
 - «هسا», never «هلأ / هلّق» (also in chat replies to Mahmoud).
 - «الأغلب», never «المعدّل» for "most people".

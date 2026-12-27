@@ -7,6 +7,7 @@
 Reviewed before adding: instructions + reference docs; no install scripts were run.
 - mahmoud-script — ours (written from episodes 1–2; Jordanian notes partly informed by Arabic Content Creator, sanada123/openclaw-skills, MIT)
 - mahmoud-short-standalone — ours (rules adapted from hassancs91/claude-faceless-shorts-creator, MIT, learnwithhasan.com guide)
+- mahmoud-motion — ours (text, morph, texture and 3D style, accepted Dec 27 2026; Amiri Quran font OFL, MakeHuman assets CC0)
 - mahmoud-board — ours (endless board animation style, accepted Dec 2026; prototype src/board/BoardDemo.tsx)
 - mahmoud-thumbnail — ours (style learned from top Arabic essay channels' thumbnails; Lalezar font OFL)
 

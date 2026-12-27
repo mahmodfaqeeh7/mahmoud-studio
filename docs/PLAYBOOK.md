@@ -26,6 +26,7 @@ Every new episode follows this exactly unless Mahmoud asks otherwise. Settings l
 - Mix: aim ~70% Remotion animation; AI footage only as far as **free daily Flow credits** reach (no paid API, ever).
 - Real people: **drawn portraits** (FactCard) or licensed photos — never photorealistic AI likenesses. Veo prompts: no faces, no logos, no text.
 - Every Veo/image beat needs a `fallback: {text, sub}` (animated MoodScene) so the episode never has gaps.
+- **Motion style (accepted Dec 27 2026):** read skill `mahmoud-motion` before storyboarding. Fast one-shape hook, word-by-word text (`"kinetic": true`), one key word per chapter that turns into what it means, morph + board for the argument, slow 3D or film clips for the emotional moments.
 - **Board runs (accepted Dec 2026):** 3–4 min per episode, split into runs of 40–90 s in explaining chapters, in the "endless board" style — skill `mahmoud-board` (camera shifts 25–50% of a screen, content draws in place, zoom-out recap at the end of each run). Mark them `[BOARD]…[/BOARD]` in the script.
 - Scene types (`src/scenes`): TitleCard · StatCounter · Timeline · Character · ImageScene · VideoScene · Viewfinder · Checklist · CycleDiagram · SplitVerdict · NameMorph · FactCard · NameWall · DocumentCard · Headline · VerdictBoard · MoodScene.
 

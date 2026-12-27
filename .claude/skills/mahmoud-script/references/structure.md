@@ -9,7 +9,7 @@
 3. **Build (ch 2–4).** Story beats or the argument, each chapter ends on a small open loop («بس هون المفاجأة…» / «والسؤال اللي ضل…»).
 4. **Evidence (ch with studies/documents).** Exact numbers, what was measured, limits. One "wow" number per chapter, shown on screen.
 5. **The other side (1 ch).** Steelman the opposite view or the nuance. This builds trust and avoids "template" content.
-6. **What do I do with this? (1 ch).** 3–5 concrete takeaways (practical tips, how to protect yourself, how to spot it).
+6. **What do I do with this? (1 ch, NOT in film/human stories: there we raise the problem and stop).** 3–5 concrete takeaways (practical tips, how to protect yourself, how to spot it).
 7. **Ending (last ch).** Callback to the cold open line, one strong closing sentence, one question for the comments, «Peace.»
 
 Story episodes (scams, scandals): chronological with a cold open from near the end; chapters = turning points (البداية، الوعد، القمة، جوّا المختبر، الانهيار، المحاكمة…).
