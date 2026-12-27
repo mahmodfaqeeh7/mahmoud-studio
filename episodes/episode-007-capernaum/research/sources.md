@@ -50,5 +50,6 @@ Cannes 2018 Jury Prize, 15-min ovation; Oscar nominee; ~$68.6M on a $4M budget, 
 14 Mother's court speech: abuse, poverty, no choices. https://spoilertown.com/capernaum-2018/
 
 ## [VERIFY] with Mahmoud after he watches
-- Zain watching children go to school (ch1); the shack door found locked (ch3).
+- Zain watching children go to school (ch1).
+- RESOLVED Dec 27: shack locked + belongings thrown in the street, right before he gives up Yonas (ukfilmreview.co.uk review). His money being locked inside: weak source only, not used.
 - Order of the ending: does the TV call come after the mother's visit.
