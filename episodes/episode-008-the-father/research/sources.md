@@ -52,3 +52,4 @@ Florian Zeller, from his 2012 play Le Père; co-written with Christopher Hampton
 18 https://surahquran.com/transliteration-aya-23-sora-17.html
 19 https://surahquran.com/transliteration-aya-24-sora-17.html
 20 https://www.who.int/health-topics/dementia/science-in-5/episode--122---dementia
+21 Recap video supplied by Mahmoud (فيلم في الخمسين, youtu.be/iBOk-BVc25o), used only to cross-check events: newspaper confirmed; the painting "was never here"; the sweater; the Italy trip; Catherine and Bill as the faces. Its order and words are not used.
