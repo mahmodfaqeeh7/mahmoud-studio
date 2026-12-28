@@ -186,7 +186,7 @@ export const Ep8Door: React.FC = () => {
       <AbsoluteFill style={{transform: `scale(${f < o ? 1 + 0.05 * (f / o) : 1.05 + 0.03 * ((f - o) / Math.max(1, D - o))})`}}>
         {f < o ? <Img src={staticFile(`${DIR}/corridor_0.jpg`)} style={st} /> : <Sequence from={o} layout="none">{f - o < n ? <OffthreadVideo src={src} muted playbackRate={rate} style={st} /> : <Img src={staticFile(`${DIR}/corridor_1.jpg`)} style={st} />}</Sequence>}
       </AbsoluteFill>
-      <AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(4,7,12,.85), transparent 24%)'}} />
+      <AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(4,7,12,.85), transparent 24%), radial-gradient(ellipse 62% 74% at 50% 50%, transparent 45%, rgba(4,8,12,.82) 100%)'}} />
       {c > 0 && <div dir="rtl" style={{position: 'absolute', left: 0, right: 0, top: 430, textAlign: 'center', fontFamily: F.ar, fontWeight: 900, fontSize: 150, color: '#f6e6c8', opacity: c * (0.7 + 0.3 * Math.sin(f / 6)), letterSpacing: 0, filter: `blur(${(1 - c) * 14 + 1.2}px)`, transform: `scale(${1 + (f - call) * 0.0016})`}}>بابا…</div>}
       {f > dad && <div dir="rtl" style={{position: 'absolute', left: 0, right: 0, top: 210, textAlign: 'center', fontFamily: F.ar, fontWeight: 900, fontSize: 110, color: '#fff3dc', opacity: go(f, dad, 16), filter: `blur(${(1 - go(f, dad, 16)) * 12}px)`, textShadow: '0 0 40px rgba(255,190,110,.7)'}}>بابا</div>}
       <Sfx at={o} src="tape" v={0.35} />
