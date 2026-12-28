@@ -49,6 +49,15 @@ Mark 3–4 min per episode of explaining passages with `[BOARD]` … `[/BOARD]` 
 ## Naming a phenomenon or an abbreviation (Mahmoud, Dec 2026)
 The first time a syndrome, bias, scientific term **or abbreviation** (NSA, NIST, AI, BIP, RSA…) is named, say it in Arabic and then in English: «تحيّز الرقم الأول»… أو بالإنجليزي: Left-Digit Bias. Write the English in Latin letters in the script and add its Arabic-letter spelling to `config/voice.json` pronunciation (the voice reads Arabic letters; subtitles show the English). After the first time, Arabic only (an abbreviation may stay as the short form after that). Example: «وكالة الأمن القومي الأمريكية… أو بالإنجليزي: NSA».
 
+## The first 60 seconds (from real retention, Dec 28 2026: `docs/ANALYTICS.md`)
+Ep5 and Ep6 both lost half the viewers by 0:30 and about two thirds by 1:20; whoever passed that point stayed almost to the end. So the opening is the part to fix.
+1. First sentence = a person in a strange situation. Never a date, a year, a court or a university name.
+2. Deliver what the title and thumbnail promised inside the first 10 seconds. In a film episode, the film and its hero come first. (Ep5 opened with Stanford and named the film only at 1:31.) Science or history parallels come later, inside the story.
+3. Open ONE question and leave it open. Never summarise the outcome. (Ep6 told verdict, annulment, release and lawyer in 40 s.)
+4. Signature line by about 0:30 and into the story by 0:35. The story does not restart from «خلينا نرجع لورا» with background facts: the next line is an action.
+5. Keep admin lines out of the hook («القصة مش حقيقية», «رح نحكي النهاية»): the spoiler note goes on screen as small text and in the description.
+6. Before sending a script, print the first 60 s and write next to each line what makes the viewer stay. Delete lines with no answer.
+
 ## Film episodes (learned on Ep7 «كفرناحوم», Dec 27 2026)
 - Follow ONE character from start to end. Actors and the making-of get a line or two at most.
 - Find the object that carries the story (Ep7: the missing paper) and bring it back in every chapter; it also becomes the morph thread on screen.
