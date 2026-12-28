@@ -12,4 +12,7 @@
 ## Footage on hand (inbox/ep8, checked Dec 28; no burned subtitles)
 - trailer00001.mp4 (2:13, 1920x804): 0:06-0:11 rooms, 0:20 doctor, 0:32 Laura, 0:40 armchair, 0:44-1:00 the man + the "other" Anne (0:48 man in the chair, 0:56 bags, 1:12 orange blouse), 1:16 Anne + Paul in the kitchen, 1:30 dark dinner close-up, 1:44 Anne crying, 1:56 tap dance, 2:00 hands, 2:02 the man behind him, 2:06 bedroom silhouette.
 - trailer00002.mp4 = official opening of the FILM (9:33, 1920x1080, picture 1920x800 at y 140): street 1:18, corridor 2:12, whole watch scene 3:12-6:54 (painting over the fireplace 6:12), Paris talk 7:00-9:30 (his face 8:36, 8:54). Credits text on the street shots: crop or avoid.
-- STILL MISSING: slap, hospital corridor + Lucy, last scene with Catherine, trees. From the recap video or official clips; otherwise 3D / morph.
+- clip00001.mp4 (4:59, clean, picture 1920x800 at y 140): last scene, first half: wakes, Catherine 0:22, postcard 2:29, Bill at the door 3:07, "who am I" 3:30-4:50.
+- clip00003.mp4 (10:51, washed-out grey: fix with eq contrast 1.5, brightness -0.12, saturation 1.5): the whole last scene: crying 6:46-7:35, hug 8:08-9:30, window 9:58, trees 10:10-10:45. Use it only for what clip00001 lacks.
+- clip00005.mp4 (2:38, clean): the slap scene: first man 0:04-1:15, slap ~1:10-1:16, he becomes Paul 1:23, Anne holds him 1:30-2:30. Watermark after 2:32: do not use.
+- STILL MISSING: the hospital corridor + Lucy -> 3D shot: cupboard door opens on a corridor (no Lucy face).
