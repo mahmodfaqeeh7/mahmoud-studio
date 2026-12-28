@@ -63,6 +63,12 @@
       "comp": "E007",
       "out": "out/episode-007.mp4",
       "title": "كفرناحوم | القصة مش حقيقية… بس الوجع حقيقي"
+    },
+    {
+      "id": "episode-008-the-father",
+      "comp": "E008",
+      "out": "out/episode-008.mp4",
+      "title": "الأب | The Father"
     }
   ]
 }
