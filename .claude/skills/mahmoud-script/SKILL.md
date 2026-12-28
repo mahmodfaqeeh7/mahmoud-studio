@@ -67,6 +67,8 @@ Ep5 and Ep6 both lost half the viewers by 0:30 and about two thirds by 1:20; who
 - The last scene of the film is the emotional end: its own chapter, short lines, music off for two seconds, then the question to the viewer.
 - Heavy content (drugs, abuse, pregnancy): one line, no details, no methods.
 - He sends the plot summary or watches the film; check it against two other sources and mark the differences.
+- **Play a game with the viewer** when the film gives one (Ep8: the room behind the text changes; at the middle we ask what changed; one scene repeats word for word and the narrator says «لأ، الفيديو ما علّق»). It must be the film's own idea, not a gimmick.
+- Look for the official screenplay PDF (studios publish them for awards season): best source for exact events.
 - **Quran and hadith:** check the exact text and reference online. The verse is shown on screen in full (`VerseCard`); the voice gives only the meaning, in his words. Keep the full idea (Ep7: trusting God for provision AND being responsible for your children).
 - Names that can be misread get a pronunciation entry («سحر» -> «سَحَر»).
 

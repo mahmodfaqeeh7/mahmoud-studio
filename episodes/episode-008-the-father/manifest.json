@@ -1,7 +1,7 @@
 {
   "id": "episode-008-the-father",
   "title": "الأب | The Father",
-  "status": "script",
+  "status": "storyboard",
   "fps": 30,
   "width": 1920,
   "height": 1080,
@@ -13,7 +13,7 @@
     {
       "id": "B01",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
@@ -21,13 +21,29 @@
           "text": "رجل كبير سمع صوت بشقته. طلع يشوف، ولقى زلمة غريب قاعد بالصالون، عم يقرا جريدة."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "افتتاحية"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/hook_man_1.mp4",
+              "ms": 1500
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/hook_man_2.mp4",
+              "ms": 1200
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/hook_man_3.mp4",
+              "ms": 1300
+            }
+          ],
+          "credit": "The Father · Florian Zeller (2020)",
+          "full": true
+        },
+        "film": "hook_man"
       },
       "transition": "fade",
       "history": []
@@ -35,7 +51,7 @@
     {
       "id": "B02",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
@@ -43,13 +59,29 @@
           "text": "سأله: إنت مين؟ قاله: أنا جوز بنتك. وهاي الشقة شقتي، مش شقتك."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "افتتاحية"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/hook_mine_1.mp4",
+              "ms": 1300
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/hook_mine_2.mp4",
+              "ms": 1000
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/hook_mine_3.mp4",
+              "ms": 2700
+            }
+          ],
+          "credit": "The Father · Florian Zeller (2020)",
+          "full": true
+        },
+        "film": "hook_mine"
       },
       "transition": "fade",
       "history": []
@@ -57,7 +89,7 @@
     {
       "id": "B03",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
@@ -65,13 +97,29 @@
           "text": "وبعد شوي رجعت بنته من السوق. نفس الاسم، ونفس الحكي. بس بوجه مرَة تانية."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "افتتاحية"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/hook_anne_1.mp4",
+              "ms": 1900
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/hook_anne_2.mp4",
+              "ms": 1200
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/hook_anne_3.mp4",
+              "ms": 1700
+            }
+          ],
+          "credit": "The Father · Florian Zeller (2020)",
+          "full": true
+        },
+        "film": "hook_anne"
       },
       "transition": "fade",
       "history": []
@@ -79,7 +127,7 @@
     {
       "id": "B04",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
@@ -87,12 +135,13 @@
           "text": "يا إما في ناس عم تلعب عليه. يا إما في إشي أخطر بكتير."
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "افتتاحية"
+          "line": "في إشي أخطر بكتير",
+          "highlight": "أخطر"
         }
       },
       "transition": "fade",
@@ -101,7 +150,7 @@
     {
       "id": "B05",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
@@ -109,13 +158,26 @@
           "text": "هاد أنتوني، من فيلم «الأب»… أو بالإنجليزي: The Father. واليوم رح نشوف القصة بعيونه هو."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "افتتاحية"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/anthony_1.mp4",
+              "ms": 3900
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/anthony_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "الأب",
+          "sub": "The Father",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "anthony"
       },
       "transition": "fade",
       "history": []
@@ -123,7 +185,7 @@
     {
       "id": "B06",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
@@ -131,13 +193,11 @@
           "text": "وركّز بالغرفة اللي على الشاشة. رح أسألك عنها بعد شوي."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "افتتاحية"
-        }
+        "component": "Ep8Focus",
+        "props": {}
       },
       "transition": "fade",
       "history": []
@@ -145,7 +205,7 @@
     {
       "id": "B07",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "افتتاحية",
       "lines": [
         {
@@ -153,13 +213,11 @@
           "text": "أنا محمود. وهون بنفهم سوا القصص اللي بتغيّر عالمنا… ببساطة."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "افتتاحية"
-        }
+        "component": "Intro",
+        "props": {}
       },
       "transition": "fade",
       "history": []
@@ -167,7 +225,7 @@
     {
       "id": "B08",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الساعة",
       "lines": [
         {
@@ -175,13 +233,30 @@
           "text": "آن فاتت على أبوها معصّبة. لأنه طرد الممرضة اللي بتدير بالها عليه، وهاي مش أول وحدة."
         }
       ],
-      "estSeconds": 8,
+      "estSeconds": 7.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ١ · الساعة"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/anne_in_1.mp4",
+              "ms": 3600
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/anne_in_2.mp4",
+              "ms": 2500
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/anne_in_3.mp4",
+              "ms": 3600
+            }
+          ],
+          "title": "آن",
+          "sub": "بنته",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "anne_in"
       },
       "transition": "fade",
       "history": []
@@ -189,7 +264,7 @@
     {
       "id": "B09",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الساعة",
       "lines": [
         {
@@ -197,13 +272,26 @@
           "text": "ليش؟ لأنه متأكد إنها سرقت ساعته. وحكى إنه تركها قدّامها عن قصد، مصيدة."
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ١ · الساعة"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/trap_1.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/trap_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "مصيدة",
+          "sub": "للممرضة",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "trap"
       },
       "transition": "fade",
       "history": []
@@ -211,7 +299,7 @@
     {
       "id": "B10",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الساعة",
       "lines": [
         {
@@ -219,13 +307,30 @@
           "text": "آن سألته بهدوء: دوّرت بخزانة الحمّام؟ وهون أنتوني انصدم. كيف عرفت بالمخبأ السري؟"
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ١ · الساعة"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/cupboard_1.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/cupboard_2.mp4",
+              "ms": 2900
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/cupboard_3.mp4",
+              "ms": 2500
+            }
+          ],
+          "title": "خزانة الحمّام",
+          "sub": "المخبأ السري",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "cupboard"
       },
       "transition": "fade",
       "history": []
@@ -233,7 +338,7 @@
     {
       "id": "B11",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الساعة",
       "lines": [
         {
@@ -241,13 +346,30 @@
           "text": "راح ركض، ورجع والساعة على إيده. مبسوط، وكأنه ما صار إشي."
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ١ · الساعة"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/watch_back_1.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/watch_back_2.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/watch_back_3.mp4",
+              "ms": 3500
+            }
+          ],
+          "title": "ولا كأنه",
+          "sub": "صار إشي",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "watch_back"
       },
       "transition": "fade",
       "history": []
@@ -255,7 +377,7 @@
     {
       "id": "B12",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الساعة",
       "lines": [
         {
@@ -263,13 +385,11 @@
           "text": "بتضحك على الموقف. بس هالساعة رح تضل تضيع طول الفيلم."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ١ · الساعة"
-        }
+        "component": "Ep8Watch",
+        "props": {}
       },
       "transition": "fade",
       "history": []
@@ -277,7 +397,7 @@
     {
       "id": "B13",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الساعة",
       "lines": [
         {
@@ -285,13 +405,26 @@
           "text": "وقبل ما تطلع، آن حكتله خبر. حبّت واحد، وبدها تسافر تعيش معه بباريس."
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ١ · الساعة"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/paris_1.mp4",
+              "ms": 3900
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/paris_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "باريس",
+          "sub": "خبر من آن",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "paris"
       },
       "transition": "fade",
       "history": []
@@ -299,7 +432,7 @@
     {
       "id": "B14",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الساعة",
       "lines": [
         {
@@ -307,13 +440,25 @@
           "text": "سكت شوي، وسأل سؤال ولد صغير: طيب وأنا؟ شو رح يصير فيّي؟"
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ١ · الساعة"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/and_me_1.mp4",
+              "ms": 3900
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/and_me_2.mp4",
+              "ms": 3900
+            }
+          ],
+          "title": "وأنا؟",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "and_me"
       },
       "transition": "fade",
       "history": []
@@ -321,7 +466,7 @@
     {
       "id": "B15",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ١ · الساعة",
       "lines": [
         {
@@ -329,12 +474,14 @@
           "text": "احفظ هالكلمة عندك: باريس. رح نحتاجها بالآخر."
         }
       ],
-      "estSeconds": 3.5,
+      "estSeconds": 3.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
-          "title": "الفصل ١ · الساعة"
+          "state": 1,
+          "line": "احفظ هالكلمة: باريس",
+          "highlight": "باريس"
         }
       },
       "transition": "fade",
@@ -343,7 +490,7 @@
     {
       "id": "B16",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٢ · وجه غريب",
       "lines": [
         {
@@ -351,12 +498,14 @@
           "text": "هون بيصير المشهد اللي بلّشنا فيه. الزلمة الغريب، والجريدة، وجملة «هاي شقتي»."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
-          "title": "الفصل ٢ · وجه غريب"
+          "state": 1,
+          "line": "مين فينا الضيف؟",
+          "highlight": "الضيف"
         }
       },
       "transition": "fade",
@@ -365,7 +514,7 @@
     {
       "id": "B17",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٢ · وجه غريب",
       "lines": [
         {
@@ -373,13 +522,26 @@
           "text": "وبتفوت مرَة شايلة أكياس، وبتناديه بابا. أنتوني بيطلّع فيها، وما بيعرفها."
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٢ · وجه غريب"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/who_1.mp4",
+              "ms": 1900
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/who_2.mp4",
+              "ms": 2700
+            }
+          ],
+          "title": "بابا؟",
+          "sub": "مين هاي؟",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "who"
       },
       "transition": "fade",
       "history": []
@@ -387,7 +549,7 @@
     {
       "id": "B18",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٢ · وجه غريب",
       "lines": [
         {
@@ -395,12 +557,21 @@
           "text": "والفيلم ما ساعدنا. جاب ممثلة تانية بالكامل، وحكالنا: هاي آن."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "ClipPair",
         "props": {
-          "title": "الفصل ٢ · وجه غريب"
+          "a": {
+            "src": "episodes/episode-008-the-father/film/p_anne.mp4",
+            "t": "آن"
+          },
+          "b": {
+            "src": "episodes/episode-008-the-father/film/p_other.mp4",
+            "t": "كمان آن؟"
+          },
+          "mark": "≠",
+          "credit": "The Father · Florian Zeller (2020)"
         }
       },
       "transition": "fade",
@@ -409,7 +580,7 @@
     {
       "id": "B19",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٢ · وجه غريب",
       "lines": [
         {
@@ -417,13 +588,30 @@
           "text": "سألها عن جوزها اللي بالصالون. قالتله: أي جوز؟ أنا مطلّقة من أكتر من خمس سنين."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٢ · وجه غريب"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/husband_1.mp4",
+              "ms": 1200
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/husband_2.mp4",
+              "ms": 1700
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/husband_3.mp4",
+              "ms": 1600
+            }
+          ],
+          "title": "أي جوز؟",
+          "sub": "مطلّقة",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "husband"
       },
       "transition": "fade",
       "history": []
@@ -431,7 +619,7 @@
     {
       "id": "B20",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٢ · وجه غريب",
       "lines": [
         {
@@ -439,13 +627,25 @@
           "text": "رجع على الصالون يفرجيها إياه. الصالون فاضي."
         }
       ],
-      "estSeconds": 3.5,
+      "estSeconds": 3.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٢ · وجه غريب"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/empty_1.mp4",
+              "ms": 2900
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/empty_2.mp4",
+              "ms": 2900
+            }
+          ],
+          "title": "فاضي",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "empty"
       },
       "transition": "fade",
       "history": []
@@ -453,7 +653,7 @@
     {
       "id": "B21",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٢ · وجه غريب",
       "lines": [
         {
@@ -461,12 +661,14 @@
           "text": "سألها عن الجاجة اللي أعطته إياها قبل دقيقة. قالتله: أي جاجة؟"
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
-          "title": "الفصل ٢ · وجه غريب"
+          "state": 2,
+          "line": "أي جاجة؟",
+          "highlight": "جاجة؟"
         }
       },
       "transition": "fade",
@@ -475,7 +677,7 @@
     {
       "id": "B22",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٢ · وجه غريب",
       "lines": [
         {
@@ -483,12 +685,14 @@
           "text": "حط حالك مكانه. زلمة اختفى، وبنتك مش بوجهها، والكل بيطلّع فيك كأنه المشكلة عندك إنت."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
-          "title": "الفصل ٢ · وجه غريب"
+          "state": 2,
+          "line": "الكل بيطلّع فيك",
+          "sub": "كأنه المشكلة عندك إنت"
         }
       },
       "transition": "fade",
@@ -497,7 +701,7 @@
     {
       "id": "B23",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٢ · وجه غريب",
       "lines": [
         {
@@ -505,13 +709,26 @@
           "text": "أول فكرة رح تيجي ببالك: عم يلعبوا عليّي. وبدهم الشقة."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٢ · وجه غريب"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/suspicious_1.mp4",
+              "ms": 1600
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/suspicious_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "عم يلعبوا عليّي",
+          "sub": "وبدهم الشقة",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "suspicious"
       },
       "transition": "fade",
       "history": []
@@ -519,7 +736,7 @@
     {
       "id": "B24",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٢ · وجه غريب",
       "lines": [
         {
@@ -527,12 +744,14 @@
           "text": "وأنتوني فكّر هيك بالزبط. ومن وقتها، صار يشك بالكل."
         }
       ],
-      "estSeconds": 4.5,
+      "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
-          "title": "الفصل ٢ · وجه غريب"
+          "state": 2,
+          "line": "صار يشك بالكل",
+          "highlight": "بالكل"
         }
       },
       "transition": "fade",
@@ -541,7 +760,7 @@
     {
       "id": "B25",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٣ · المهندس اللي رقص",
       "lines": [
         {
@@ -549,13 +768,26 @@
           "text": "بعدها آن جابت ممرضة جديدة، صبية اسمها لورا. وفجأة، شفنا أنتوني تاني."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٣ · المهندس اللي رقص"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/laura_1.mp4",
+              "ms": 2500
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/laura_2.mp4",
+              "ms": 2600
+            }
+          ],
+          "title": "لورا",
+          "sub": "الممرضة الجديدة",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "laura"
       },
       "transition": "fade",
       "history": []
@@ -563,7 +795,7 @@
     {
       "id": "B26",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٣ · المهندس اللي رقص",
       "lines": [
         {
@@ -571,13 +803,25 @@
           "text": "مزح معها، وحكالها إنه كان رقّاص محترف. وقام فرجاها بنص الصالون."
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٣ · المهندس اللي رقص"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/dance_1.mp4",
+              "ms": 1800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/dance_2.mp4",
+              "ms": 900
+            }
+          ],
+          "title": "رقّاص؟",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "dance"
       },
       "transition": "fade",
       "history": []
@@ -585,7 +829,7 @@
     {
       "id": "B27",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٣ · المهندس اللي رقص",
       "lines": [
         {
@@ -593,12 +837,14 @@
           "text": "آن صحّحتله بصوت واطي: بابا، إنت كنت مهندس."
         }
       ],
-      "estSeconds": 4,
+      "estSeconds": 3.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
-          "title": "الفصل ٣ · المهندس اللي رقص"
+          "state": 3,
+          "line": "بابا، إنت كنت مهندس",
+          "highlight": "مهندس"
         }
       },
       "transition": "fade",
@@ -607,7 +853,7 @@
     {
       "id": "B28",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٣ · المهندس اللي رقص",
       "lines": [
         {
@@ -615,13 +861,30 @@
           "text": "وحكى للورا إنها بتشبه بنته التانية، لوسي. الرسّامة. الغالية عليه."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٣ · المهندس اللي رقص"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/like_lucy_1.mp4",
+              "ms": 1200
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/like_lucy_2.mp4",
+              "ms": 1400
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/like_lucy_3.mp4",
+              "ms": 1200
+            }
+          ],
+          "title": "لوسي",
+          "sub": "بنته التانية",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "like_lucy"
       },
       "transition": "fade",
       "history": []
@@ -629,7 +892,7 @@
     {
       "id": "B29",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٣ · المهندس اللي رقص",
       "lines": [
         {
@@ -637,12 +900,15 @@
           "text": "لوسي اللي رسمت اللوحة المعلّقة بالصالون. وصارلها زمان ما إجت تزوره، وما حدا بيحكيله ليش."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
-          "title": "الفصل ٣ · المهندس اللي رقص"
+          "state": 3,
+          "line": "لوسي رسمت اللوحة",
+          "highlight": "لوسي",
+          "sub": "وما حدا بيحكيله وينها"
         }
       },
       "transition": "fade",
@@ -651,7 +917,7 @@
     {
       "id": "B30",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٣ · المهندس اللي رقص",
       "lines": [
         {
@@ -659,13 +925,29 @@
           "text": "وبلحظة، وجهه قلب. صار يجرّح ببنته قدّام الغريبة، وحكى إنها بتستنى موته عشان الشقة."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٣ · المهندس اللي رقص"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/turn_1.mp4",
+              "ms": 1300
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/turn_2.mp4",
+              "ms": 1300
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/turn_3.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "وجهه قلب",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "turn"
       },
       "transition": "fade",
       "history": []
@@ -673,7 +955,7 @@
     {
       "id": "B31",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٣ · المهندس اللي رقص",
       "lines": [
         {
@@ -681,13 +963,24 @@
           "text": "آن وقفت مكانها، وعيونها دمّعت."
         }
       ],
-      "estSeconds": 2.5,
+      "estSeconds": 2.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٣ · المهندس اللي رقص"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/anne_tears_1.mp4",
+              "ms": 1800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/anne_tears_2.mp4",
+              "ms": 2000
+            }
+          ],
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "anne_tears"
       },
       "transition": "fade",
       "history": []
@@ -695,7 +988,7 @@
     {
       "id": "B32",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٣ · المهندس اللي رقص",
       "lines": [
         {
@@ -703,12 +996,14 @@
           "text": "وهون إنت بتحتار. هاد زلمة قاسي؟ ولا زلمة خايف؟"
         }
       ],
-      "estSeconds": 4.5,
+      "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
-          "title": "الفصل ٣ · المهندس اللي رقص"
+          "state": 4,
+          "line": "زلمة قاسي؟ ولا زلمة خايف؟",
+          "highlight": "خايف؟"
         }
       },
       "transition": "fade",
@@ -717,21 +1012,27 @@
     {
       "id": "B33",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٤ · لاحظت الغرفة؟",
       "lines": [
         {
           "id": "c4-1",
           "text": "وهسا السؤال اللي وعدتك فيه. الغرفة اللي بتطلع على الشاشة من أول الحلقة… شو اللي تغيّر فيها؟"
+        },
+        {
+          "id": "c4-2",
+          "text": "اللوحة راحت. الحيطة صار لونها تاني. والكرسي مش نفس الكرسي."
+        },
+        {
+          "id": "c4-3",
+          "text": "إذا ما لاحظت، عادي. هاي بالزبط حيلة الفيلم."
         }
       ],
-      "estSeconds": 8.5,
+      "estSeconds": 15.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
-        }
+        "component": "Ep8Reveal",
+        "props": {}
       },
       "transition": "fade",
       "history": []
@@ -739,21 +1040,38 @@
     {
       "id": "B34",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٤ · لاحظت الغرفة؟",
       "lines": [
         {
-          "id": "c4-2",
-          "text": "اللوحة راحت. الحيطة صار لونها تاني. والكرسي مش نفس الكرسي."
+          "id": "c4-4",
+          "text": "المخرج فلوريان زيلر صوّر بشقة وحدة جوّا استوديو. وكل يوم كانوا يغيّروا فيها إشي صغير: لون، أو كرسي."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 7.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/same_flat_1.mp4",
+              "ms": 1400
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/same_flat_2.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/same_flat_3.mp4",
+              "ms": 2400
+            }
+          ],
+          "title": "شقة وحدة",
+          "sub": "بتتغيّر كل يوم",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "same_flat"
       },
       "transition": "fade",
       "history": []
@@ -761,20 +1079,21 @@
     {
       "id": "B35",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٤ · لاحظت الغرفة؟",
       "lines": [
         {
-          "id": "c4-3",
-          "text": "إذا ما لاحظت، عادي. هاي بالزبط حيلة الفيلم."
+          "id": "c4-5",
+          "text": "المطلوب إنك تحس إنه في إشي غلط، وما تعرف تحكي شو هو."
         }
       ],
-      "estSeconds": 4,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
+          "line": "في إشي غلط… بس شو هو؟",
+          "highlight": "شو هو؟"
         }
       },
       "transition": "fade",
@@ -783,20 +1102,21 @@
     {
       "id": "B36",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٤ · لاحظت الغرفة؟",
       "lines": [
         {
-          "id": "c4-4",
-          "text": "المخرج فلوريان زيلر صوّر بشقة وحدة جوّا استوديو. وكل يوم كانوا يغيّروا فيها إشي صغير: لون، أو كرسي."
+          "id": "c4-6",
+          "text": "لأنه الحقيقة إنه ما في حدا عم يلعب على أنتوني."
         }
       ],
-      "estSeconds": 9,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
+          "line": "ما في حدا عم يلعب عليه",
+          "highlight": "ما في حدا"
         }
       },
       "transition": "fade",
@@ -805,51 +1125,7 @@
     {
       "id": "B37",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · لاحظت الغرفة؟",
-      "lines": [
-        {
-          "id": "c4-5",
-          "text": "المطلوب إنك تحس إنه في إشي غلط، وما تعرف تحكي شو هو."
-        }
-      ],
-      "estSeconds": 6,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B38",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · لاحظت الغرفة؟",
-      "lines": [
-        {
-          "id": "c4-6",
-          "text": "لأنه الحقيقة إنه ما في حدا عم يلعب على أنتوني."
-        }
-      ],
-      "estSeconds": 5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B39",
-      "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٤ · لاحظت الغرفة؟",
       "lines": [
         {
@@ -857,12 +1133,75 @@
           "text": "أنتوني معه خرف… أو بالإنجليزي: Dementia. مرض بياخد الذاكرة، والوقت، ووجوه الناس."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Ep8Dementia",
+        "props": {}
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B38",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · لاحظت الغرفة؟",
+      "lines": [
+        {
+          "id": "c4-8",
+          "text": "أغلب الأفلام بتفرّجك على المريض من برّا. هاد الفيلم حبسك جوّا راسه."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/inside_1.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/inside_2.mp4",
+              "ms": 1500
+            }
+          ],
+          "title": "جوّا راسه",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "inside"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B39",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٤ · لاحظت الغرفة؟",
+      "lines": [
+        {
+          "id": "c4-9",
+          "text": "والشقة اللي مستعد يحارب عشانها؟ كانت بيت بنته. وهو عايش عندها، ومش عارف."
+        }
+      ],
+      "estSeconds": 5.7,
+      "visual": {
+        "type": "remotion",
+        "component": "SplitVerdict",
+        "props": {
+          "left": {
+            "who": "اللي بيفكّره",
+            "verdict": "هاي شقتي",
+            "ok": null
+          },
+          "right": {
+            "who": "الحقيقة",
+            "verdict": "بيت بنته",
+            "ok": null
+          }
         }
       },
       "transition": "fade",
@@ -871,20 +1210,22 @@
     {
       "id": "B40",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٤ · لاحظت الغرفة؟",
       "lines": [
         {
-          "id": "c4-8",
-          "text": "أغلب الأفلام بتفرّجك على المريض من برّا. هاد الفيلم حبسك جوّا راسه."
+          "id": "c4-10",
+          "text": "عشان هيك لما سألها وين راحت لوحة لوسي، قالتله: ما كان في لوحة هون أصلًا."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
+          "state": 4,
+          "line": "ما كان في لوحة هون",
+          "highlight": "لوحة"
         }
       },
       "transition": "fade",
@@ -893,20 +1234,21 @@
     {
       "id": "B41",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٤ · لاحظت الغرفة؟",
       "lines": [
         {
-          "id": "c4-9",
-          "text": "والشقة اللي مستعد يحارب عشانها؟ كانت بيت بنته. وهو عايش عندها، ومش عارف."
+          "id": "c4-11",
+          "text": "وخلينا دقيقين: هاد مش «كبر وخرّف» وبس. هاد مرض. تلتين الناس اللي بالتسعينات من عمرهم، ما معهم خرف أصلًا."
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 8.3,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
+          "line": "الخرف مرض… مش كِبَر وبس",
+          "highlight": "مرض"
         }
       },
       "transition": "fade",
@@ -915,20 +1257,21 @@
     {
       "id": "B42",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٤ · لاحظت الغرفة؟",
       "lines": [
         {
-          "id": "c4-10",
-          "text": "عشان هيك لما سألها وين راحت لوحة لوسي، قالتله: ما كان في لوحة هون أصلًا."
+          "id": "c4-12",
+          "text": "وزيلر بيعرف هالوجع من بيته. ستّه اللي ربّته بلّش معها الخرف، وهو عمره خمسطعش سنة."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
+          "text": "ستّه اللي ربّته",
+          "sub": "فلوريان زيلر، كان عمره 15"
         }
       },
       "transition": "fade",
@@ -937,20 +1280,21 @@
     {
       "id": "B43",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٤ · لاحظت الغرفة؟",
       "lines": [
         {
-          "id": "c4-11",
-          "text": "وخلينا دقيقين: هاد مش «كبر وخرّف» وبس. هاد مرض. تلتين الناس اللي بالتسعينات من عمرهم، ما معهم خرف أصلًا."
+          "id": "c4-13",
+          "text": "إذا فهمت كيف غرفة وحدة لعبت بعقلك، اشترك بالقناة. لأنه القصة الجاي من الجهة التانية: عيون بنته."
         }
       ],
-      "estSeconds": 9.5,
+      "estSeconds": 7.4,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Character",
         "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
+          "pose": "friendly-waving-anime-avatar",
+          "caption": "اشترك بالقناة"
         }
       },
       "transition": "fade",
@@ -959,21 +1303,38 @@
     {
       "id": "B44",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · لاحظت الغرفة؟",
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · آن",
       "lines": [
         {
-          "id": "c4-12",
-          "text": "وزيلر بيعرف هالوجع من بيته. ستّه اللي ربّته بلّش معها الخرف، وهو عمره خمسطعش سنة."
+          "id": "c5-1",
+          "text": "تخيّل يومك زي يوم آن. نفس الاتهام، ونفس السؤال، ونفس الساعة الضايعة. كل يوم."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/anne_day_1.mp4",
+              "ms": 2200
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/anne_day_2.mp4",
+              "ms": 1400
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/anne_day_3.mp4",
+              "ms": 1400
+            }
+          ],
+          "title": "آن",
+          "sub": "كل يوم",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "anne_day"
       },
       "transition": "fade",
       "history": []
@@ -981,20 +1342,21 @@
     {
       "id": "B45",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٤ · لاحظت الغرفة؟",
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · آن",
       "lines": [
         {
-          "id": "c4-13",
-          "text": "إذا فهمت كيف غرفة وحدة لعبت بعقلك، اشترك بالقناة. لأنه القصة الجاي من الجهة التانية: عيون بنته."
+          "id": "c5-2",
+          "text": "وأبوك بيحكي قدّام الناس إنه أختك أحسن منك. وإنت اللي قاعد معه."
         }
       ],
-      "estSeconds": 8.5,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٤ · لاحظت الغرفة؟"
+          "line": "أختك أحسن منك",
+          "highlight": "أحسن منك"
         }
       },
       "transition": "fade",
@@ -1003,20 +1365,25 @@
     {
       "id": "B46",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٥ · آن",
       "lines": [
         {
-          "id": "c5-1",
-          "text": "تخيّل يومك زي يوم آن. نفس الاتهام، ونفس السؤال، ونفس الساعة الضايعة. كل يوم."
+          "id": "c5-3",
+          "text": "وكانت مرتّبة سفرة على إيطاليا مع جوزها. والتغت بسبب أبوها."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "DocumentCard",
         "props": {
-          "title": "الفصل ٥ · آن"
+          "header": "سفرة إيطاليا",
+          "lines": [
+            "المسافرين: آن وجوزها",
+            "السبب: أبوها"
+          ],
+          "stamp": "ملغية"
         }
       },
       "transition": "fade",
@@ -1025,51 +1392,7 @@
     {
       "id": "B47",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · آن",
-      "lines": [
-        {
-          "id": "c5-2",
-          "text": "وأبوك بيحكي قدّام الناس إنه أختك أحسن منك. وإنت اللي قاعد معه."
-        }
-      ],
-      "estSeconds": 6,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · آن"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B48",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · آن",
-      "lines": [
-        {
-          "id": "c5-3",
-          "text": "وكانت مرتّبة سفرة على إيطاليا مع جوزها. والتغت بسبب أبوها."
-        }
-      ],
-      "estSeconds": 5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · آن"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B49",
-      "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٥ · آن",
       "lines": [
         {
@@ -1077,21 +1400,33 @@
           "text": "وصار ينسى كيف يلبس بلوزته. فصارت هي تلبّسه، زي ما الأب بيلبّس ولده."
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٥ · آن"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/sweater_1.mp4",
+              "ms": 1200
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/sweater_2.mp4",
+              "ms": 3100
+            }
+          ],
+          "title": "هي بتلبّسه",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "sweater"
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B50",
+      "id": "B48",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٥ · آن",
       "lines": [
         {
@@ -1099,21 +1434,37 @@
           "text": "وعلى العشا، أنتوني سمع آن وجوزها عم يحكوا عنه. جوزها بدّه دار رعاية، وهي مش قادرة."
         }
       ],
-      "estSeconds": 8,
+      "estSeconds": 7.0,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٥ · آن"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/dinner_1.mp4",
+              "ms": 1500
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/dinner_2.mp4",
+              "ms": 1600
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/dinner_3.mp4",
+              "ms": 1400
+            }
+          ],
+          "title": "دار رعاية؟",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "dinner"
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B51",
+      "id": "B49",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٥ · آن",
       "lines": [
         {
@@ -1121,21 +1472,33 @@
           "text": "دخل عليهم، فسكتوا. قعد ياكل جاج، وقام يجيب كمان قطعة، ونسي ليش قام."
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٥ · آن"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/dinner2_1.mp4",
+              "ms": 2800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/dinner2_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "سكتوا",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "dinner2"
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B52",
+      "id": "B50",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٥ · آن",
       "lines": [
         {
@@ -1143,21 +1506,37 @@
           "text": "ولما رجع، سمع آن وجوزها عم يحكوا عنه. جوزها بدّه دار رعاية، وهي مش قادرة."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٥ · آن"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/dinner_1.mp4",
+              "ms": 1500
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/dinner_2.mp4",
+              "ms": 1600
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/dinner_3.mp4",
+              "ms": 1400
+            }
+          ],
+          "title": "دار رعاية؟",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "dinner"
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B53",
+      "id": "B51",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٥ · آن",
       "lines": [
         {
@@ -1165,12 +1544,82 @@
           "text": "لأ، الفيديو ما علّق. المشهد انعاد بنفس الحكي. هيك بيمشي الوقت براس أنتوني: دايرة."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Ep8Loop",
+        "props": {}
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B52",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · آن",
+      "lines": [
+        {
+          "id": "c5-9",
+          "text": "وبمشهد صعب، رجل ضربه كف، وحكاله إنه خارب حياة بنته. وأنتوني غطّى وجهه زي ولد صغير."
+        }
+      ],
+      "estSeconds": 7.0,
+      "visual": {
+        "type": "remotion",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٥ · آن"
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/slap_1.mp4",
+              "ms": 3700
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/slap_2.mp4",
+              "ms": 1300
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/slap_3.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/slap_4.mp4",
+              "ms": 3800
+            }
+          ],
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "slap"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B53",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · آن",
+      "lines": [
+        {
+          "id": "c5-10",
+          "text": "صار فعلًا؟ ولا خوفه اخترعه؟ الفيلم ما بيجاوبك. بس الخوف كان حقيقي."
+        }
+      ],
+      "estSeconds": 5.2,
+      "visual": {
+        "type": "remotion",
+        "component": "ClipPair",
+        "props": {
+          "a": {
+            "src": "episodes/episode-008-the-father/film/p_slap1.mp4",
+            "t": "هاد اللي ضربه؟"
+          },
+          "b": {
+            "src": "episodes/episode-008-the-father/film/p_slap2.mp4",
+            "t": "ولا هاد؟"
+          },
+          "mark": "?",
+          "credit": "The Father · Florian Zeller (2020)"
         }
       },
       "transition": "fade",
@@ -1179,21 +1628,34 @@
     {
       "id": "B54",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٥ · آن",
       "lines": [
         {
-          "id": "c5-9",
-          "text": "وبمشهد صعب، رجل ضربه كف، وحكاله إنه خارب حياة بنته. وأنتوني غطّى وجهه زي ولد صغير."
+          "id": "c5-11",
+          "text": "وآن، لحالها بالمطبخ، انكسرت معها كاسة. نزلت تلمّ القزاز، وصارت تبكي."
         }
       ],
-      "estSeconds": 8,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٥ · آن"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/cup_1.mp4",
+              "ms": 2200
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/cup_2.mp4",
+              "ms": 2400
+            }
+          ],
+          "title": "انكسرت",
+          "sub": "كاسة بالمطبخ",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "cup"
       },
       "transition": "fade",
       "history": []
@@ -1201,20 +1663,20 @@
     {
       "id": "B55",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٥ · آن",
       "lines": [
         {
-          "id": "c5-10",
-          "text": "صار فعلًا؟ ولا خوفه اخترعه؟ الفيلم ما بيجاوبك. بس الخوف كان حقيقي."
+          "id": "c5-12",
+          "text": "ما كانت تبكي على الكاسة."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 2.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ٥ · آن"
+          "text": "مش على الكاسة"
         }
       },
       "transition": "fade",
@@ -1223,21 +1685,27 @@
     {
       "id": "B56",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٥ · آن",
       "lines": [
         {
-          "id": "c5-11",
-          "text": "وآن، لحالها بالمطبخ، انكسرت معها كاسة. نزلت تلمّ القزاز، وصارت تبكي."
+          "id": "c5-13",
+          "text": "منظمة الصحة العالمية بتحكي إنه اللي بيرعى مريض خرف، بيعطيه بالمتوسط خمس ساعات كل يوم."
+        },
+        {
+          "id": "c5-14",
+          "text": "خمس ساعات من عمرك، لإنسان ممكن بآخرهم يسألك: إنت مين؟"
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 10.9,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "StatCounter",
         "props": {
-          "title": "الفصل ٥ · آن"
-        }
+          "value": 5,
+          "label": "ساعات كل يوم"
+        },
+        "source": "منظمة الصحة العالمية: متوسط رعاية مريض الخرف"
       },
       "transition": "fade",
       "history": []
@@ -1245,21 +1713,27 @@
     {
       "id": "B57",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · آن",
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · لوسي",
       "lines": [
         {
-          "id": "c5-12",
-          "text": "ما كانت تبكي على الكاسة."
+          "id": "c6-1",
+          "text": "وبليلة، أنتوني سمع صوت لوسي عم تناديه. لحق الصوت، وفتح باب خزانة بالشقة."
+        },
+        {
+          "id": "c6-2",
+          "text": "ورا الباب ما كان في أواعي. كان في ممر مستشفى."
+        },
+        {
+          "id": "c6-3",
+          "text": "وبآخره بنت على تخت، وجهها كله جروح. لفّت عليه، وحكتله: بابا."
         }
       ],
-      "estSeconds": 2.5,
+      "estSeconds": 14.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٥ · آن"
-        }
+        "component": "Ep8Door",
+        "props": {}
       },
       "transition": "fade",
       "history": []
@@ -1267,20 +1741,20 @@
     {
       "id": "B58",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · آن",
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · لوسي",
       "lines": [
         {
-          "id": "c5-13",
-          "text": "منظمة الصحة العالمية بتحكي إنه اللي بيرعى مريض خرف، بيعطيه بالمتوسط خمس ساعات كل يوم."
+          "id": "c6-4",
+          "text": "لوسي ما كانت زعلانة منه، ولا مشغولة. لوسي صار معها حادث، وماتت."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ٥ · آن"
+          "text": "لوسي ماتت"
         }
       },
       "transition": "fade",
@@ -1289,20 +1763,21 @@
     {
       "id": "B59",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٥ · آن",
+      "status": "storyboard",
+      "chapter": "الفصل ٦ · لوسي",
       "lines": [
         {
-          "id": "c5-14",
-          "text": "خمس ساعات من عمرك، لإنسان ممكن بآخرهم يسألك: إنت مين؟"
+          "id": "c6-5",
+          "text": "والكل بيعرف. إلا أبوها. لأنه دماغه محى الخبر، وخلّى الشوق."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٥ · آن"
+          "line": "محى الخبر… وخلّى الشوق",
+          "highlight": "الشوق"
         }
       },
       "transition": "fade",
@@ -1311,21 +1786,33 @@
     {
       "id": "B60",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٦ · لوسي",
       "lines": [
         {
-          "id": "c6-1",
-          "text": "وبليلة، أنتوني سمع صوت لوسي عم تناديه. لحق الصوت، وفتح باب خزانة بالشقة."
+          "id": "c6-6",
+          "text": "فكّر فيها من جهة آن. كل ما يسأل وين لوسي، شو بتحكيله؟"
         }
       ],
-      "estSeconds": 6.5,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٦ · لوسي"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/anne_ask_1.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/anne_ask_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "شو بتحكيله؟",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "anne_ask"
       },
       "transition": "fade",
       "history": []
@@ -1333,20 +1820,29 @@
     {
       "id": "B61",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٦ · لوسي",
       "lines": [
         {
-          "id": "c6-2",
-          "text": "ورا الباب ما كان في أواعي. كان في ممر مستشفى."
+          "id": "c6-7",
+          "text": "الحقيقة، ويسمعها كأنها أول مرة؟ ولا بتسكت، وبتحمل الوجع لحالها؟"
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "SplitVerdict",
         "props": {
-          "title": "الفصل ٦ · لوسي"
+          "left": {
+            "who": "الحقيقة",
+            "verdict": "كل مرة كأنها أول مرة",
+            "ok": null
+          },
+          "right": {
+            "who": "السكوت",
+            "verdict": "وتحمل لحالها",
+            "ok": null
+          }
         }
       },
       "transition": "fade",
@@ -1355,21 +1851,32 @@
     {
       "id": "B62",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٦ · لوسي",
       "lines": [
         {
-          "id": "c6-3",
-          "text": "وبآخره بنت على تخت، وجهها كله جروح. لفّت عليه، وحكتله: بابا."
+          "id": "c6-8",
+          "text": "لما سألها، ما جاوبت. بس نزلت دموعها. وهو، اللي مش فاهم ليش، حط إيده على خدها يواسيها."
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 7.4,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٦ · لوسي"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/cheek_1.mp4",
+              "ms": 3900
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/cheek_2.mp4",
+              "ms": 3900
+            }
+          ],
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "cheek"
       },
       "transition": "fade",
       "history": []
@@ -1377,21 +1884,34 @@
     {
       "id": "B63",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · لوسي",
+      "status": "storyboard",
+      "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c6-4",
-          "text": "لوسي ما كانت زعلانة منه، ولا مشغولة. لوسي صار معها حادث، وماتت."
+          "id": "c7-1",
+          "text": "بالآخر، آن حكتله وهو قاعد بغرفة صغيرة: يمكن هون أحسن لحالتك."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٦ · لوسي"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/care_1.mp4",
+              "ms": 1400
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/care_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "هون أحسن",
+          "sub": "لحالتك",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "care"
       },
       "transition": "fade",
       "history": []
@@ -1399,20 +1919,22 @@
     {
       "id": "B64",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · لوسي",
+      "status": "storyboard",
+      "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c6-5",
-          "text": "والكل بيعرف. إلا أبوها. لأنه دماغه محى الخبر، وخلّى الشوق."
+          "id": "c7-2",
+          "text": "وحكتله إنها مسافرة تعيش بباريس. باريس اللي حسبناها بنص الفيلم من خياله."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
-          "title": "الفصل ٦ · لوسي"
+          "state": 5,
+          "line": "باريس كانت حقيقة",
+          "highlight": "حقيقة"
         }
       },
       "transition": "fade",
@@ -1421,21 +1943,30 @@
     {
       "id": "B65",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · لوسي",
+      "status": "storyboard",
+      "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c6-6",
-          "text": "فكّر فيها من جهة آن. كل ما يسأل وين لوسي، شو بتحكيله؟"
+          "id": "c7-3",
+          "text": "طلعت من عنده، وركبت تكسي، وبكت طول الطريق."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 3.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٦ · لوسي"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/leaving_1.mp4",
+              "ms": 3100
+            }
+          ],
+          "title": "طلعت",
+          "sub": "وبكت",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "leaving"
       },
       "transition": "fade",
       "history": []
@@ -1443,20 +1974,30 @@
     {
       "id": "B66",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · لوسي",
+      "status": "storyboard",
+      "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c6-7",
-          "text": "الحقيقة، ويسمعها كأنها أول مرة؟ ولا بتسكت، وبتحمل الوجع لحالها؟"
+          "id": "c7-4",
+          "text": "وهون السؤال اللي بيقسم الناس. آن تخلّت عن أبوها؟ ولا عطت كل اللي عندها؟"
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "SplitVerdict",
         "props": {
-          "title": "الفصل ٦ · لوسي"
+          "left": {
+            "who": "تخلّت عنه؟",
+            "verdict": "",
+            "ok": null
+          },
+          "right": {
+            "who": "عطت كل اللي عندها؟",
+            "verdict": "",
+            "ok": null
+          },
+          "question": "آن"
         }
       },
       "transition": "fade",
@@ -1465,20 +2006,29 @@
     {
       "id": "B67",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٦ · لوسي",
+      "status": "storyboard",
+      "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c6-8",
-          "text": "لما سألها، ما جاوبت. بس نزلت دموعها. وهو، اللي مش فاهم ليش، حط إيده على خدها يواسيها."
+          "id": "c7-5",
+          "text": "في ناس رح تحكي: هاد أبوها، مستحيل تتركه. وناس رح تحكي: هي كمان إنسانة، ومن حقها تعيش."
         }
       ],
-      "estSeconds": 8.5,
+      "estSeconds": 7.4,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "SplitVerdict",
         "props": {
-          "title": "الفصل ٦ · لوسي"
+          "left": {
+            "who": "ناس",
+            "verdict": "هاد أبوها، مستحيل تتركه",
+            "ok": null
+          },
+          "right": {
+            "who": "وناس",
+            "verdict": "من حقها تعيش",
+            "ok": null
+          }
         }
       },
       "transition": "fade",
@@ -1487,20 +2037,21 @@
     {
       "id": "B68",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c7-1",
-          "text": "بالآخر، آن حكتله وهو قاعد بغرفة صغيرة: يمكن هون أحسن لحالتك."
+          "id": "c7-6",
+          "text": "المخرج، لما حكى عن ستّه، لخّصها هيك: بتحب إنسان، وبتكتشف إنه الحب لحاله ما بيكفي."
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
+          "line": "الحب لحاله ما بيكفي",
+          "highlight": "ما بيكفي"
         }
       },
       "transition": "fade",
@@ -1509,21 +2060,23 @@
     {
       "id": "B69",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c7-2",
-          "text": "وحكتله إنها مسافرة تعيش بباريس. باريس اللي حسبناها بنص الفيلم من خياله."
+          "id": "c7-7",
+          "text": "وهاي مش قصة لندن بس. بالعالم في سبعة وخمسين مليون إنسان عايشين مع الخرف."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "StatCounter",
         "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
-        }
+          "value": 57,
+          "label": "مليون إنسان مع الخرف"
+        },
+        "source": "منظمة الصحة العالمية"
       },
       "transition": "fade",
       "history": []
@@ -1531,21 +2084,23 @@
     {
       "id": "B70",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c7-3",
-          "text": "طلعت من عنده، وركبت تكسي، وبكت طول الطريق."
+          "id": "c7-8",
+          "text": "وبالأردن، التقديرات بتحكي عن حوالي واحد وتلاتين ألف. ورا كل واحد فيهم، بيت كامل تعبان."
         }
       ],
-      "estSeconds": 4,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "StatCounter",
         "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
-        }
+          "value": 31,
+          "label": "ألف بالأردن"
+        },
+        "source": "تقديرات 2023"
       },
       "transition": "fade",
       "history": []
@@ -1553,20 +2108,21 @@
     {
       "id": "B71",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c7-4",
-          "text": "وهون السؤال اللي بيقسم الناس. آن تخلّت عن أبوها؟ ولا عطت كل اللي عندها؟"
+          "id": "c7-9",
+          "text": "وعنا، كلمة «دار مسنين» لحالها بتخوّف. فكتير بيوت بتحمل، وبتسكت، وما حدا بيسألها كيفكم."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
+          "line": "«دار مسنين»… كلمة بتخوّف",
+          "highlight": "بتخوّف"
         }
       },
       "transition": "fade",
@@ -1575,20 +2131,20 @@
     {
       "id": "B72",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c7-5",
-          "text": "في ناس رح تحكي: هاد أبوها، مستحيل تتركه. وناس رح تحكي: هي كمان إنسانة، ومن حقها تعيش."
+          "id": "c7-10",
+          "text": "والقرآن حكى عن هاي اللحظة بالذات. لما يكبروا… وهم عندك."
         }
       ],
-      "estSeconds": 8.5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
+          "text": "لما يكبروا… وهم عندك"
         }
       },
       "transition": "fade",
@@ -1597,20 +2153,21 @@
     {
       "id": "B73",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c7-6",
-          "text": "المخرج، لما حكى عن ستّه، لخّصها هيك: بتحب إنسان، وبتكتشف إنه الحب لحاله ما بيكفي."
+          "id": "c7-11",
+          "text": "ربنا نهانا نحكيلهم حتى كلمة «أف». وأمرنا نحكي معهم بكلام كريم."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "VerseCard",
         "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
+          "text": "وَقَضَىٰ رَبُّكَ أَلَّا تَعْبُدُوا إِلَّا إِيَّاهُ وَبِالْوَالِدَيْنِ إِحْسَانًا ۚ إِمَّا يَبْلُغَنَّ عِندَكَ الْكِبَرَ أَحَدُهُمَا أَوْ كِلَاهُمَا فَلَا تَقُل لَّهُمَا أُفٍّ وَلَا تَنْهَرْهُمَا وَقُل لَّهُمَا قَوْلًا كَرِيمًا",
+          "surah": "سورة الإسراء · الآية ٢٣"
         }
       },
       "transition": "fade",
@@ -1619,20 +2176,21 @@
     {
       "id": "B74",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c7-7",
-          "text": "وهاي مش قصة لندن بس. بالعالم في سبعة وخمسين مليون إنسان عايشين مع الخرف."
+          "id": "c7-12",
+          "text": "والآية اللي بعدها علّمتنا ندعيلهم بالرحمة، زي ما ربّونا وإحنا صغار."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "MoodScene",
         "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
+          "text": "ندعيلهم بالرحمة",
+          "sub": "زي ما ربّونا وإحنا صغار"
         }
       },
       "transition": "fade",
@@ -1641,20 +2199,21 @@
     {
       "id": "B75",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
       "lines": [
         {
-          "id": "c7-8",
-          "text": "وبالأردن، التقديرات بتحكي عن حوالي واحد وتلاتين ألف. ورا كل واحد فيهم، بيت كامل تعبان."
+          "id": "c7-13",
+          "text": "كان في وقت، إنت كمان ما بتعرف اسمك، ولا بتاكل لحالك. وهم اللي شالوك."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
         "component": "TitleCard",
         "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
+          "line": "وهم اللي شالوك",
+          "highlight": "شالوك"
         }
       },
       "transition": "fade",
@@ -1663,21 +2222,34 @@
     {
       "id": "B76",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٧ · الحب ما بيكفي؟",
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · ورق الشجر",
       "lines": [
         {
-          "id": "c7-9",
-          "text": "وعنا، كلمة «دار مسنين» لحالها بتخوّف. فكتير بيوت بتحمل، وبتسكت، وما حدا بيسألها كيفكم."
+          "id": "c8-1",
+          "text": "آخر مشهد. أنتوني صحي بغرفته، وفاتت عليه ممرضة اسمها كاثرين."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/catherine_1.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/catherine_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "كاثرين",
+          "sub": "ممرضة",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "catherine"
       },
       "transition": "fade",
       "history": []
@@ -1685,20 +2257,29 @@
     {
       "id": "B77",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٧ · الحب ما بيكفي؟",
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · ورق الشجر",
       "lines": [
         {
-          "id": "c7-10",
-          "text": "والقرآن حكى عن هاي اللحظة بالذات. لما يكبروا… وهم عندك."
+          "id": "c8-2",
+          "text": "وجهها؟ نفس وجه المرَة اللي إجت بالأكياس. والزلمة تبع الجريدة، طلع ممرض اسمه بيل."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "ClipPair",
         "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
+          "a": {
+            "src": "episodes/episode-008-the-father/film/p_other.mp4",
+            "t": "المرَة الغريبة"
+          },
+          "b": {
+            "src": "episodes/episode-008-the-father/film/p_nurse.mp4",
+            "t": "كاثرين"
+          },
+          "mark": "=",
+          "credit": "The Father · Florian Zeller (2020)"
         }
       },
       "transition": "fade",
@@ -1707,20 +2288,29 @@
     {
       "id": "B78",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٧ · الحب ما بيكفي؟",
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · ورق الشجر",
       "lines": [
         {
-          "id": "c7-11",
-          "text": "ربنا نهانا نحكيلهم حتى كلمة «أف». وأمرنا نحكي معهم بكلام كريم."
+          "id": "c8-3",
+          "text": "يعني على الأغلب، ما كان في غريب بالقصة. كان في عقل عم يخلط الوجوه ببعض."
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "ClipPair",
         "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
+          "a": {
+            "src": "episodes/episode-008-the-father/film/p_man.mp4",
+            "t": "الزلمة الغريب"
+          },
+          "b": {
+            "src": "episodes/episode-008-the-father/film/p_bill.mp4",
+            "t": "بيل"
+          },
+          "mark": "=",
+          "credit": "The Father · Florian Zeller (2020)"
         }
       },
       "transition": "fade",
@@ -1729,117 +2319,7 @@
     {
       "id": "B79",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٧ · الحب ما بيكفي؟",
-      "lines": [
-        {
-          "id": "c7-12",
-          "text": "والآية اللي بعدها علّمتنا ندعيلهم بالرحمة، زي ما ربّونا وإحنا صغار."
-        }
-      ],
-      "estSeconds": 5.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B80",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٧ · الحب ما بيكفي؟",
-      "lines": [
-        {
-          "id": "c7-13",
-          "text": "كان في وقت، إنت كمان ما بتعرف اسمك، ولا بتاكل لحالك. وهم اللي شالوك."
-        }
-      ],
-      "estSeconds": 7,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٧ · الحب ما بيكفي؟"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B81",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٨ · ورق الشجر",
-      "lines": [
-        {
-          "id": "c8-1",
-          "text": "آخر مشهد. أنتوني صحي بغرفته، وفاتت عليه ممرضة اسمها كاثرين."
-        }
-      ],
-      "estSeconds": 5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٨ · ورق الشجر"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B82",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٨ · ورق الشجر",
-      "lines": [
-        {
-          "id": "c8-2",
-          "text": "وجهها؟ نفس وجه المرَة اللي إجت بالأكياس. والزلمة تبع الجريدة، طلع ممرض اسمه بيل."
-        }
-      ],
-      "estSeconds": 7,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٨ · ورق الشجر"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B83",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٨ · ورق الشجر",
-      "lines": [
-        {
-          "id": "c8-3",
-          "text": "يعني على الأغلب، ما كان في غريب بالقصة. كان في عقل عم يخلط الوجوه ببعض."
-        }
-      ],
-      "estSeconds": 7.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٨ · ورق الشجر"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B84",
-      "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
       "lines": [
         {
@@ -1847,12 +2327,173 @@
           "text": "كاثرين فرجته كرت من باريس. آن هناك من شهور، وهو بيسمع الخبر كأنه أول مرة."
         }
       ],
-      "estSeconds": 7.5,
+      "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "title": "الفصل ٨ · ورق الشجر"
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/postcard_1.mp4",
+              "ms": 3000
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/postcard_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "من باريس",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "postcard"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B80",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · ورق الشجر",
+      "lines": [
+        {
+          "id": "c8-5",
+          "text": "وبعدين سألها أصعب سؤال بالفيلم كله: وأنا؟ أنا مين بالزبط؟"
+        }
+      ],
+      "estSeconds": 4.3,
+      "visual": {
+        "type": "remotion",
+        "component": "FilmReel",
+        "props": {
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/who_am_i_1.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/who_am_i_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "أنا مين؟",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "who_am_i"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B81",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · ورق الشجر",
+      "lines": [
+        {
+          "id": "c8-6",
+          "text": "كاثرين حكتله اسمه: إنت أنتوني. بس الاسم لحاله ما عاد يكفّي."
+        }
+      ],
+      "estSeconds": 4.8,
+      "visual": {
+        "type": "remotion",
+        "component": "FilmReel",
+        "props": {
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/anthony_name_1.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/anthony_name_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "إنت أنتوني",
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "anthony_name"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B82",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · ورق الشجر",
+      "lines": [
+        {
+          "id": "c8-7",
+          "text": "والمهندس اللي كان يحكم البيت كله، صار يبكي زي طفل، وبدّه إمه تيجي تاخده."
+        }
+      ],
+      "estSeconds": 6.1,
+      "visual": {
+        "type": "remotion",
+        "component": "FilmReel",
+        "props": {
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/mother_1.mp4",
+              "ms": 3900
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/mother_2.mp4",
+              "ms": 3900
+            }
+          ],
+          "credit": "The Father · Florian Zeller (2020)"
+        },
+        "film": "mother"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B83",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · ورق الشجر",
+      "lines": [
+        {
+          "id": "c8-8",
+          "text": "حكى إنه حاسس حاله زي شجرة، عم يوقع ورقها. ورقة ورا ورقة."
+        },
+        {
+          "id": "c8-9",
+          "text": "وإنه ضل متأكد من إشي واحد بس. الساعة على إيده."
+        }
+      ],
+      "estSeconds": 9.6,
+      "visual": {
+        "type": "remotion",
+        "component": "Ep8Tree",
+        "props": {}
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B84",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٨ · ورق الشجر",
+      "lines": [
+        {
+          "id": "c8-10",
+          "text": "وإيده كانت فاضية."
+        }
+      ],
+      "estSeconds": 1.3,
+      "visual": {
+        "type": "remotion",
+        "component": "FilmFull",
+        "props": {
+          "src": "episodes/episode-008-the-father/film/f_wrist.mp4",
+          "ms": 3900,
+          "credit": "The Father · Florian Zeller (2020)"
         }
       },
       "transition": "fade",
@@ -1861,20 +2502,22 @@
     {
       "id": "B85",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
       "lines": [
         {
-          "id": "c8-5",
-          "text": "وبعدين سألها أصعب سؤال بالفيلم كله: وأنا؟ أنا مين بالزبط؟"
+          "id": "c8-11",
+          "text": "كاثرين ما صحّحتله. حضنته زي ما بنحضن ولد صغير، ووعدته يطلعوا يتمشّوا بالحديقة."
         }
       ],
-      "estSeconds": 5,
+      "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmFull",
         "props": {
-          "title": "الفصل ٨ · ورق الشجر"
+          "src": "episodes/episode-008-the-father/film/f_hug.mp4",
+          "ms": 3900,
+          "credit": "The Father · Florian Zeller (2020)"
         }
       },
       "transition": "fade",
@@ -1883,20 +2526,22 @@
     {
       "id": "B86",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
       "lines": [
         {
-          "id": "c8-6",
-          "text": "كاثرين حكتله اسمه: إنت أنتوني. بس الاسم لحاله ما عاد يكفّي."
+          "id": "c8-12",
+          "text": "والكاميرا راحت على الشباك. برّا، شجر أخضر، والهوا بيلعب بورقه."
         }
       ],
-      "estSeconds": 5.5,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmFull",
         "props": {
-          "title": "الفصل ٨ · ورق الشجر"
+          "src": "episodes/episode-008-the-father/film/f_trees.mp4",
+          "ms": 3900,
+          "credit": "The Father · Florian Zeller (2020)"
         }
       },
       "transition": "fade",
@@ -1905,20 +2550,21 @@
     {
       "id": "B87",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
       "lines": [
         {
-          "id": "c8-7",
-          "text": "والمهندس اللي كان يحكم البيت كله، صار يبكي زي طفل، وبدّه إمه تيجي تاخده."
+          "id": "c8-13",
+          "text": "وإنت؟ لو كنت مكان آن، شو كنت رح تعمل؟ اكتبلي بالتعليقات."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Character",
         "props": {
-          "title": "الفصل ٨ · ورق الشجر"
+          "pose": "expressive-cartoon-avatar-explaining-with-open-hands",
+          "caption": "لو كنت مكان آن؟"
         }
       },
       "transition": "fade",
@@ -1927,20 +2573,21 @@
     {
       "id": "B88",
       "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
       "lines": [
         {
-          "id": "c8-8",
-          "text": "حكى إنه حاسس حاله زي شجرة، عم يوقع ورقها. ورقة ورا ورقة."
+          "id": "c8-14",
+          "text": "وإذا بدّك تكمّل معنا سلسلة الأفلام، اشترك بالقناة."
         }
       ],
-      "estSeconds": 6,
+      "estSeconds": 3.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "Character",
         "props": {
-          "title": "الفصل ٨ · ورق الشجر"
+          "pose": "friendly-waving-anime-avatar",
+          "caption": "اشترك بالقناة"
         }
       },
       "transition": "fade",
@@ -1949,174 +2596,26 @@
     {
       "id": "B89",
       "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٨ · ورق الشجر",
-      "lines": [
-        {
-          "id": "c8-9",
-          "text": "وإنه ضل متأكد من إشي واحد بس. الساعة على إيده."
-        }
-      ],
-      "estSeconds": 5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٨ · ورق الشجر"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B90",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٨ · ورق الشجر",
-      "lines": [
-        {
-          "id": "c8-10",
-          "text": "وإيده كانت فاضية."
-        }
-      ],
-      "estSeconds": 1.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٨ · ورق الشجر"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B91",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٨ · ورق الشجر",
-      "lines": [
-        {
-          "id": "c8-11",
-          "text": "كاثرين ما صحّحتله. حضنته زي ما بنحضن ولد صغير، ووعدته يطلعوا يتمشّوا بالحديقة."
-        }
-      ],
-      "estSeconds": 6.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٨ · ورق الشجر"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B92",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٨ · ورق الشجر",
-      "lines": [
-        {
-          "id": "c8-12",
-          "text": "والكاميرا راحت على الشباك. برّا، شجر أخضر، والهوا بيلعب بورقه."
-        }
-      ],
-      "estSeconds": 5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٨ · ورق الشجر"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B93",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٨ · ورق الشجر",
-      "lines": [
-        {
-          "id": "c8-13",
-          "text": "وإنت؟ لو كنت مكان آن، شو كنت رح تعمل؟ اكتبلي بالتعليقات."
-        }
-      ],
-      "estSeconds": 5.5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٨ · ورق الشجر"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B94",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٨ · ورق الشجر",
-      "lines": [
-        {
-          "id": "c8-14",
-          "text": "وإذا بدّك تكمّل معنا سلسلة الأفلام، اشترك بالقناة."
-        }
-      ],
-      "estSeconds": 4,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٨ · ورق الشجر"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B95",
-      "version": 1,
-      "status": "script",
+      "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
       "lines": [
         {
           "id": "c8-15",
           "text": "وإذا أبوك أو إمك لسا بيعرفوا اسمك… اتصل فيهم اليوم."
-        }
-      ],
-      "estSeconds": 5,
-      "visual": {
-        "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "title": "الفصل ٨ · ورق الشجر"
-        }
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B96",
-      "version": 1,
-      "status": "script",
-      "chapter": "الفصل ٨ · ورق الشجر",
-      "lines": [
+        },
         {
           "id": "c8-16",
           "text": "Peace."
         }
       ],
-      "estSeconds": 0.5,
+      "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
-          "title": "الفصل ٨ · ورق الشجر"
+          "state": 0,
+          "line": "اتصل فيهم اليوم",
+          "highlight": "اليوم"
         }
       },
       "transition": "fade",

@@ -25,3 +25,11 @@ Best reference: `src/three/StreetHero.tsx` (Ep7 traffic light, 390 frames). Olde
 
 ## Rendering
 Cloud: `--gl=swangle --concurrency=2`, about 5 s per 1080p frame; check 4 stills first. His PC: `--gl=angle`. `--scale` must give even pixel sizes (0.75 works, 0.6667 fails).
+
+## Still camera? Path-trace it in Blender instead (Ep8, Dec 2026)
+When the camera barely moves (a room behind text, one short dolly), `bpy` + Cycles on the cloud machine looks far more real than Three.js and costs his GPU nothing.
+- `tools/blender/build_room.py <state>`: one room, 8 states, same camera; 1920 px, 36 samples + denoise = a few minutes per plate. `build_corridor.py`: 60 frames at 10 fps, then ffmpeg `minterpolate` to 30 fps.
+- Life is added in Remotion (`RoomPlate` in `src/motion/Ep8.tsx`): slow push, dust in the window light, lamp flicker.
+- Furniture: Khronos glTF Sample Assets (check each LICENSE.md; CC BY ones need a line in the YouTube description and in `public/models3d/CREDITS.md`).
+- Two boxes that share a face give black lines: never let them overlap in the same plane.
+- Test at 640-720 px and 12-24 samples first; run finals in the background one after another.

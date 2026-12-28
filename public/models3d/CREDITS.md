@@ -1,2 +1,3 @@
 - `street_boy.glb`: built by `tools/blender/build_boy.py` from MakeHuman's base mesh, targets and system assets (clothes, hair, shoes, skin), makehumancommunity.org; assets released CC0. An invented child, not a likeness of anyone.
 - `sedan.glb`: our own generic model, `tools/blender/build_sedan.py`.
+- Ep8 room plates (`public/episodes/episode-008-the-father/visuals/room_*.jpg`, rendered by `tools/blender/build_room.py`) contain furniture from the Khronos glTF Sample Assets (github.com/KhronosGroup/glTF-Sample-Assets): Sheen Chair (CC0), Glam Velvet Sofa (CC BY 4.0, Wayfair), Chair Damask Purplegold (CC BY 4.0, Wayfair; fabric recoloured). Credit them in the YouTube description. The painting, the rest of the room and the corridor are ours.

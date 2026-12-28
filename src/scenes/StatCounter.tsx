@@ -19,15 +19,15 @@ export const StatCounter: React.FC<StatCounterProps> = ({value, prefix = '', suf
     <AbsoluteFill>
       <Backdrop />
       <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center'}}>
-        <svg width={720} height={720} style={{position: 'absolute', transform: 'rotate(-90deg)'}}>
+        <svg width={720} height={720} style={{position: 'absolute', transform: `translateY(${kin ? -70 : 0}px) rotate(-90deg)`}}>
           <circle cx={360} cy={360} r={R} stroke={C.navy} strokeWidth={22} fill="none" />
           <circle cx={360} cy={360} r={R} stroke={C.cobalt} strokeWidth={22} fill="none" strokeLinecap="round"
             strokeDasharray={L} strokeDashoffset={L * (1 - p * 0.92)} />
         </svg>
-        <div style={{fontFamily: F.en, fontWeight: 800, fontSize: size, color: C.orange, direction: 'ltr', letterSpacing: -6, lineHeight: 1}}>
+        <div style={{fontFamily: F.en, fontWeight: 800, fontSize: size, color: C.orange, direction: 'ltr', letterSpacing: -6, lineHeight: 1, transform: kin ? 'translateY(-70px)' : undefined}}>
           {prefix}{(value * p).toFixed(decimals)}{suffix}
         </div>
-        <div style={{position: 'absolute', bottom: 120, direction: 'rtl', fontFamily: F.ar, fontWeight: 700, fontSize: 48,
+        <div style={{position: 'absolute', bottom: kin ? 205 : 120, direction: 'rtl', fontFamily: F.ar, fontWeight: 700, fontSize: 48,
           color: C.paper, ...(kin ? {} : {opacity: lab, transform: `translateY(${(1 - lab) * 20}px)`})}}><Kinetic text={label} at={kin?.[0]} /></div>
       </AbsoluteFill>
     </AbsoluteFill>

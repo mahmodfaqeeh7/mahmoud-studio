@@ -31,7 +31,7 @@ def main():
         if not src.exists():
             print(f'missing {src}'); bad += 1; continue
         r = subprocess.run(['ffmpeg', '-y', '-v', 'error', '-ss', f"{c['in']:.2f}", '-i', str(src), '-t', f'{dur:.2f}', '-an',
-                            '-vf', (f"crop={c['crop']}," if c.get('crop') else '') + 'scale=1920:-2,setsar=1', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p',
+                            '-vf', (f"crop={c['crop']}," if c.get('crop') else '') + (c['vf'] + ',' if c.get('vf') else '') + 'scale=1920:-2,setsar=1', '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p',
                             str(out / f'{name}.mp4')], capture_output=True, text=True)
         if r.returncode: print(name, r.stderr[-300:]); bad += 1
     for name, rel in spec['stills'].items():

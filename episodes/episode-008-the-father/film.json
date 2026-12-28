@@ -1,0 +1,1104 @@
+{
+ "sources": {
+  "trailer00001": "youtube 4TZb7YfK-JI (Sony Pictures Classics)",
+  "trailer00002": "youtube rWH9lqQRXYk (opening of the film, Sony)",
+  "clip00001": "youtube 387iFUghuRw",
+  "clip00003": "youtube snZTx_gtFIE",
+  "clip00005": "youtube iFT6W52xWpk",
+  "dir": "inbox/ep8"
+ },
+ "out": "public/episodes/episode-008-the-father/film",
+ "clips": {
+  "hook_man_1": {
+   "src": "trailer00001.mp4",
+   "in": 29.75,
+   "out": 31.25,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "hook_man_2": {
+   "src": "trailer00001.mp4",
+   "in": 46.75,
+   "out": 47.95,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "hook_man_3": {
+   "src": "trailer00001.mp4",
+   "in": 48.05,
+   "out": 49.35,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "hook_mine_1": {
+   "src": "trailer00001.mp4",
+   "in": 51.35,
+   "out": 52.65,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "hook_mine_2": {
+   "src": "trailer00001.mp4",
+   "in": 50.25,
+   "out": 51.25,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "hook_mine_3": {
+   "src": "trailer00001.mp4",
+   "in": 57.05,
+   "out": 59.75,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "hook_anne_1": {
+   "src": "trailer00001.mp4",
+   "in": 55.05,
+   "out": 56.95,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "hook_anne_2": {
+   "src": "trailer00001.mp4",
+   "in": 60.95,
+   "out": 62.15,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "hook_anne_3": {
+   "src": "trailer00001.mp4",
+   "in": 62.25,
+   "out": 63.95,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anthony_1": {
+   "src": "trailer00002.mp4",
+   "in": 154,
+   "out": 157.9,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anthony_2": {
+   "src": "trailer00001.mp4",
+   "in": 89.1,
+   "out": 92.9,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anne_in_1": {
+   "src": "trailer00002.mp4",
+   "in": 145.8,
+   "out": 149.4,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anne_in_2": {
+   "src": "trailer00002.mp4",
+   "in": 150.8,
+   "out": 153.3,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anne_in_3": {
+   "src": "trailer00002.mp4",
+   "in": 178.8,
+   "out": 182.4,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "trap_1": {
+   "src": "trailer00002.mp4",
+   "in": 267,
+   "out": 270.8,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "trap_2": {
+   "src": "trailer00002.mp4",
+   "in": 246,
+   "out": 249.8,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "cupboard_1": {
+   "src": "trailer00002.mp4",
+   "in": 342.5,
+   "out": 346.3,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "cupboard_2": {
+   "src": "trailer00002.mp4",
+   "in": 354.8,
+   "out": 357.7,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "cupboard_3": {
+   "src": "trailer00002.mp4",
+   "in": 357.9,
+   "out": 360.4,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "watch_back_1": {
+   "src": "trailer00002.mp4",
+   "in": 361,
+   "out": 364.8,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "watch_back_2": {
+   "src": "trailer00002.mp4",
+   "in": 388.7,
+   "out": 392.5,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "watch_back_3": {
+   "src": "trailer00002.mp4",
+   "in": 396.3,
+   "out": 399.8,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "paris_1": {
+   "src": "trailer00002.mp4",
+   "in": 476,
+   "out": 479.9,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "paris_2": {
+   "src": "trailer00002.mp4",
+   "in": 504.6,
+   "out": 508.4,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "and_me_1": {
+   "src": "trailer00002.mp4",
+   "in": 517,
+   "out": 520.9,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "and_me_2": {
+   "src": "trailer00002.mp4",
+   "in": 522,
+   "out": 525.9,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "who_1": {
+   "src": "trailer00001.mp4",
+   "in": 55.05,
+   "out": 56.95,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "who_2": {
+   "src": "trailer00001.mp4",
+   "in": 57.05,
+   "out": 59.75,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "husband_1": {
+   "src": "trailer00001.mp4",
+   "in": 60.95,
+   "out": 62.15,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "husband_2": {
+   "src": "trailer00001.mp4",
+   "in": 62.25,
+   "out": 63.95,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "husband_3": {
+   "src": "trailer00001.mp4",
+   "in": 66.25,
+   "out": 67.85,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "empty_1": {
+   "src": "trailer00001.mp4",
+   "in": 68,
+   "out": 70.9,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "empty_2": {
+   "src": "trailer00001.mp4",
+   "in": 5.1,
+   "out": 8.0,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "suspicious_1": {
+   "src": "trailer00001.mp4",
+   "in": 71.05,
+   "out": 72.65,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "suspicious_2": {
+   "src": "trailer00001.mp4",
+   "in": 89.1,
+   "out": 92.9,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "laura_1": {
+   "src": "trailer00001.mp4",
+   "in": 32.45,
+   "out": 34.95,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "laura_2": {
+   "src": "trailer00001.mp4",
+   "in": 36.05,
+   "out": 38.65,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "dance_1": {
+   "src": "trailer00001.mp4",
+   "in": 115.55,
+   "out": 117.35,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "dance_2": {
+   "src": "trailer00001.mp4",
+   "in": 114.55,
+   "out": 115.45,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "like_lucy_1": {
+   "src": "trailer00001.mp4",
+   "in": 38.75,
+   "out": 39.95,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "like_lucy_2": {
+   "src": "trailer00001.mp4",
+   "in": 105.45,
+   "out": 106.85,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "like_lucy_3": {
+   "src": "trailer00001.mp4",
+   "in": 101.35,
+   "out": 102.55,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "turn_1": {
+   "src": "trailer00001.mp4",
+   "in": 97.65,
+   "out": 98.95,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "turn_2": {
+   "src": "trailer00001.mp4",
+   "in": 80.65,
+   "out": 81.95,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "turn_3": {
+   "src": "trailer00001.mp4",
+   "in": 83.6,
+   "out": 87.4,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anne_tears_1": {
+   "src": "trailer00001.mp4",
+   "in": 103.55,
+   "out": 105.35,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anne_tears_2": {
+   "src": "trailer00001.mp4",
+   "in": 112.45,
+   "out": 114.45,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "same_flat_1": {
+   "src": "trailer00001.mp4",
+   "in": 8.15,
+   "out": 9.55,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "same_flat_2": {
+   "src": "trailer00002.mp4",
+   "in": 206.5,
+   "out": 210.3,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "same_flat_3": {
+   "src": "trailer00001.mp4",
+   "in": 42.05,
+   "out": 44.45,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "inside_1": {
+   "src": "trailer00001.mp4",
+   "in": 89.1,
+   "out": 92.9,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "inside_2": {
+   "src": "trailer00001.mp4",
+   "in": 29.75,
+   "out": 31.25,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anne_day_1": {
+   "src": "trailer00001.mp4",
+   "in": 13.55,
+   "out": 15.75,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anne_day_2": {
+   "src": "trailer00001.mp4",
+   "in": 109.95,
+   "out": 111.35,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anne_day_3": {
+   "src": "trailer00001.mp4",
+   "in": 82.05,
+   "out": 83.45,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "sweater_1": {
+   "src": "trailer00001.mp4",
+   "in": 120.05,
+   "out": 121.25,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "sweater_2": {
+   "src": "trailer00001.mp4",
+   "in": 19.4,
+   "out": 22.5,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "dinner_1": {
+   "src": "trailer00001.mp4",
+   "in": 75.75,
+   "out": 77.25,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "dinner_2": {
+   "src": "trailer00001.mp4",
+   "in": 71.05,
+   "out": 72.65,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "dinner_3": {
+   "src": "trailer00001.mp4",
+   "in": 82.05,
+   "out": 83.45,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "dinner2_1": {
+   "src": "trailer00001.mp4",
+   "in": 72.8,
+   "out": 75.6,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "dinner2_2": {
+   "src": "trailer00001.mp4",
+   "in": 89.1,
+   "out": 92.9,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "slap_1": {
+   "src": "clip00005.mp4",
+   "in": 59.7,
+   "out": 63.4,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "slap_2": {
+   "src": "clip00005.mp4",
+   "in": 68.7,
+   "out": 70.0,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "slap_3": {
+   "src": "clip00005.mp4",
+   "in": 72.6,
+   "out": 76.4,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "slap_4": {
+   "src": "clip00005.mp4",
+   "in": 85,
+   "out": 88.8,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "cup_1": {
+   "src": "trailer00002.mp4",
+   "in": 529.4,
+   "out": 531.6,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "cup_2": {
+   "src": "trailer00002.mp4",
+   "in": 386,
+   "out": 388.4,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anne_ask_1": {
+   "src": "trailer00002.mp4",
+   "in": 322.2,
+   "out": 326,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anne_ask_2": {
+   "src": "trailer00002.mp4",
+   "in": 537.6,
+   "out": 541.4,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "cheek_1": {
+   "src": "trailer00002.mp4",
+   "in": 328.5,
+   "out": 332.4,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "cheek_2": {
+   "src": "trailer00002.mp4",
+   "in": 333,
+   "out": 336.9,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "care_1": {
+   "src": "trailer00001.mp4",
+   "in": 109.95,
+   "out": 111.35,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "care_2": {
+   "src": "clip00001.mp4",
+   "in": 114.6,
+   "out": 118.4,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "leaving_1": {
+   "src": "trailer00001.mp4",
+   "in": 77.4,
+   "out": 80.5,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "catherine_1": {
+   "src": "clip00001.mp4",
+   "in": 22.2,
+   "out": 26.0,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "catherine_2": {
+   "src": "clip00001.mp4",
+   "in": 38,
+   "out": 41.8,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "postcard_1": {
+   "src": "clip00001.mp4",
+   "in": 152.9,
+   "out": 155.9,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "postcard_2": {
+   "src": "clip00001.mp4",
+   "in": 130,
+   "out": 133.8,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "who_am_i_1": {
+   "src": "clip00001.mp4",
+   "in": 227,
+   "out": 230.8,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "who_am_i_2": {
+   "src": "clip00001.mp4",
+   "in": 212,
+   "out": 215.8,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anthony_name_1": {
+   "src": "clip00001.mp4",
+   "in": 286.4,
+   "out": 290.2,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "anthony_name_2": {
+   "src": "clip00001.mp4",
+   "in": 262,
+   "out": 265.8,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "mother_1": {
+   "src": "clip00003.mp4",
+   "in": 436,
+   "out": 439.9,
+   "crop": "1920:800:0:140",
+   "vf": "colorlevels=rimin=0.10:gimin=0.10:bimin=0.10:rimax=0.62:gimax=0.62:bimax=0.62,eq=saturation=1.35:gamma=1.15"
+  },
+  "mother_2": {
+   "src": "clip00003.mp4",
+   "in": 452,
+   "out": 455.9,
+   "crop": "1920:800:0:140",
+   "vf": "colorlevels=rimin=0.10:gimin=0.10:bimin=0.10:rimax=0.62:gimax=0.62:bimax=0.62,eq=saturation=1.35:gamma=1.15"
+  },
+  "p_anne": {
+   "src": "trailer00002.mp4",
+   "in": 385.4,
+   "out": 388.4,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "p_other": {
+   "src": "trailer00001.mp4",
+   "in": 62.25,
+   "out": 63.95,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "p_man": {
+   "src": "trailer00001.mp4",
+   "in": 48.05,
+   "out": 49.35,
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "p_nurse": {
+   "src": "clip00001.mp4",
+   "in": 92.2,
+   "out": 96,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "p_bill": {
+   "src": "clip00001.mp4",
+   "in": 189.1,
+   "out": 190.9,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "p_slap1": {
+   "src": "clip00005.mp4",
+   "in": 34.3,
+   "out": 38.1,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "p_slap2": {
+   "src": "clip00005.mp4",
+   "in": 133,
+   "out": 136.8,
+   "crop": "1920:800:0:140",
+   "vf": "eq=gamma=1.28:contrast=1.05:saturation=1.08"
+  },
+  "f_wrist": {
+   "src": "clip00003.mp4",
+   "in": 403,
+   "out": 406.9,
+   "crop": "1920:800:0:140",
+   "vf": "colorlevels=rimin=0.10:gimin=0.10:bimin=0.10:rimax=0.62:gimax=0.62:bimax=0.62,eq=saturation=1.35:gamma=1.15"
+  },
+  "f_hug": {
+   "src": "clip00003.mp4",
+   "in": 543,
+   "out": 546.9,
+   "crop": "1920:800:0:140",
+   "vf": "colorlevels=rimin=0.10:gimin=0.10:bimin=0.10:rimax=0.62:gimax=0.62:bimax=0.62,eq=saturation=1.35:gamma=1.15"
+  },
+  "f_trees": {
+   "src": "clip00003.mp4",
+   "in": 622,
+   "out": 625.9,
+   "crop": "1920:800:0:140",
+   "vf": "colorlevels=rimin=0.10:gimin=0.10:bimin=0.10:rimax=0.62:gimax=0.62:bimax=0.62,eq=saturation=1.35:gamma=1.15"
+  }
+ },
+ "stills": {},
+ "reels": {
+  "hook_man": [
+   {
+    "src": "episodes/episode-008-the-father/film/hook_man_1.mp4",
+    "ms": 1500
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/hook_man_2.mp4",
+    "ms": 1200
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/hook_man_3.mp4",
+    "ms": 1300
+   }
+  ],
+  "hook_mine": [
+   {
+    "src": "episodes/episode-008-the-father/film/hook_mine_1.mp4",
+    "ms": 1300
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/hook_mine_2.mp4",
+    "ms": 1000
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/hook_mine_3.mp4",
+    "ms": 2700
+   }
+  ],
+  "hook_anne": [
+   {
+    "src": "episodes/episode-008-the-father/film/hook_anne_1.mp4",
+    "ms": 1900
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/hook_anne_2.mp4",
+    "ms": 1200
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/hook_anne_3.mp4",
+    "ms": 1700
+   }
+  ],
+  "anthony": [
+   {
+    "src": "episodes/episode-008-the-father/film/anthony_1.mp4",
+    "ms": 3900
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/anthony_2.mp4",
+    "ms": 3800
+   }
+  ],
+  "anne_in": [
+   {
+    "src": "episodes/episode-008-the-father/film/anne_in_1.mp4",
+    "ms": 3600
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/anne_in_2.mp4",
+    "ms": 2500
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/anne_in_3.mp4",
+    "ms": 3600
+   }
+  ],
+  "trap": [
+   {
+    "src": "episodes/episode-008-the-father/film/trap_1.mp4",
+    "ms": 3800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/trap_2.mp4",
+    "ms": 3800
+   }
+  ],
+  "cupboard": [
+   {
+    "src": "episodes/episode-008-the-father/film/cupboard_1.mp4",
+    "ms": 3800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/cupboard_2.mp4",
+    "ms": 2900
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/cupboard_3.mp4",
+    "ms": 2500
+   }
+  ],
+  "watch_back": [
+   {
+    "src": "episodes/episode-008-the-father/film/watch_back_1.mp4",
+    "ms": 3800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/watch_back_2.mp4",
+    "ms": 3800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/watch_back_3.mp4",
+    "ms": 3500
+   }
+  ],
+  "paris": [
+   {
+    "src": "episodes/episode-008-the-father/film/paris_1.mp4",
+    "ms": 3900
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/paris_2.mp4",
+    "ms": 3800
+   }
+  ],
+  "and_me": [
+   {
+    "src": "episodes/episode-008-the-father/film/and_me_1.mp4",
+    "ms": 3900
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/and_me_2.mp4",
+    "ms": 3900
+   }
+  ],
+  "who": [
+   {
+    "src": "episodes/episode-008-the-father/film/who_1.mp4",
+    "ms": 1900
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/who_2.mp4",
+    "ms": 2700
+   }
+  ],
+  "husband": [
+   {
+    "src": "episodes/episode-008-the-father/film/husband_1.mp4",
+    "ms": 1200
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/husband_2.mp4",
+    "ms": 1700
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/husband_3.mp4",
+    "ms": 1600
+   }
+  ],
+  "empty": [
+   {
+    "src": "episodes/episode-008-the-father/film/empty_1.mp4",
+    "ms": 2900
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/empty_2.mp4",
+    "ms": 2900
+   }
+  ],
+  "suspicious": [
+   {
+    "src": "episodes/episode-008-the-father/film/suspicious_1.mp4",
+    "ms": 1600
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/suspicious_2.mp4",
+    "ms": 3800
+   }
+  ],
+  "laura": [
+   {
+    "src": "episodes/episode-008-the-father/film/laura_1.mp4",
+    "ms": 2500
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/laura_2.mp4",
+    "ms": 2600
+   }
+  ],
+  "dance": [
+   {
+    "src": "episodes/episode-008-the-father/film/dance_1.mp4",
+    "ms": 1800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/dance_2.mp4",
+    "ms": 900
+   }
+  ],
+  "like_lucy": [
+   {
+    "src": "episodes/episode-008-the-father/film/like_lucy_1.mp4",
+    "ms": 1200
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/like_lucy_2.mp4",
+    "ms": 1400
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/like_lucy_3.mp4",
+    "ms": 1200
+   }
+  ],
+  "turn": [
+   {
+    "src": "episodes/episode-008-the-father/film/turn_1.mp4",
+    "ms": 1300
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/turn_2.mp4",
+    "ms": 1300
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/turn_3.mp4",
+    "ms": 3800
+   }
+  ],
+  "anne_tears": [
+   {
+    "src": "episodes/episode-008-the-father/film/anne_tears_1.mp4",
+    "ms": 1800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/anne_tears_2.mp4",
+    "ms": 2000
+   }
+  ],
+  "same_flat": [
+   {
+    "src": "episodes/episode-008-the-father/film/same_flat_1.mp4",
+    "ms": 1400
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/same_flat_2.mp4",
+    "ms": 3800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/same_flat_3.mp4",
+    "ms": 2400
+   }
+  ],
+  "inside": [
+   {
+    "src": "episodes/episode-008-the-father/film/inside_1.mp4",
+    "ms": 3800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/inside_2.mp4",
+    "ms": 1500
+   }
+  ],
+  "anne_day": [
+   {
+    "src": "episodes/episode-008-the-father/film/anne_day_1.mp4",
+    "ms": 2200
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/anne_day_2.mp4",
+    "ms": 1400
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/anne_day_3.mp4",
+    "ms": 1400
+   }
+  ],
+  "sweater": [
+   {
+    "src": "episodes/episode-008-the-father/film/sweater_1.mp4",
+    "ms": 1200
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/sweater_2.mp4",
+    "ms": 3100
+   }
+  ],
+  "dinner": [
+   {
+    "src": "episodes/episode-008-the-father/film/dinner_1.mp4",
+    "ms": 1500
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/dinner_2.mp4",
+    "ms": 1600
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/dinner_3.mp4",
+    "ms": 1400
+   }
+  ],
+  "dinner2": [
+   {
+    "src": "episodes/episode-008-the-father/film/dinner2_1.mp4",
+    "ms": 2800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/dinner2_2.mp4",
+    "ms": 3800
+   }
+  ],
+  "slap": [
+   {
+    "src": "episodes/episode-008-the-father/film/slap_1.mp4",
+    "ms": 3700
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/slap_2.mp4",
+    "ms": 1300
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/slap_3.mp4",
+    "ms": 3800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/slap_4.mp4",
+    "ms": 3800
+   }
+  ],
+  "cup": [
+   {
+    "src": "episodes/episode-008-the-father/film/cup_1.mp4",
+    "ms": 2200
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/cup_2.mp4",
+    "ms": 2400
+   }
+  ],
+  "anne_ask": [
+   {
+    "src": "episodes/episode-008-the-father/film/anne_ask_1.mp4",
+    "ms": 3800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/anne_ask_2.mp4",
+    "ms": 3800
+   }
+  ],
+  "cheek": [
+   {
+    "src": "episodes/episode-008-the-father/film/cheek_1.mp4",
+    "ms": 3900
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/cheek_2.mp4",
+    "ms": 3900
+   }
+  ],
+  "care": [
+   {
+    "src": "episodes/episode-008-the-father/film/care_1.mp4",
+    "ms": 1400
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/care_2.mp4",
+    "ms": 3800
+   }
+  ],
+  "leaving": [
+   {
+    "src": "episodes/episode-008-the-father/film/leaving_1.mp4",
+    "ms": 3100
+   }
+  ],
+  "catherine": [
+   {
+    "src": "episodes/episode-008-the-father/film/catherine_1.mp4",
+    "ms": 3800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/catherine_2.mp4",
+    "ms": 3800
+   }
+  ],
+  "postcard": [
+   {
+    "src": "episodes/episode-008-the-father/film/postcard_1.mp4",
+    "ms": 3000
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/postcard_2.mp4",
+    "ms": 3800
+   }
+  ],
+  "who_am_i": [
+   {
+    "src": "episodes/episode-008-the-father/film/who_am_i_1.mp4",
+    "ms": 3800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/who_am_i_2.mp4",
+    "ms": 3800
+   }
+  ],
+  "anthony_name": [
+   {
+    "src": "episodes/episode-008-the-father/film/anthony_name_1.mp4",
+    "ms": 3800
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/anthony_name_2.mp4",
+    "ms": 3800
+   }
+  ],
+  "mother": [
+   {
+    "src": "episodes/episode-008-the-father/film/mother_1.mp4",
+    "ms": 3900
+   },
+   {
+    "src": "episodes/episode-008-the-father/film/mother_2.mp4",
+    "ms": 3900
+   }
+  ],
+  "p_anne": [
+   {
+    "src": "episodes/episode-008-the-father/film/p_anne.mp4",
+    "ms": 3000
+   }
+  ],
+  "p_other": [
+   {
+    "src": "episodes/episode-008-the-father/film/p_other.mp4",
+    "ms": 1700
+   }
+  ],
+  "p_man": [
+   {
+    "src": "episodes/episode-008-the-father/film/p_man.mp4",
+    "ms": 1300
+   }
+  ],
+  "p_nurse": [
+   {
+    "src": "episodes/episode-008-the-father/film/p_nurse.mp4",
+    "ms": 3800
+   }
+  ],
+  "p_bill": [
+   {
+    "src": "episodes/episode-008-the-father/film/p_bill.mp4",
+    "ms": 1800
+   }
+  ],
+  "p_slap1": [
+   {
+    "src": "episodes/episode-008-the-father/film/p_slap1.mp4",
+    "ms": 3800
+   }
+  ],
+  "p_slap2": [
+   {
+    "src": "episodes/episode-008-the-father/film/p_slap2.mp4",
+    "ms": 3800
+   }
+  ],
+  "f_wrist": [
+   {
+    "src": "episodes/episode-008-the-father/film/f_wrist.mp4",
+    "ms": 3900
+   }
+  ],
+  "f_hug": [
+   {
+    "src": "episodes/episode-008-the-father/film/f_hug.mp4",
+    "ms": 3900
+   }
+  ],
+  "f_trees": [
+   {
+    "src": "episodes/episode-008-the-father/film/f_trees.mp4",
+    "ms": 3900
+   }
+  ]
+ }
+}

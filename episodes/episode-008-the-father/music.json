@@ -13,7 +13,12 @@
   },
   "intro": "mystery",
   "outro": "reflective",
-  "silence": [],
+  "silence": [
+    "B58",
+    "B73",
+    "B84",
+    "B89"
+  ],
   "volume": {
     "underVoice": 0.22,
     "inPauses": 0.5
