@@ -8,7 +8,7 @@ import {pickEpisode} from './lib/episode.mjs';
 import {npx} from './lib/audio.mjs';
 import fs from 'node:fs';
 import {execFileSync, spawnSync} from 'node:child_process';
-import {timeline, episodeFrames} from '../src/lib/manifest.ts';
+import {timeline, episodeFrames, INTRO_FRAMES, TRANSITION_FRAMES} from '../src/lib/manifest.ts';
 
 const arg = (k) => process.argv.find((a) => a.startsWith(`--${k}`))?.split('=')[1];
 const EP = pickEpisode().id;
@@ -29,7 +29,10 @@ const fps = m.fps;
 const total = episodeFrames(m);
 const probe = (args) => execFileSync('ffprobe', ['-v', 'error', ...args, base]).toString().trim();
 const baseFrames = Math.round(Number(probe(['-show_entries', 'format=duration', '-of', 'csv=p=0'])) * fps);
-if (Math.abs(baseFrames - total) > 2) die(`Base video is ${baseFrames} frames but the episode is now ${total}. Timing changed → full render needed.`);
+// Renders made before the intro was counted correctly have the same scenes at the same frames plus 4.6 s of empty tail → cut it.
+const oldTail = Math.abs(baseFrames - total - (INTRO_FRAMES - TRANSITION_FRAMES)) <= 3;
+if (oldTail) console.log('Old empty 4.6 s at the end will be removed.');
+else if (Math.abs(baseFrames - total) > 2) die(`Base video is ${baseFrames} frames but the episode is now ${total}. Timing changed → full render needed.`);
 
 // Frame ranges of the beats (each beat including its transition overlaps), merged.
 const tl = timeline(m);
@@ -72,7 +75,7 @@ segs.forEach((x, i) => {
   chain += `[${last}][s${i}]overlay=enable='between(t,${(from - 0.5 / fps).toFixed(6)},${to.toFixed(6)})':eof_action=pass[v${i}];`;
   last = `v${i}`;
 });
-execFileSync('ffmpeg', ['-v', 'error', '-y', ...inputs, '-filter_complex', chain.replace(/;$/, ''), '-map', `[${last}]`, '-map', `${segs.length + 1}:a`,
+execFileSync('ffmpeg', ['-v', 'error', '-y', ...inputs, '-filter_complex', chain.replace(/;$/, ''), '-map', `[${last}]`, '-map', `${segs.length + 1}:a`, '-t', (total / fps).toFixed(3),
   '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '18', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', outFile], {stdio: 'inherit'});
 
 m.pendingPatch = (m.pendingPatch ?? []).filter((b) => !beats.includes(b));

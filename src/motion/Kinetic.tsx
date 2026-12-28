@@ -29,7 +29,7 @@ const same = (a: string, b: string) => a === b || (Math.min(a.length, b.length) 
 
 /** Frame of every word of every text, in reading order; null when the episode is not kinetic.
  *  Words found in the narration land on it; the others fill the gaps. The screen never waits more than `wait` frames for the next word. */
-export const useKinetic = (texts: string[], from = 8, wait = 42): number[][] | null => {
+export const useKinetic = (texts: string[], from = 8, wait = 32): number[][] | null => {
   const sp = useContext(Ctx);
   const {durationInFrames: D} = useVideoConfig();
   if (!sp) return null;
@@ -41,7 +41,7 @@ export const useKinetic = (texts: string[], from = 8, wait = 42): number[][] | n
   const fr = flat.map(({ti}, i) => {
     const next = hit.findIndex((h, k) => k > i && h >= 0);
     const guess = hit[i] >= 0 ? hit[i] : next >= 0 ? prev + Math.max(3, Math.min(9, (hit[next] - prev) / (next - i + 1))) : prev + 6;
-    const cap = prev + (i === 0 ? 44 : ti !== prevTi ? wait * 2 : wait);
+    const cap = prev + (i === 0 ? 18 : ti !== prevTi ? wait * 2 : wait);
     prevTi = ti;
     prev = Math.round(Math.min(Math.max(guess, prev + 3), cap, last - (flat.length - 1 - i) * 2));
     return prev;

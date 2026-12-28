@@ -20,7 +20,7 @@ export const SplitVerdict: React.FC<SplitVerdictProps> = ({left, right, question
     const mark = s.ok === true ? '✓' : s.ok === false ? '✕' : '';
     const color = s.ok === false ? C.orange : C.cobalt;
     return (
-      <div style={{position: 'absolute', top: question ? 170 : 220, [side === 'r' ? 'right' : 'left']: 120, width: 780, height: 600,
+      <div style={{position: 'absolute', top: question ? 90 : 220, [side === 'r' ? 'right' : 'left']: 120, width: 780, height: 600,
         background: C.navy, borderRadius: 28, border: `4px solid ${color}`, direction: 'rtl', padding: '50px 56px',
         opacity: p, transform: `translateY(${(1 - p) * 60}px)`, boxShadow: '0 30px 80px rgba(0,0,0,.45)'}}>
         <div style={{fontFamily: F.ar, fontWeight: 900, fontSize: 64, color: C.paper}}><Kinetic text={s.who} at={kw} /></div>
@@ -41,10 +41,10 @@ export const SplitVerdict: React.FC<SplitVerdictProps> = ({left, right, question
       <Backdrop />
       {panel(left, 6, 'r')}
       {panel(right, half, 'l')}
-      <div style={{position: 'absolute', left: 940, top: question ? 430 : 480, fontFamily: F.en, fontWeight: 800, fontSize: 56, color: C.mist,
+      <div style={{position: 'absolute', left: 940, top: question ? 350 : 480, fontFamily: F.en, fontWeight: 800, fontSize: 56, color: C.mist,
         opacity: pop(f, half - 6, fps)}}>VS</div>
       {question && (
-        <div style={{position: 'absolute', bottom: 80, width: '100%', textAlign: 'center', direction: 'rtl', opacity: q,
+        <div style={{position: 'absolute', bottom: 215, width: '100%', textAlign: 'center', direction: 'rtl', opacity: q,
           transform: `scale(${0.8 + q * 0.2})`}}>
           <span style={{fontFamily: F.ar, fontWeight: 900, fontSize: 70, color: C.night, background: C.orange,
             padding: '0 30px 14px', borderRadius: 14}}><Kinetic text={question} at={kin?.[4]} /></span>

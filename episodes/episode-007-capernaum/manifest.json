@@ -7646,10 +7646,6 @@
         "props": {
           "clips": [
             {
-              "src": "episodes/episode-007-capernaum/film/courtroom_1.mp4",
-              "ms": 1925
-            },
-            {
               "src": "episodes/episode-007-capernaum/film/courtroom_2.mp4",
               "ms": 1383
             }

@@ -9,7 +9,7 @@ import {Kinetic, useKinetic} from '../motion/Kinetic';
 export type FilmReelProps = {clips: {src: string; ms: number}[]; title?: string; sub?: string; credit?: string; rot?: number; cropBottom?: number; side?: 'left' | 'right'};
 const cl = {extrapolateLeft: 'clamp', extrapolateRight: 'clamp'} as const;
 
-export const FilmReel: React.FC<FilmReelProps> = ({clips, title, sub, credit, rot = -1.4, cropBottom = 0.06, side = 'left'}) => {
+export const FilmReel: React.FC<FilmReelProps> = ({clips, title, sub, credit, rot = -1.4, cropBottom = 0.15, side = 'left'}) => {
   const f = useCurrentFrame(); const {fps, durationInFrames: D} = useVideoConfig();
   const kin = useKinetic([title ?? '', sub ?? ''], 14, 60);
   const W = title ? 1230 : 1560, H = Math.round((W / 2.4) * (1 - cropBottom)), at = 6;
@@ -42,7 +42,7 @@ export const FilmReel: React.FC<FilmReelProps> = ({clips, title, sub, credit, ro
           {credit && <div style={{position: 'absolute', right: 20, bottom: -36, fontFamily: F.en, fontWeight: 800, fontSize: 18, color: C.mist, direction: 'ltr'}}>{credit}</div>}
         </div>
       </div>
-      {title && <div dir="rtl" style={{position: 'absolute', left: tx, top: 500, width: 520, transform: 'translate(-50%,-50%)', textAlign: 'center', fontFamily: F.ar, fontWeight: 900, fontSize: title.length > 12 ? 74 : 92, lineHeight: 1.3, color: C.paper}}>
+      {title && <div dir="rtl" style={{position: 'absolute', left: tx, top: 500, width: 520, transform: 'translate(-50%,-50%)', textAlign: 'center', fontFamily: F.ar, fontWeight: 900, fontSize: title.length > 12 ? 66 : title.length > 8 ? 72 : 92, lineHeight: 1.3, color: C.paper}}>
         <Kinetic text={title} at={kin?.[0]} />
         {sub && <div style={{fontSize: 42, fontWeight: 700, color: C.mist, marginTop: 10}}><Kinetic text={sub} at={kin?.[1]} /></div>}
       </div>}

@@ -32,8 +32,18 @@ Tune the number of ـ so the subject covers only the tatweel. Pick a pose whose 
 ## B — Cinematic AI background
 Flow/Nano Banana image (no text, no logos in the prompt, leave empty tiles/space), then composite real logos and an Arabic title in `ThumbnailAI` (src/ThumbnailAI.tsx). Good for "AI plugged into the brain" type metaphors.
 
+## C — Film layers (Mahmoud, 28 Dec 2026, first used for Ep7; default for the film series)
+Main character HUGE on the RIGHT, 2–4 words on the LEFT in two lines (small line + giant key word in the accent colour), and a real place from the film behind them. The background must have visible texture and depth: never a flat colour.
+Layers back to front: place → colour wash → haze → character → words → grain and vignette. Composition `ThumbnailFilm` (src/ThumbnailFilm.tsx), moods `night` (blue), `ember` (orange), `paper` (cream).
+1. Take stills from the trailer he supplied (`inbox/epN/`). Pick eyes that look at us, or toward the words (`--flip`).
+2. `python3 tools/thumb_cut.py still.png public/thumbs/epN/x.png` cuts him out; `--shade` and `--fade` sink someone standing in front of him into shadow.
+3. Remove any burned text from the place still (patch it with another part of the same frame).
+4. Never change the person: no added tears, no new clothes, no new expression. Crop, colour grade and light only.
+5. The words are his voice or the case itself («ليش خلّفتوني؟», «المتّهم أهلي», «أنا مش موجود»), not the film's name.
+Stills and finished thumbnails stay out of git (`public/thumbs/ep*/`).
+
 ## Rules (both)
-- Never use film stills, other channels' images, or real people's photos without a licence; real people are drawn.
+- Film stills: only from the trailer Mahmoud supplied, for the film series (style C). Never other channels' images.
 - Logos only when the user supplies them; never draw a logo.
 - The thumbnail and title must not say the same words — the title adds the question, the thumbnail the feeling.
 - Check at 25% size (phone): if the word isn't readable instantly, make it bigger or shorter.

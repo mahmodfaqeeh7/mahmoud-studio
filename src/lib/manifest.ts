@@ -89,10 +89,12 @@ export const sliceManifest = (m: Manifest, to?: string): Manifest => {
 export const timeline = (m: Manifest, outro = true) => {
   const seq: {id: string; durationInFrames: number}[] = [];
   const intro = {id: 'INTRO', durationInFrames: INTRO_FRAMES};
-  if (!m.introAfter && !m.noIntro) seq.push(intro);
+  // same rule as Episode.tsx: a scene that carries the Intro replaces the separate one. Counting both made the music (and its silences) 138 frames late and left a dark tail.
+  const introScene = m.scenes.some((s) => s.visual?.type === 'remotion' && s.visual.component === 'Intro');
+  if (!m.introAfter && !m.noIntro && !introScene) seq.push(intro);
   for (const s of m.scenes) {
     seq.push({id: s.id, durationInFrames: sceneFrames(s, m.fps)});
-    if (m.introAfter === s.id) seq.push(intro);
+    if (m.introAfter === s.id && !introScene) seq.push(intro);
   }
   if (outro) seq.push({id: 'OUTRO', durationInFrames: OUTRO_FRAMES});
   let t = 0;
