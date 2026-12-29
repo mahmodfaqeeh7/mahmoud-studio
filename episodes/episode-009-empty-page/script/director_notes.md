@@ -1,4 +1,4 @@
-# Ep9: director notes (draft 1)
+# Ep9: director notes (draft 2, 9 chapters)
 - Format: one human question, three film characters. The question leads; each character is one side of the answer.
 - Thread: THE EMPTY PAGE. Desk notebook -> Walter's empty field -> Ellie's page -> a calendar page that never turns (Feb 2) -> Mahfouz's shaky line -> first line written.
 - Clock runs through the whole episode: 6:58, 7:04, ... 7:05 at the end.

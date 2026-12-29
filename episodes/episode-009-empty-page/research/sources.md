@@ -13,3 +13,15 @@
 | c5-4/7 | Stabbed Oct 14 1994, nerve of the right arm; half-hour exercises daily for months, years; writing limited to half an hour; 70+ very short stories | | nobelprize.org/prizes/literature/1988/mahfouz/documentary |
 | c5-9 | «أحب الأعمال إلى الله أدومها وإن قل» | متفق عليه: البخاري 6465، مسلم 783 | dorar.net/hadith/sharh/113728 |
 | c6-2/4 | Milne, Orbell, Sheeran 2002: 248 students; 91% exercised with when/where plan vs 35% motivation only, 38% control | self-reported, 1 week; one study, not a universal rate | siliconcanals.com, pubmed 14596707 |
+
+## Added for the 15-minute version (draft 2; line numbers above are from draft 1)
+- Babylonians ~4,000 years ago, spring new year, promises to pay debts and return borrowed things ("are said to": script says «بيحكوا»); Jan 1 set under Julius Caesar, 46 BC: history.com/articles/the-history-of-new-years-resolutions, npr.org (Dec 31 2025).
+- Walter: skateboard, mohawk, father died when he was 17, first job; skateboard in Iceland: tvtropes, medium.com/@rkellymente. Snow leopard, photo not taken: stanforddaily.com (2023/03/16), petapixel.com (2015/08/01).
+- Oettingen's answer = mental contrasting (wish, then the inner obstacle): sources in the table (Kappes and Oettingen).
+- Future self looks like another person in fMRI, 10 years ahead (Ersner-Hershfield, Wimmer, Knutson): stern.nyu.edu, newsroom.ucla.edu. Small lab samples.
+- Gym contracts: >$70 a month, 4.3 visits a month, $17 a visit vs $10 pass; 3 US clubs, 3 years (DellaVigna and Malmendier 2006): eml.berkeley.edu/~ulrike/Papers/gym.pdf
+- Thesis: predicted 33.9 days, took 55.5; 37 students (Buehler, Griffin, Ross 1994): wikipedia Planning fallacy + original pdf.
+- Habits: 96 people, average 66 days, 18 to 254; one missed day did no real harm (Lally 2010): ucl.ac.uk, bps.org.uk.
+- When/where plans across 94 tests (Gollwitzer and Sheeran 2006): siliconcanals.com
+- Groundhog Day: the question to the two men and the answer: ktvz.com (CNN). Paraphrased, no quote.
+- Up: he reaches the falls, sits in the grey house, opens the book: pluggedin.com
