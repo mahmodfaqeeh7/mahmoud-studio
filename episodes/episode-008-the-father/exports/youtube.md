@@ -1,10 +1,10 @@
 # Episode 8 — الأب | The Father · suggested: Thu 7 Jan
 
-Video: `out/episode-008.mp4` (about 9:00) · Subtitles: `subtitles.ar.srt`
+Video: `out/episode-008_patched.mp4` (9:00, the final one) · Subtitles: `subtitles.ar.srt`
 
 ## Titles and thumbnails (Test & Compare)
 1. **رجع على صالونه… ولقى زلمة غريب بيقله: هاي شقتي | شرح فيلم The Father** → A «هاي مش بنتي»
-2. بنته رجعت من السوق… بوجه تاني | قصة فيلم الأب → C «اطلعوا من بيتي!»
+2. بنته رجعت من السوق… بوجه تاني | قصة فيلم الأب → C «الخرف» (`ep8_thumbnail_C_dementia.jpg`)
 3. الفيلم اللي بيحبسك جوّا راس أبوك | The Father → B «إنت مين؟»
 
 ## Description
