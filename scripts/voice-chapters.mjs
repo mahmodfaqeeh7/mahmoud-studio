@@ -4,6 +4,8 @@
 // Usage:
 //   npm run voice:chapters -- --chapters=c1            test one chapter (saves out/ep<N>/voice/c1.mp3 to listen)
 //   npm run voice:chapters -- --chapters=all           every chapter (needs a full render afterwards)
+//   npm run voice:chapters -- --lines=c7-11 --fit    redo single lines: same voice, primer and cleanup as the chapter;
+//                                                    --fit keeps the old length, so nothing else in the episode moves
 //   --preset=B (default from presets.mjs) · --seed=1234 (same seed = same performance style)
 //   --tone="calm, mysterious documentary narrator"   one tone for this run (v3 audio tag)
 //   config/voice.json → chapterTones: {"c0": "mysterious, low", "c9": "serious"}   tone per chapter
@@ -36,7 +38,11 @@ const TARGET_LUFS = -16;
 
 const all = m.scenes.flatMap((s) => s.lines.map((l) => ({scene: s, line: l, ch: l.id.split('-')[0]})));
 const chapters = [...new Set(all.map((x) => x.ch))];
-const want = arg('chapters') === 'all' ? chapters : (arg('chapters') ?? '').split(',').filter(Boolean);
+const onlyLines = arg('lines')?.split(',').filter(Boolean);
+const FIT = process.argv.includes('--fit');
+const missing = (onlyLines ?? []).filter((id) => !all.some((x) => x.line.id === id));
+if (missing.length) { console.log(`Unknown line(s): ${missing.join(', ')}`); process.exit(1); }
+const want = onlyLines ? onlyLines : arg('chapters') === 'all' ? chapters : (arg('chapters') ?? '').split(',').filter(Boolean);
 if (!want.length) { console.log(`Pick chapters: --chapters=c1  or  --chapters=all   (${chapters.join(' ')})`); process.exit(1); }
 
 const sh = (cmd, args) => execFileSync(cmd, args, {stdio: ['ignore', 'pipe', 'pipe']}).toString();
@@ -109,9 +115,9 @@ function edgeLevels(file) {
 const cutWarnings = [];
 let used = 0;
 for (const ch of want) {
-  const items = all.filter((x) => x.ch === ch);
+  const items = all.filter((x) => (onlyLines ? x.line.id : x.ch) === ch);
   const spokenAll = items.map((x) => forPace(forSpeech(x.line.text)));
-  const tone = arg('tone') ?? voiceConfig.chapterTones?.[ch];
+  const tone = arg('tone') ?? voiceConfig.chapterTones?.[ch.split('-')[0]];
   const ACCENT = 'Jordanian (Ammani) Levantine Arabic accent, consistent throughout';
   const usedTone = tone ?? voiceConfig.defaultTone ?? 'conversational, medium pace';
   // v3 handles an English audio tag; eleven_v4's timestamps count the tag as if it were spoken and shift every cut
@@ -169,7 +175,26 @@ for (const ch of want) {
         cur.endMs = Math.round((en[q] - from) * 1000);
       }
       if (cur) words.push(cur);
-      line.audio = {file: rel, durationMs: Math.round((to - from) * 1000)};
+      // keep the script's spelling for the screen when the voice only said a word differently («أف» → «أوفف»)
+      const written = line.text.split(/\s+/).filter(Boolean);
+      if (onlyLines && written.length === words.length) words.forEach((w, q) => { w.text = written[q]; });
+      let dur = Math.round((to - from) * 1000);
+      const target = line.audio?.durationMs;
+      let fitted = false;
+      if (FIT && target) {
+        const factor = dur / target; // >1 = the new take is longer → speed it up a little
+        if (factor > 0.87 && factor < 1.15) {
+          const tmp = `public/${rel}`.replace(/\.mp3$/, '_fit.mp3');
+          sh('ffmpeg', ['-v', 'error', '-y', '-i', `public/${rel}`, '-af', `atempo=${factor.toFixed(5)},apad,atrim=end_sample=${Math.round(target * 44.1)}`, '-ar', '44100', '-b:a', '192k', tmp]);
+          fs.renameSync(tmp, `public/${rel}`);
+          for (const w of words) { w.startMs = Math.round(w.startMs / factor); w.endMs = Math.min(target, Math.round(w.endMs / factor)); }
+          dur = target; fitted = true;
+          console.log(`   ↔ kept the old length ${(target / 1000).toFixed(2)}s (tempo ×${factor.toFixed(3)})`);
+        } else console.log(`   ⚠️ the new take is ${((factor - 1) * 100).toFixed(0)}% different in length, kept natural → full render needed`);
+      }
+      if (fitted) m.pendingPatch = [...new Set([...(m.pendingPatch ?? []), scene.id])];
+      else m.needsFullRender = true;
+      line.audio = {file: rel, durationMs: dur};
       line.words = words;
       line.spoken = spoken[j];
       (scene.history ??= []).push({at: new Date().toISOString(), what: 'voice-chapter', line: line.id, version: ver, preset: presetName, seed: SEED, take: `${ch}_${k + 1}`});
@@ -187,12 +212,11 @@ for (const ch of want) {
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '0.35', `${VDIR}/work/_breath.wav`]);
   fs.writeFileSync(listFile, chapterParts.flatMap((f, i) => [`file '${path.basename(f)}'`, ...(i < chapterParts.length - 1 ? ["file '_breath.wav'"] : [])]).join('\n') + '\n');
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', listFile, '-ac', '1', '-b:a', '192k', `${VDIR}/${ch}.mp3`]);
-  m.needsFullRender = true;
   save();
-  console.log(`   🎧 whole chapter to listen to: ${VDIR}/${ch}.mp3`);
+  console.log(`   🎧 listen to it: ${VDIR}/${ch}.mp3`);
 }
 // One file with every chapter in order, for a quick accent check without rendering video.
-const order = chapters.filter((c) => fs.existsSync(`${VDIR}/${c}.mp3`));
+const order = onlyLines ? [] : chapters.filter((c) => fs.existsSync(`${VDIR}/${c}.mp3`));
 if (order.length) {
   const list = `${VDIR}/_list.txt`;
   execFileSync('ffmpeg', ['-v', 'error', '-y', '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=mono', '-t', '1.2', '-b:a', '192k', `${VDIR}/_gap.mp3`]);
@@ -202,4 +226,4 @@ if (order.length) {
   console.log('   Accent slipped in a chapter? Redo just that one:  npm run voice:chapters -- --chapters=c7 --seed=777');
 }
 if (cutWarnings.length) console.log(`\n⚠️  ${cutWarnings.length} line(s) may have a cut inside a word: ${cutWarnings.join(', ')}. Listen to them; send me the list.`);
-console.log(`\nDone. ~${used} credits. Timing changed → render the full episode (npm run patch can't be used for this).`);
+console.log(`\nDone. ~${used} credits. ${m.needsFullRender ? "Render the full episode (npm run patch can't be used for this)." : 'Only these scenes changed → npm run patch'}`);
