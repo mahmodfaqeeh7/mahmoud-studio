@@ -1,5 +1,5 @@
 {
-  "current": "episode-006-death-ward",
+  "current": "episode-009-empty-page",
   "episodes": [
     {
       "id": "episode-001-theranos",
@@ -69,6 +69,12 @@
       "comp": "E008",
       "out": "out/episode-008.mp4",
       "title": "الأب | The Father"
+    },
+    {
+      "id": "episode-009-empty-page",
+      "comp": "E009",
+      "out": "out/episode-009.mp4",
+      "title": "ليش ما رح تحقق أحلامك في 2027؟"
     }
   ]
 }

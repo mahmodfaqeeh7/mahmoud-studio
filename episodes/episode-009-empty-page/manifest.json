@@ -1,0 +1,15 @@
+{
+  "id": "episode-009-empty-page",
+  "title": "ليش ما رح تحقق أحلامك في 2027؟",
+  "status": "research",
+  "kinetic": true,
+  "fps": 30,
+  "width": 1920,
+  "height": 1080,
+  "introAfter": null,
+  "music": null,
+  "script": "script/script.md",
+  "videoPriority": [],
+  "scenes": [],
+  "shorts": []
+}

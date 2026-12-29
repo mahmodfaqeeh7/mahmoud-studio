@@ -27,6 +27,9 @@ import ep007Shorts from '../episodes/episode-007-capernaum/shorts.json';
 import ep008 from '../episodes/episode-008-the-father/manifest.json';
 import ep008Music from '../episodes/episode-008-the-father/music.json';
 import ep008Shorts from '../episodes/episode-008-the-father/shorts.json';
+import ep009 from '../episodes/episode-009-empty-page/manifest.json';
+import ep009Music from '../episodes/episode-009-empty-page/music.json';
+import ep009Shorts from '../episodes/episode-009-empty-page/shorts.json';
 // </episodes-imports>
 
 export type EpisodeEntry = {id: string; comp: string; manifest: Manifest; music: MusicPlan; shorts?: ShortsFile};
@@ -41,6 +44,7 @@ export const EPISODES: EpisodeEntry[] = [
   {id: 'episode-006-death-ward', comp: 'E006', manifest: ep006 as unknown as Manifest, music: ep006Music as MusicPlan, shorts: ep006Shorts as ShortsFile},
   {id: 'episode-007-capernaum', comp: 'E007', manifest: ep007 as unknown as Manifest, music: ep007Music as MusicPlan, shorts: ep007Shorts as ShortsFile},
   {id: 'episode-008-the-father', comp: 'E008', manifest: ep008 as unknown as Manifest, music: ep008Music as MusicPlan, shorts: ep008Shorts as ShortsFile},
+  {id: 'episode-009-empty-page', comp: 'E009', manifest: ep009 as unknown as Manifest, music: ep009Music as MusicPlan, shorts: ep009Shorts as ShortsFile},
   // </episodes-list>
 ];
 
