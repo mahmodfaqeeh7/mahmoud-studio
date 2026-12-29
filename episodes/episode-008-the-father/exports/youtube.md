@@ -1,6 +1,6 @@
-# Episode 8 — الأب | The Father · draft (chapters are filled in after the voice: `npm run exports`)
+# Episode 8 — الأب | The Father · suggested: Thu 7 Jan
 
-Video: `out/episode-008.mp4` · Subtitles: `subtitles.ar.srt`
+Video: `out/episode-008.mp4` (about 9:00) · Subtitles: `subtitles.ar.srt`
 
 ## Titles and thumbnails (Test & Compare)
 1. **رجع على صالونه… ولقى زلمة غريب بيقله: هاي شقتي | شرح فيلم The Father** → A «هاي مش بنتي»
@@ -17,7 +17,15 @@ Video: `out/episode-008.mp4` · Subtitles: `subtitles.ar.srt`
 🎬 المقاطع من الفيلم مستخدمة بشكل قصير لأغراض الشرح والنقد.
 
 ⏱️ الفصول
-(CHAPTERS)
+0:00 افتتاحية
+0:39 الساعة
+1:23 وجه غريب
+2:11 المهندس اللي رقص
+2:53 لاحظت الغرفة؟
+4:11 آن
+5:31 لوسي
+6:17 الحب ما بيكفي؟
+7:35 ورق الشجر
 
 📚 المصادر: سيناريو الفيلم الرسمي (Sony Pictures Classics)، مقابلات فلوريان زيلر (NPR, Filmmaker)، منظمة الصحة العالمية (الخرف)، سورة الإسراء: 23 — القائمة بالتعليق المثبّت.
 🪑 أثاث الغرفة الثلاثية الأبعاد: Glam Velvet Sofa و Chair Damask Purplegold © 2021 Wayfair, CC BY 4.0 (تم تعديل الألوان)

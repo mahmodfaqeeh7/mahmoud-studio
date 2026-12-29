@@ -86,5 +86,5 @@ export const Kinetic: React.FC<{text: string; at?: number[]; hi?: string; box?: 
     } else out.push(<Word key={i} at={at[i]}>{ws[i]}</Word>);
     out.push(' ');
   }
-  return <>{out}</>;
+  return /[\u0600-\u06FF]/.test(text) ? <>{out}</> : <span dir="ltr" style={{display: 'inline-block'}}>{out}</span>;   // «The Father» must not flip inside RTL
 };

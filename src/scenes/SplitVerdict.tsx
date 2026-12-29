@@ -12,11 +12,11 @@ export const SplitVerdict: React.FC<SplitVerdictProps> = ({left, right, question
   const f = useCurrentFrame();
   const {fps, durationInFrames} = useVideoConfig();
   const kin = useKinetic([left.who, left.verdict, right.who, right.verdict, question ?? ''], 12);
-  const half = kin ? Math.max(24, kin[2][0] - 8) : Math.floor(durationInFrames * 0.35);
+  const half = kin?.[2].length ? Math.max(24, kin[2][0] - 8) : Math.floor(durationInFrames * 0.35);
   const panel = (s: Side, at: number, side: 'r' | 'l') => {
     const kw = kin?.[side === 'r' ? 0 : 2], kv = kin?.[side === 'r' ? 1 : 3];
     const p = pop(f, at, fps, 16);
-    const stamp = pop(f, kv ? kv[kv.length - 1] + 8 : at + 22, fps, 8);
+    const stamp = pop(f, kv?.length ? kv[kv.length - 1] + 8 : at + 22, fps, 8);
     const mark = s.ok === true ? '✓' : s.ok === false ? '✕' : '';
     const color = s.ok === false ? C.orange : C.cobalt;
     return (
@@ -26,7 +26,7 @@ export const SplitVerdict: React.FC<SplitVerdictProps> = ({left, right, question
         <div style={{fontFamily: F.ar, fontWeight: 900, fontSize: 64, color: C.paper}}><Kinetic text={s.who} at={kw} /></div>
         {s.role && <div style={{fontFamily: F.ar, fontWeight: 700, fontSize: 34, color: C.mist, marginTop: 6}}>{s.role}</div>}
         <div style={{marginTop: 70, fontFamily: F.ar, fontWeight: 900, fontSize: 62, color: C.paper, lineHeight: 1.3,
-          ...(kv ? {} : {transform: `scale(${0.9 + stamp * 0.1})`, transformOrigin: 'right center', opacity: stamp})}}>{kv ? <Kinetic text={s.verdict} at={kv} /> : <>«{s.verdict}»</>}</div>
+          ...(kv ? {} : {transform: `scale(${0.9 + stamp * 0.1})`, transformOrigin: 'right center', opacity: stamp})}}>{kv ? <Kinetic text={s.verdict} at={kv} /> : <>{s.verdict ? `«${s.verdict}»` : ''}</>}</div>
         {mark && (
           <div style={{position: 'absolute', left: 50, bottom: 40, width: 130, height: 130, borderRadius: '50%', background: color,
             display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: F.en, fontWeight: 800, fontSize: 84,
@@ -35,7 +35,7 @@ export const SplitVerdict: React.FC<SplitVerdictProps> = ({left, right, question
       </div>
     );
   };
-  const q = pop(f, kin && question ? kin[4][0] - 3 : durationInFrames - Math.min(70, Math.floor(durationInFrames * 0.35)), fps, 14);
+  const q = pop(f, kin && question && kin[4].length ? kin[4][0] - 3 : durationInFrames - Math.min(70, Math.floor(durationInFrames * 0.35)), fps, 14);
   return (
     <AbsoluteFill>
       <Backdrop />

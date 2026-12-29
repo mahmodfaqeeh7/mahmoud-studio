@@ -82,7 +82,7 @@ export const Ep8Reveal: React.FC = () => {
       </AbsoluteFill>}
       <AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(5,6,12,.86) 0%, transparent 26%)'}} />
       {!old && <AbsoluteFill style={{background: 'radial-gradient(ellipse 760px 430px at 72% 32%, rgba(4,14,14,.7), transparent 78%)'}} />}
-      {f < q + 60 && !old && <Line text="شو اللي تغيّر؟" y={330} x={1380} w={900} size={130} from={cue('شو') - 5} hi="تغيّر؟" />}
+      {f < q + 60 && !old && <Line text="شو اللي تغيّر؟" y={330} x={1380} w={900} size={130} from={cue('السؤال') - 4} wait={12} hi="تغيّر؟" />}
       {old && f < c + 40 && tag('أول الحلقة', go(f, back + 8), 1 - go(f, p - 2, 8))}
       {old && tag('هسا', go(f, c + 16))}
       <svg width={1920} height={1080} style={{position: 'absolute'}}>{ring(p, 668, 372, 262, 196)}{ring(w, 1420, 400, 330, 230)}{ring(c, 196, 790, 262, 226)}</svg>
@@ -124,6 +124,19 @@ const DemStage: React.FC = () => {
       <text x={X} y={Y} textAnchor="middle" fontFamily={F.ar} fontWeight={900} fontSize={lerp(52, 104, e) * on} fill={u > 0.05 ? C.orange : C.night} transform={`rotate(${Math.sin(u * 7) * (1 - u) * 9} ${X} ${Y})`}>{t}</text></g>; })}</Cam>;
 };
 export const Ep8Dementia: React.FC = () => { const cue = useCue(), f = useCurrentFrame(), a = cue('Dementia'), o = go(f, a - 4, 8) * (1 - go(f, cue('مرض') - 12, 9)); return <Page over={<><div style={{position: 'absolute', left: 0, right: 0, top: 640, textAlign: 'center', fontFamily: F.en, fontWeight: 800, fontSize: 96, color: C.paper, opacity: o}}>Dementia</div><Sfx at={cue('خرف') - 4} src="pop" /><Sfx at={cue('الذاكره')} src="whoosh_soft" /><Sfx at={cue('والوقت')} src="whoosh_soft" /><Sfx at={cue('ووجوه')} src="whoosh_soft" /></>}><DemStage /></Page>; };
+
+/** c4-11: it is an illness, not just age: two of three people in their nineties don't have it */
+export const Ep8Thirds: React.FC = () => {
+  const cue = useCue(), f = useCurrentFrame(), a = cue('تلتين') - 6, o = 1 - go(f, a - 8, 9), n = cue('ما', 0) - 4;
+  return (
+    <AbsoluteFill style={{background: `radial-gradient(circle at 50% 45%, #14264f, ${C.night} 80%)`}}>
+      {o > 0 && <div style={{opacity: o, transform: `translateY(${(1 - o) * -140}px)`}}><Line text="الخرف مرض… مش كِبَر وبس" y={470} size={130} hi="مرض" /></div>}
+      <svg width={1920} height={1080} style={{position: 'absolute'}}><InkDefs />{[1420, 940, 460].map((x, i) => { const e = go(f, a + i * 6, 13, outBack), sick = i === 2; return e > 0 && <g key={x} transform={`translate(${x + 10} ${780}) scale(${0.72 * e} ${0.72 * e})`}><Ink d={toPath(shape(HEAD))} fill={sick ? C.orange : C.paper} />{sick && <g opacity={go(f, n + 18, 10)}><ellipse cx={-120} cy={-440} rx={80} ry={40} fill={C.night} /><ellipse cx={20} cy={-350} rx={92} ry={44} fill={C.night} /><ellipse cx={-110} cy={-260} rx={80} ry={38} fill={C.night} /></g>}</g>; })}</svg>
+      {f > a && <Line text="2 من كل 3 بالتسعينات… ما معهم خرف" y={190} size={84} from={a + 8} wait={14} hi="ما معهم" />}
+      <Sfx at={a} src="pop_low" v={0.5} />
+    </AbsoluteFill>
+  );
+};
 
 // ---------- the loop ----------
 const LoopStage: React.FC = () => {

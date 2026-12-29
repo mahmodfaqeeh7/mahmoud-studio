@@ -95,7 +95,7 @@
               "endMs": 5564
             },
             {
-              "text": "جريدة",
+              "text": "جريدة.",
               "startMs": 5764,
               "endMs": 5964
             }
@@ -123,22 +123,13 @@
             }
           ],
           "credit": "The Father · Florian Zeller (2020)",
+          "big": true,
           "full": true
         },
         "film": "hook_man"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:37:05.803Z",
-          "what": "voice-chapter",
-          "line": "c0-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B02",
@@ -210,7 +201,7 @@
               "endMs": 4833
             },
             {
-              "text": "شقتك",
+              "text": "شقتك.",
               "startMs": 4953,
               "endMs": 5313
             }
@@ -238,22 +229,13 @@
             }
           ],
           "credit": "The Father · Florian Zeller (2020)",
+          "big": true,
           "full": true
         },
         "film": "hook_mine"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:37:05.923Z",
-          "what": "voice-chapter",
-          "line": "c0-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B03",
@@ -330,12 +312,12 @@
               "endMs": 4827
             },
             {
-              "text": "مَرَة",
+              "text": "مرَة",
               "startMs": 4907,
               "endMs": 5107
             },
             {
-              "text": "تانية",
+              "text": "تانية.",
               "startMs": 5147,
               "endMs": 5467
             }
@@ -363,22 +345,13 @@
             }
           ],
           "credit": "The Father · Florian Zeller (2020)",
+          "big": true,
           "full": true
         },
         "film": "hook_anne"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:37:06.042Z",
-          "what": "voice-chapter",
-          "line": "c0-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B04",
@@ -455,7 +428,7 @@
               "endMs": 3200
             },
             {
-              "text": "بكتير",
+              "text": "بكتير.",
               "startMs": 3280,
               "endMs": 3760
             }
@@ -473,17 +446,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:37:14.271Z",
-          "what": "voice-chapter",
-          "line": "c0-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B05",
@@ -535,12 +498,12 @@
               "endMs": 3250
             },
             {
-              "text": "ذا",
+              "text": "The",
               "startMs": 3290,
               "endMs": 3330
             },
             {
-              "text": "فاذر.",
+              "text": "Father.",
               "startMs": 3410,
               "endMs": 4130
             },
@@ -570,7 +533,7 @@
               "endMs": 5997
             },
             {
-              "text": "هو",
+              "text": "هو.",
               "startMs": 6103,
               "endMs": 6210
             }
@@ -590,27 +553,18 @@
             },
             {
               "src": "episodes/episode-008-the-father/film/anthony_2.mp4",
-              "ms": 3800
+              "ms": 2900
             }
           ],
           "title": "الأب",
           "sub": "The Father",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "anthony"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:37:14.399Z",
-          "what": "voice-chapter",
-          "line": "c0-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B06",
@@ -672,7 +626,7 @@
               "endMs": 2844
             },
             {
-              "text": "شوي",
+              "text": "شوي.",
               "startMs": 2924,
               "endMs": 3164
             }
@@ -687,17 +641,7 @@
         "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:37:14.520Z",
-          "what": "voice-chapter",
-          "line": "c0-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B07",
@@ -759,7 +703,7 @@
               "endMs": 4165
             },
             {
-              "text": "ببساطة",
+              "text": "ببساطة.",
               "startMs": 4245,
               "endMs": 4885
             }
@@ -774,17 +718,7 @@
         "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:37:19.438Z",
-          "what": "voice-chapter",
-          "line": "c0-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c0_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B08",
@@ -876,7 +810,7 @@
               "endMs": 5032
             },
             {
-              "text": "وحدة",
+              "text": "وحدة.",
               "startMs": 5112,
               "endMs": 5432
             }
@@ -884,7 +818,7 @@
           "spoken": "آن فاتت على أبوها معصّبة. لأنه طرد الممرضة اللي بتدير بالها عليه، وهاي مش أول وحدة."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 7.0,
       "visual": {
         "type": "remotion",
         "component": "FilmReel",
@@ -905,22 +839,13 @@
           ],
           "title": "آن",
           "sub": "بنته",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "anne_in"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:10.032Z",
-          "what": "voice-chapter",
-          "line": "c1-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B09",
@@ -997,7 +922,7 @@
               "endMs": 4996
             },
             {
-              "text": "مصيدة",
+              "text": "مصيدة.",
               "startMs": 5116,
               "endMs": 5476
             }
@@ -1022,22 +947,13 @@
           ],
           "title": "مصيدة",
           "sub": "للممرضة",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "trap"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:10.171Z",
-          "what": "voice-chapter",
-          "line": "c1-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B10",
@@ -1114,7 +1030,7 @@
               "endMs": 5703
             },
             {
-              "text": "السري",
+              "text": "السري؟",
               "startMs": 5743,
               "endMs": 6103
             }
@@ -1143,22 +1059,13 @@
           ],
           "title": "خزانة الحمّام",
           "sub": "المخبأ السري",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "cupboard"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:10.303Z",
-          "what": "voice-chapter",
-          "line": "c1-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B11",
@@ -1225,7 +1132,7 @@
               "endMs": 4081
             },
             {
-              "text": "إشي",
+              "text": "إشي.",
               "startMs": 4121,
               "endMs": 4321
             }
@@ -1254,22 +1161,13 @@
           ],
           "title": "ولا كأنه",
           "sub": "صار إشي",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "watch_back"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:17.656Z",
-          "what": "voice-chapter",
-          "line": "c1-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B12",
@@ -1331,7 +1229,7 @@
               "endMs": 3129
             },
             {
-              "text": "الفيلم",
+              "text": "الفيلم.",
               "startMs": 3209,
               "endMs": 3529
             }
@@ -1346,17 +1244,7 @@
         "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:17.774Z",
-          "what": "voice-chapter",
-          "line": "c1-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B13",
@@ -1433,7 +1321,7 @@
               "endMs": 4612
             },
             {
-              "text": "بباريس",
+              "text": "بباريس.",
               "startMs": 4652,
               "endMs": 5172
             }
@@ -1458,22 +1346,13 @@
           ],
           "title": "باريس",
           "sub": "خبر من آن",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "paris"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:17.901Z",
-          "what": "voice-chapter",
-          "line": "c1-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B14",
@@ -1545,7 +1424,7 @@
               "endMs": 4388
             },
             {
-              "text": "فيّي",
+              "text": "فيّي؟",
               "startMs": 4508,
               "endMs": 4708
             }
@@ -1569,22 +1448,13 @@
             }
           ],
           "title": "وأنا؟",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "and_me"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:24.073Z",
-          "what": "voice-chapter",
-          "line": "c1-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B15",
@@ -1631,7 +1501,7 @@
               "endMs": 3273
             },
             {
-              "text": "بالآخر",
+              "text": "بالآخر.",
               "startMs": 3353,
               "endMs": 3753
             }
@@ -1639,7 +1509,7 @@
           "spoken": "احفظ هالكلمة عندك: باريس. رح نحتاجها بالآخر."
         }
       ],
-      "estSeconds": 3,
+      "estSeconds": 3.0,
       "visual": {
         "type": "remotion",
         "component": "RoomCard",
@@ -1650,17 +1520,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:24.190Z",
-          "what": "voice-chapter",
-          "line": "c1-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c1_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B16",
@@ -1732,7 +1592,7 @@
               "endMs": 5005
             },
             {
-              "text": "شقتي",
+              "text": "شقتي».",
               "startMs": 5045,
               "endMs": 5365
             }
@@ -1751,17 +1611,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:32.635Z",
-          "what": "voice-chapter",
-          "line": "c2-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B17",
@@ -1783,7 +1633,7 @@
               "endMs": 505
             },
             {
-              "text": "مَرَة",
+              "text": "مرَة",
               "startMs": 545,
               "endMs": 825
             },
@@ -1828,7 +1678,7 @@
               "endMs": 4225
             },
             {
-              "text": "بيعرفها",
+              "text": "بيعرفها.",
               "startMs": 4265,
               "endMs": 4665
             }
@@ -1853,22 +1703,13 @@
           ],
           "title": "بابا؟",
           "sub": "مين هاي؟",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "who"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:32.758Z",
-          "what": "voice-chapter",
-          "line": "c2-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B18",
@@ -1930,7 +1771,7 @@
               "endMs": 4295
             },
             {
-              "text": "آن",
+              "text": "آن.",
               "startMs": 4375,
               "endMs": 4615
             }
@@ -1956,17 +1797,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:32.880Z",
-          "what": "voice-chapter",
-          "line": "c2-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B19",
@@ -2053,7 +1884,7 @@
               "endMs": 5087
             },
             {
-              "text": "سنين",
+              "text": "سنين.",
               "startMs": 5167,
               "endMs": 5487
             }
@@ -2082,22 +1913,13 @@
           ],
           "title": "أي جوز؟",
           "sub": "مطلّقة",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "husband"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:39.584Z",
-          "what": "voice-chapter",
-          "line": "c2-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B20",
@@ -2144,7 +1966,7 @@
               "endMs": 2508
             },
             {
-              "text": "فاضي",
+              "text": "فاضي.",
               "startMs": 2588,
               "endMs": 2908
             }
@@ -2152,7 +1974,7 @@
           "spoken": "رجع على الصالون يفرجيها إياه. الصالون فاضي."
         }
       ],
-      "estSeconds": 3,
+      "estSeconds": 3.0,
       "visual": {
         "type": "remotion",
         "component": "FilmReel",
@@ -2164,26 +1986,17 @@
             },
             {
               "src": "episodes/episode-008-the-father/film/empty_2.mp4",
-              "ms": 2900
+              "ms": 2300
             }
           ],
           "title": "فاضي",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "empty"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:39.701Z",
-          "what": "voice-chapter",
-          "line": "c2-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B21",
@@ -2250,7 +2063,7 @@
               "endMs": 3805
             },
             {
-              "text": "جاجة",
+              "text": "جاجة؟",
               "startMs": 3965,
               "endMs": 4245
             }
@@ -2269,17 +2082,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:39.822Z",
-          "what": "voice-chapter",
-          "line": "c2-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B22",
@@ -2366,7 +2169,7 @@
               "endMs": 5756
             },
             {
-              "text": "إنت",
+              "text": "إنت.",
               "startMs": 5796,
               "endMs": 6076
             }
@@ -2385,17 +2188,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:47.816Z",
-          "what": "voice-chapter",
-          "line": "c2-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B23",
@@ -2457,7 +2250,7 @@
               "endMs": 3471
             },
             {
-              "text": "الشقة",
+              "text": "الشقة.",
               "startMs": 3511,
               "endMs": 3871
             }
@@ -2477,27 +2270,18 @@
             },
             {
               "src": "episodes/episode-008-the-father/film/suspicious_2.mp4",
-              "ms": 3800
+              "ms": 2900
             }
           ],
           "title": "عم يلعبوا عليّي",
           "sub": "وبدهم الشقة",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "suspicious"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:47.935Z",
-          "what": "voice-chapter",
-          "line": "c2-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B24",
@@ -2554,7 +2338,7 @@
               "endMs": 3705
             },
             {
-              "text": "بالكل",
+              "text": "بالكل.",
               "startMs": 3825,
               "endMs": 4185
             }
@@ -2573,17 +2357,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:48.057Z",
-          "what": "voice-chapter",
-          "line": "c2-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c2_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B25",
@@ -2655,7 +2429,7 @@
               "endMs": 5373
             },
             {
-              "text": "تاني",
+              "text": "تاني.",
               "startMs": 5413,
               "endMs": 5693
             }
@@ -2680,22 +2454,13 @@
           ],
           "title": "لورا",
           "sub": "الممرضة الجديدة",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "laura"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:56.321Z",
-          "what": "voice-chapter",
-          "line": "c3-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B26",
@@ -2762,7 +2527,7 @@
               "endMs": 4127
             },
             {
-              "text": "الصالون",
+              "text": "الصالون.",
               "startMs": 4207,
               "endMs": 4607
             }
@@ -2786,22 +2551,13 @@
             }
           ],
           "title": "رقّاص؟",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "dance"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:56.444Z",
-          "what": "voice-chapter",
-          "line": "c3-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B27",
@@ -2853,7 +2609,7 @@
               "endMs": 3095
             },
             {
-              "text": "مهندس",
+              "text": "مهندس.",
               "startMs": 3415,
               "endMs": 3735
             }
@@ -2872,17 +2628,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:39:56.561Z",
-          "what": "voice-chapter",
-          "line": "c3-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B28",
@@ -2944,7 +2690,7 @@
               "endMs": 4215
             },
             {
-              "text": "عليه",
+              "text": "عليه.",
               "startMs": 4335,
               "endMs": 4655
             }
@@ -2973,22 +2719,13 @@
           ],
           "title": "لوسي",
           "sub": "بنته التانية",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "like_lucy"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:05.112Z",
-          "what": "voice-chapter",
-          "line": "c3-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B29",
@@ -3075,7 +2812,7 @@
               "endMs": 5524
             },
             {
-              "text": "ليش",
+              "text": "ليش.",
               "startMs": 5644,
               "endMs": 5844
             }
@@ -3095,17 +2832,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:05.239Z",
-          "what": "voice-chapter",
-          "line": "c3-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B30",
@@ -3187,7 +2914,7 @@
               "endMs": 6012
             },
             {
-              "text": "الشقة",
+              "text": "الشقة.",
               "startMs": 6052,
               "endMs": 6492
             }
@@ -3215,22 +2942,13 @@
             }
           ],
           "title": "وجهه قلب",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "turn"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:05.375Z",
-          "what": "voice-chapter",
-          "line": "c3-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B31",
@@ -3267,7 +2985,7 @@
               "endMs": 2112
             },
             {
-              "text": "دمّعت",
+              "text": "دمّعت.",
               "startMs": 2192,
               "endMs": 2672
             }
@@ -3283,29 +3001,20 @@
           "clips": [
             {
               "src": "episodes/episode-008-the-father/film/anne_tears_1.mp4",
-              "ms": 1800
+              "ms": 2000
             },
             {
               "src": "episodes/episode-008-the-father/film/anne_tears_2.mp4",
-              "ms": 2000
+              "ms": 2200
             }
           ],
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "anne_tears"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:11.247Z",
-          "what": "voice-chapter",
-          "line": "c3-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B32",
@@ -3362,7 +3071,7 @@
               "endMs": 3462
             },
             {
-              "text": "خايف",
+              "text": "خايف؟",
               "startMs": 3502,
               "endMs": 3942
             }
@@ -3381,17 +3090,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:11.365Z",
-          "what": "voice-chapter",
-          "line": "c3-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c3_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B33",
@@ -3468,7 +3167,7 @@
               "endMs": 3745
             },
             {
-              "text": "الحلقة،",
+              "text": "الحلقة…",
               "startMs": 3785,
               "endMs": 4465
             },
@@ -3488,7 +3187,7 @@
               "endMs": 5105
             },
             {
-              "text": "فيها",
+              "text": "فيها؟",
               "startMs": 5185,
               "endMs": 5425
             }
@@ -3549,7 +3248,7 @@
               "endMs": 4116
             },
             {
-              "text": "الكرسي",
+              "text": "الكرسي.",
               "startMs": 4156,
               "endMs": 4516
             }
@@ -3600,7 +3299,7 @@
               "endMs": 3031
             },
             {
-              "text": "الفيلم",
+              "text": "الفيلم.",
               "startMs": 3111,
               "endMs": 3471
             }
@@ -3615,35 +3314,7 @@
         "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:20.031Z",
-          "what": "voice-chapter",
-          "line": "c4-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_1"
-        },
-        {
-          "at": "2026-12-29T15:40:20.153Z",
-          "what": "voice-chapter",
-          "line": "c4-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_1"
-        },
-        {
-          "at": "2026-12-29T15:40:20.267Z",
-          "what": "voice-chapter",
-          "line": "c4-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B34",
@@ -3745,7 +3416,7 @@
               "endMs": 6640
             },
             {
-              "text": "كرسي",
+              "text": "كرسي.",
               "startMs": 6720,
               "endMs": 7120
             }
@@ -3774,22 +3445,13 @@
           ],
           "title": "شقة وحدة",
           "sub": "بتتغيّر كل يوم",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "same_flat"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:28.579Z",
-          "what": "voice-chapter",
-          "line": "c4-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B35",
@@ -3861,7 +3523,7 @@
               "endMs": 3480
             },
             {
-              "text": "هو",
+              "text": "هو.",
               "startMs": 3600,
               "endMs": 3720
             }
@@ -3872,24 +3534,15 @@
       "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
+          "state": 4,
           "line": "في إشي غلط… بس شو هو؟",
           "highlight": "شو هو؟"
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:28.700Z",
-          "what": "voice-chapter",
-          "line": "c4-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B36",
@@ -3951,7 +3604,7 @@
               "endMs": 2531
             },
             {
-              "text": "أنتوني",
+              "text": "أنتوني.",
               "startMs": 2571,
               "endMs": 2931
             }
@@ -3969,17 +3622,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:28.814Z",
-          "what": "voice-chapter",
-          "line": "c4-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B37",
@@ -4021,7 +3664,7 @@
               "endMs": 2795
             },
             {
-              "text": "ديمِنشا.",
+              "text": "Dementia.",
               "startMs": 2875,
               "endMs": 3755
             },
@@ -4051,7 +3694,7 @@
               "endMs": 6315
             },
             {
-              "text": "الناس",
+              "text": "الناس.",
               "startMs": 6395,
               "endMs": 6795
             }
@@ -4066,17 +3709,7 @@
         "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:38.456Z",
-          "what": "voice-chapter",
-          "line": "c4-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B38",
@@ -4148,7 +3781,7 @@
               "endMs": 4117
             },
             {
-              "text": "راسه",
+              "text": "راسه.",
               "startMs": 4237,
               "endMs": 4437
             }
@@ -4164,7 +3797,7 @@
           "clips": [
             {
               "src": "episodes/episode-008-the-father/film/inside_1.mp4",
-              "ms": 3800
+              "ms": 2900
             },
             {
               "src": "episodes/episode-008-the-father/film/inside_2.mp4",
@@ -4172,22 +3805,13 @@
             }
           ],
           "title": "جوّا راسه",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "inside"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:38.580Z",
-          "what": "voice-chapter",
-          "line": "c4-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B39",
@@ -4264,7 +3888,7 @@
               "endMs": 4801
             },
             {
-              "text": "عارف",
+              "text": "عارف.",
               "startMs": 4961,
               "endMs": 5281
             }
@@ -4290,17 +3914,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:38.706Z",
-          "what": "voice-chapter",
-          "line": "c4-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B40",
@@ -4387,7 +4001,7 @@
               "endMs": 4722
             },
             {
-              "text": "أصلًا",
+              "text": "أصلًا.",
               "startMs": 4802,
               "endMs": 5122
             }
@@ -4406,17 +4020,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:49.552Z",
-          "what": "voice-chapter",
-          "line": "c4-10",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B41",
@@ -4523,7 +4127,7 @@
               "endMs": 7230
             },
             {
-              "text": "أصلًا",
+              "text": "أصلًا.",
               "startMs": 7310,
               "endMs": 7630
             }
@@ -4534,24 +4138,11 @@
       "estSeconds": 8.3,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
-        "props": {
-          "line": "الخرف مرض… مش كِبَر وبس",
-          "highlight": "مرض"
-        }
+        "component": "Ep8Thirds",
+        "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:49.691Z",
-          "what": "voice-chapter",
-          "line": "c4-11",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B42",
@@ -4638,7 +4229,7 @@
               "endMs": 5275
             },
             {
-              "text": "سنة",
+              "text": "سنة.",
               "startMs": 5435,
               "endMs": 5595
             }
@@ -4656,17 +4247,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:49.820Z",
-          "what": "voice-chapter",
-          "line": "c4-12",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B43",
@@ -4763,7 +4344,7 @@
               "endMs": 6527
             },
             {
-              "text": "بنته",
+              "text": "بنته.",
               "startMs": 6607,
               "endMs": 7007
             }
@@ -4781,17 +4362,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:40:56.817Z",
-          "what": "voice-chapter",
-          "line": "c4-13",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c4_5"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B44",
@@ -4873,7 +4444,7 @@
               "endMs": 5988
             },
             {
-              "text": "يوم",
+              "text": "يوم.",
               "startMs": 6068,
               "endMs": 6308
             }
@@ -4902,22 +4473,13 @@
           ],
           "title": "آن",
           "sub": "كل يوم",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "anne_day"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:06.252Z",
-          "what": "voice-chapter",
-          "line": "c5-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B45",
@@ -4989,7 +4551,7 @@
               "endMs": 3964
             },
             {
-              "text": "معه",
+              "text": "معه.",
               "startMs": 4044,
               "endMs": 4284
             }
@@ -5007,17 +4569,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:06.375Z",
-          "what": "voice-chapter",
-          "line": "c5-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B46",
@@ -5079,7 +4631,7 @@
               "endMs": 3778
             },
             {
-              "text": "أبوها",
+              "text": "أبوها.",
               "startMs": 3858,
               "endMs": 4178
             }
@@ -5094,24 +4646,13 @@
         "props": {
           "header": "سفرة إيطاليا",
           "lines": [
-            "المسافرين: آن وجوزها",
-            "السبب: أبوها"
+            "المسافرين: آن وجوزها"
           ],
           "stamp": "ملغية"
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:06.499Z",
-          "what": "voice-chapter",
-          "line": "c5-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_1"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B47",
@@ -5188,7 +4729,7 @@
               "endMs": 4249
             },
             {
-              "text": "ولده",
+              "text": "ولده.",
               "startMs": 4369,
               "endMs": 4649
             }
@@ -5212,22 +4753,13 @@
             }
           ],
           "title": "هي بتلبّسه",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "sweater"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:13.759Z",
-          "what": "voice-chapter",
-          "line": "c5-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B48",
@@ -5319,7 +4851,7 @@
               "endMs": 5219
             },
             {
-              "text": "قادرة",
+              "text": "قادرة.",
               "startMs": 5339,
               "endMs": 5539
             }
@@ -5327,7 +4859,7 @@
           "spoken": "وعلى العشا، أنتوني سمع آن وجوزها عم يحكوا عنه. جوزها بدّه دار رعاية، وهي مش قادرة."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 7.0,
       "visual": {
         "type": "remotion",
         "component": "FilmReel",
@@ -5347,22 +4879,13 @@
             }
           ],
           "title": "دار رعاية؟",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "dinner"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:13.888Z",
-          "what": "voice-chapter",
-          "line": "c5-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B49",
@@ -5439,7 +4962,7 @@
               "endMs": 4902
             },
             {
-              "text": "قام",
+              "text": "قام.",
               "startMs": 5022,
               "endMs": 5142
             }
@@ -5459,26 +4982,17 @@
             },
             {
               "src": "episodes/episode-008-the-father/film/dinner2_2.mp4",
-              "ms": 3800
+              "ms": 2900
             }
           ],
           "title": "سكتوا",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "dinner2"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:14.016Z",
-          "what": "voice-chapter",
-          "line": "c5-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_2"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B50",
@@ -5565,7 +5079,7 @@
               "endMs": 5030
             },
             {
-              "text": "قادرة",
+              "text": "قادرة.",
               "startMs": 5150,
               "endMs": 5430
             }
@@ -5593,22 +5107,13 @@
             }
           ],
           "title": "دار رعاية؟",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "dinner"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:24.263Z",
-          "what": "voice-chapter",
-          "line": "c5-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B51",
@@ -5690,7 +5195,7 @@
               "endMs": 5805
             },
             {
-              "text": "دايرة",
+              "text": "دايرة.",
               "startMs": 5925,
               "endMs": 6285
             }
@@ -5705,17 +5210,7 @@
         "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:24.396Z",
-          "what": "voice-chapter",
-          "line": "c5-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B52",
@@ -5807,7 +5302,7 @@
               "endMs": 5921
             },
             {
-              "text": "صغير",
+              "text": "صغير.",
               "startMs": 6001,
               "endMs": 6321
             }
@@ -5815,7 +5310,7 @@
           "spoken": "وبمشهد صعب، رجل ضربه كف، وحكاله إنه خارب حياة بنته. وأنتوني غطّى وجهه زي ولد صغير."
         }
       ],
-      "estSeconds": 7,
+      "estSeconds": 7.0,
       "visual": {
         "type": "remotion",
         "component": "FilmReel",
@@ -5827,33 +5322,24 @@
             },
             {
               "src": "episodes/episode-008-the-father/film/slap_2.mp4",
-              "ms": 1300
+              "ms": 2500
             },
             {
               "src": "episodes/episode-008-the-father/film/slap_3.mp4",
-              "ms": 3800
+              "ms": 2400
             },
             {
               "src": "episodes/episode-008-the-father/film/slap_4.mp4",
               "ms": 3800
             }
           ],
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "slap"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:24.536Z",
-          "what": "voice-chapter",
-          "line": "c5-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_3"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B53",
@@ -5925,7 +5411,7 @@
               "endMs": 5029
             },
             {
-              "text": "حقيقي",
+              "text": "حقيقي.",
               "startMs": 5109,
               "endMs": 5509
             }
@@ -5951,17 +5437,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:31.953Z",
-          "what": "voice-chapter",
-          "line": "c5-10",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B54",
@@ -6028,7 +5504,7 @@
               "endMs": 5263
             },
             {
-              "text": "تبكي",
+              "text": "تبكي.",
               "startMs": 5383,
               "endMs": 5663
             }
@@ -6053,22 +5529,13 @@
           ],
           "title": "انكسرت",
           "sub": "كاسة بالمطبخ",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "cup"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:32.083Z",
-          "what": "voice-chapter",
-          "line": "c5-11",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B55",
@@ -6105,7 +5572,7 @@
               "endMs": 1002
             },
             {
-              "text": "الكاسة",
+              "text": "الكاسة.",
               "startMs": 1042,
               "endMs": 1402
             }
@@ -6122,17 +5589,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:32.197Z",
-          "what": "voice-chapter",
-          "line": "c5-12",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_4"
-        }
-      ]
+      "history": []
     },
     {
       "id": "B56",
@@ -6219,13 +5676,33 @@
               "endMs": 5596
             },
             {
-              "text": "يوم",
+              "text": "يوم.",
               "startMs": 5716,
               "endMs": 5836
             }
           ],
           "spoken": "منظمة الصحة العالمية بتحكي إنه اللي بيرعى مريض خرف، بيعطيه بالمتوسط خمس ساعات كل يوم."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "StatCounter",
+        "props": {
+          "value": 5,
+          "label": "ساعات كل يوم"
         },
+        "source": "منظمة الصحة العالمية: متوسط رعاية مريض الخرف"
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B57",
+      "version": 1,
+      "status": "storyboard",
+      "chapter": "الفصل ٥ · آن",
+      "lines": [
         {
           "id": "c5-14",
           "text": "خمس ساعات من عمرك، لإنسان ممكن بآخرهم يسألك: إنت مين؟",
@@ -6280,7 +5757,7 @@
               "endMs": 4196
             },
             {
-              "text": "مين",
+              "text": "مين؟",
               "startMs": 4276,
               "endMs": 4516
             }
@@ -6288,40 +5765,28 @@
           "spoken": "خمس ساعات من عمرك، لإنسان ممكن بآخرهم يسألك: إنت مين؟"
         }
       ],
-      "estSeconds": 10.9,
+      "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "StatCounter",
+        "component": "FilmReel",
         "props": {
-          "value": 5,
-          "label": "ساعات كل يوم"
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/ask_you_1.mp4",
+              "ms": 3900
+            }
+          ],
+          "title": "إنت مين؟",
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
-        "source": "منظمة الصحة العالمية: متوسط رعاية مريض الخرف"
+        "film": "ask_you"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:38.331Z",
-          "what": "voice-chapter",
-          "line": "c5-13",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_5"
-        },
-        {
-          "at": "2026-12-29T15:41:38.459Z",
-          "what": "voice-chapter",
-          "line": "c5-14",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c5_5"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B57",
+      "id": "B58",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · لوسي",
@@ -6395,7 +5860,7 @@
               "endMs": 5012
             },
             {
-              "text": "بالشقة",
+              "text": "بالشقة.",
               "startMs": 5092,
               "endMs": 5492
             }
@@ -6456,7 +5921,7 @@
               "endMs": 2763
             },
             {
-              "text": "مستشفى",
+              "text": "مستشفى.",
               "startMs": 3043,
               "endMs": 3323
             }
@@ -6522,7 +5987,7 @@
               "endMs": 5192
             },
             {
-              "text": "بابا",
+              "text": "بابا.",
               "startMs": 5352,
               "endMs": 5592
             }
@@ -6537,38 +6002,10 @@
         "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:46.366Z",
-          "what": "voice-chapter",
-          "line": "c6-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_1"
-        },
-        {
-          "at": "2026-12-29T15:41:46.488Z",
-          "what": "voice-chapter",
-          "line": "c6-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_1"
-        },
-        {
-          "at": "2026-12-29T15:41:46.621Z",
-          "what": "voice-chapter",
-          "line": "c6-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B58",
+      "id": "B59",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · لوسي",
@@ -6637,7 +6074,7 @@
               "endMs": 4865
             },
             {
-              "text": "وماتت",
+              "text": "وماتت.",
               "startMs": 4945,
               "endMs": 5425
             }
@@ -6648,26 +6085,17 @@
       "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "MoodScene",
+        "component": "TitleCard",
         "props": {
-          "text": "لوسي ماتت"
+          "line": "مش زعلانة… ولا مشغولة. صار حادث… وماتت",
+          "highlight": "وماتت"
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:54.302Z",
-          "what": "voice-chapter",
-          "line": "c6-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B59",
+      "id": "B60",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · لوسي",
@@ -6726,7 +6154,7 @@
               "endMs": 4124
             },
             {
-              "text": "الشوق",
+              "text": "الشوق.",
               "startMs": 4164,
               "endMs": 4524
             }
@@ -6744,20 +6172,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:54.425Z",
-          "what": "voice-chapter",
-          "line": "c6-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B60",
+      "id": "B61",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · لوسي",
@@ -6826,7 +6244,7 @@
               "endMs": 3361
             },
             {
-              "text": "بتحكيله",
+              "text": "بتحكيله؟",
               "startMs": 3401,
               "endMs": 3921
             }
@@ -6850,25 +6268,16 @@
             }
           ],
           "title": "شو بتحكيله؟",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "anne_ask"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:41:54.546Z",
-          "what": "voice-chapter",
-          "line": "c6-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B61",
+      "id": "B62",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · لوسي",
@@ -6927,7 +6336,7 @@
               "endMs": 4433
             },
             {
-              "text": "لحالها",
+              "text": "لحالها؟",
               "startMs": 4553,
               "endMs": 4913
             }
@@ -6953,20 +6362,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:01.203Z",
-          "what": "voice-chapter",
-          "line": "c6-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B62",
+      "id": "B63",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · لوسي",
@@ -7060,7 +6459,7 @@
               "endMs": 6586
             },
             {
-              "text": "يواسيها",
+              "text": "يواسيها.",
               "startMs": 6666,
               "endMs": 7146
             }
@@ -7083,25 +6482,16 @@
               "ms": 3900
             }
           ],
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "cheek"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:01.337Z",
-          "what": "voice-chapter",
-          "line": "c6-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c6_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B63",
+      "id": "B64",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -7165,7 +6555,7 @@
               "endMs": 3908
             },
             {
-              "text": "لحالتك",
+              "text": "لحالتك.",
               "startMs": 3988,
               "endMs": 4548
             }
@@ -7190,25 +6580,16 @@
           ],
           "title": "هون أحسن",
           "sub": "لحالتك",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "care"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:09.496Z",
-          "what": "voice-chapter",
-          "line": "c7-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B64",
+      "id": "B65",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -7277,7 +6658,7 @@
               "endMs": 4461
             },
             {
-              "text": "خياله",
+              "text": "خياله.",
               "startMs": 4541,
               "endMs": 4941
             }
@@ -7296,20 +6677,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:09.621Z",
-          "what": "voice-chapter",
-          "line": "c7-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B65",
+      "id": "B66",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -7358,7 +6729,7 @@
               "endMs": 2723
             },
             {
-              "text": "الطريق",
+              "text": "الطريق.",
               "startMs": 2803,
               "endMs": 3283
             }
@@ -7379,25 +6750,16 @@
           ],
           "title": "طلعت",
           "sub": "وبكت",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "leaving"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:09.738Z",
-          "what": "voice-chapter",
-          "line": "c7-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B66",
+      "id": "B67",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -7476,7 +6838,7 @@
               "endMs": 4939
             },
             {
-              "text": "عندها",
+              "text": "عندها؟",
               "startMs": 5019,
               "endMs": 5459
             }
@@ -7491,32 +6853,22 @@
         "props": {
           "left": {
             "who": "تخلّت عنه؟",
-            "verdict": "",
+            "verdict": "تركته وسافرت",
             "ok": null
           },
           "right": {
-            "who": "عطت كل اللي عندها؟",
-            "verdict": "",
+            "who": "عطت اللي عندها؟",
+            "verdict": "شالته لحالها",
             "ok": null
           },
           "question": "آن"
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:19.060Z",
-          "what": "voice-chapter",
-          "line": "c7-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B67",
+      "id": "B68",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -7610,7 +6962,7 @@
               "endMs": 6058
             },
             {
-              "text": "تعيش",
+              "text": "تعيش.",
               "startMs": 6138,
               "endMs": 6458
             }
@@ -7636,20 +6988,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:19.196Z",
-          "what": "voice-chapter",
-          "line": "c7-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B68",
+      "id": "B69",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -7733,7 +7075,7 @@
               "endMs": 6379
             },
             {
-              "text": "بيكفي",
+              "text": "بيكفي.",
               "startMs": 6459,
               "endMs": 6859
             }
@@ -7744,27 +7086,30 @@
       "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "line": "الحب لحاله ما بيكفي",
-          "highlight": "ما بيكفي"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/love_1.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/love_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "الحب لحاله",
+          "sub": "ما بيكفي",
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
+        },
+        "film": "love"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:19.334Z",
-          "what": "voice-chapter",
-          "line": "c7-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B69",
+      "id": "B70",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -7843,7 +7188,7 @@
               "endMs": 4932
             },
             {
-              "text": "الخرف",
+              "text": "الخرف.",
               "startMs": 4972,
               "endMs": 5412
             }
@@ -7862,20 +7207,10 @@
         "source": "منظمة الصحة العالمية"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:27.914Z",
-          "what": "voice-chapter",
-          "line": "c7-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B70",
+      "id": "B71",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -7959,7 +7294,7 @@
               "endMs": 5921
             },
             {
-              "text": "تعبان",
+              "text": "تعبان.",
               "startMs": 6001,
               "endMs": 6401
             }
@@ -7978,20 +7313,10 @@
         "source": "تقديرات 2023"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:28.052Z",
-          "what": "voice-chapter",
-          "line": "c7-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B71",
+      "id": "B72",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -8070,7 +7395,7 @@
               "endMs": 6356
             },
             {
-              "text": "كيفكم",
+              "text": "كيفكم.",
               "startMs": 6436,
               "endMs": 6836
             }
@@ -8081,27 +7406,18 @@
       "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "RoomCard",
         "props": {
+          "state": 5,
           "line": "«دار مسنين»… كلمة بتخوّف",
           "highlight": "بتخوّف"
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:28.188Z",
-          "what": "voice-chapter",
-          "line": "c7-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B72",
+      "id": "B73",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -8160,7 +7476,7 @@
               "endMs": 3932
             },
             {
-              "text": "عندك",
+              "text": "عندك.",
               "startMs": 4012,
               "endMs": 4492
             }
@@ -8177,20 +7493,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:35.900Z",
-          "what": "voice-chapter",
-          "line": "c7-10",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_4"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B73",
+      "id": "B74",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -8254,7 +7560,7 @@
               "endMs": 4432
             },
             {
-              "text": "كريم",
+              "text": "كريم.",
               "startMs": 4512,
               "endMs": 4832
             }
@@ -8272,20 +7578,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:36.369Z",
-          "what": "voice-chapter",
-          "line": "c7-11",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_4"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B74",
+      "id": "B75",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -8349,7 +7645,7 @@
               "endMs": 3981
             },
             {
-              "text": "صغار",
+              "text": "صغار.",
               "startMs": 4021,
               "endMs": 4381
             }
@@ -8367,20 +7663,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:36.505Z",
-          "what": "voice-chapter",
-          "line": "c7-12",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_4"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B75",
+      "id": "B76",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · الحب ما بيكفي؟",
@@ -8459,7 +7745,7 @@
               "endMs": 4707
             },
             {
-              "text": "شالوك",
+              "text": "شالوك.",
               "startMs": 4747,
               "endMs": 5187
             }
@@ -8470,27 +7756,29 @@
       "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "TitleCard",
+        "component": "FilmReel",
         "props": {
-          "line": "وهم اللي شالوك",
-          "highlight": "شالوك"
-        }
+          "clips": [
+            {
+              "src": "episodes/episode-008-the-father/film/carried_1.mp4",
+              "ms": 3800
+            },
+            {
+              "src": "episodes/episode-008-the-father/film/carried_2.mp4",
+              "ms": 3800
+            }
+          ],
+          "title": "وهم اللي شالوك",
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
+        },
+        "film": "carried"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:41.093Z",
-          "what": "voice-chapter",
-          "line": "c7-13",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c7_5"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B76",
+      "id": "B77",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -8549,7 +7837,7 @@
               "endMs": 4070
             },
             {
-              "text": "كاثرين",
+              "text": "كاثرين.",
               "startMs": 4150,
               "endMs": 4550
             }
@@ -8574,25 +7862,16 @@
           ],
           "title": "كاثرين",
           "sub": "ممرضة",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "catherine"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:48.733Z",
-          "what": "voice-chapter",
-          "line": "c8-1",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B77",
+      "id": "B78",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -8621,7 +7900,7 @@
               "endMs": 1404
             },
             {
-              "text": "المَرَة",
+              "text": "المرَة",
               "startMs": 1484,
               "endMs": 1751
             },
@@ -8671,7 +7950,7 @@
               "endMs": 5324
             },
             {
-              "text": "بيل",
+              "text": "بيل.",
               "startMs": 5404,
               "endMs": 5644
             }
@@ -8697,20 +7976,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:48.862Z",
-          "what": "voice-chapter",
-          "line": "c8-2",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B78",
+      "id": "B79",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -8794,7 +8063,7 @@
               "endMs": 4198
             },
             {
-              "text": "ببعض",
+              "text": "ببعض.",
               "startMs": 4278,
               "endMs": 4678
             }
@@ -8820,20 +8089,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:48.994Z",
-          "what": "voice-chapter",
-          "line": "c8-3",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_1"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B79",
+      "id": "B80",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -8917,7 +8176,7 @@
               "endMs": 5264
             },
             {
-              "text": "مرة",
+              "text": "مرة.",
               "startMs": 5424,
               "endMs": 5584
             }
@@ -8941,25 +8200,16 @@
             }
           ],
           "title": "من باريس",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "postcard"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:56.816Z",
-          "what": "voice-chapter",
-          "line": "c8-4",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B80",
+      "id": "B81",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -9018,7 +8268,7 @@
               "endMs": 4084
             },
             {
-              "text": "بالزبط",
+              "text": "بالزبط؟",
               "startMs": 4164,
               "endMs": 4564
             }
@@ -9042,25 +8292,16 @@
             }
           ],
           "title": "أنا مين؟",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "who_am_i"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:56.942Z",
-          "what": "voice-chapter",
-          "line": "c8-5",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B81",
+      "id": "B82",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -9124,7 +8365,7 @@
               "endMs": 4427
             },
             {
-              "text": "يكفّي",
+              "text": "يكفّي.",
               "startMs": 4547,
               "endMs": 4907
             }
@@ -9148,25 +8389,16 @@
             }
           ],
           "title": "إنت أنتوني",
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "anthony_name"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:42:57.072Z",
-          "what": "voice-chapter",
-          "line": "c8-6",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_2"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B82",
+      "id": "B83",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -9245,7 +8477,7 @@
               "endMs": 4639
             },
             {
-              "text": "تاخده",
+              "text": "تاخده.",
               "startMs": 4679,
               "endMs": 5039
             }
@@ -9268,25 +8500,16 @@
               "ms": 3900
             }
           ],
-          "credit": "The Father · Florian Zeller (2020)"
+          "credit": "The Father · Florian Zeller (2020)",
+          "big": true
         },
         "film": "mother"
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:43:04.756Z",
-          "what": "voice-chapter",
-          "line": "c8-7",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B83",
+      "id": "B84",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -9355,7 +8578,7 @@
               "endMs": 4073
             },
             {
-              "text": "ورقة",
+              "text": "ورقة.",
               "startMs": 4153,
               "endMs": 4393
             }
@@ -9416,7 +8639,7 @@
               "endMs": 3407
             },
             {
-              "text": "إيده",
+              "text": "إيده.",
               "startMs": 3447,
               "endMs": 3727
             }
@@ -9431,29 +8654,10 @@
         "props": {}
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:43:04.878Z",
-          "what": "voice-chapter",
-          "line": "c8-8",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_3"
-        },
-        {
-          "at": "2026-12-29T15:43:05.003Z",
-          "what": "voice-chapter",
-          "line": "c8-9",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_3"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B84",
+      "id": "B85",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -9477,7 +8681,7 @@
               "endMs": 934
             },
             {
-              "text": "فاضية",
+              "text": "فاضية.",
               "startMs": 1014,
               "endMs": 1334
             }
@@ -9496,20 +8700,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:43:12.424Z",
-          "what": "voice-chapter",
-          "line": "c8-10",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_4"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B85",
+      "id": "B86",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -9583,7 +8777,7 @@
               "endMs": 5042
             },
             {
-              "text": "بالحديقة",
+              "text": "بالحديقة.",
               "startMs": 5096,
               "endMs": 5549
             }
@@ -9602,20 +8796,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:43:12.554Z",
-          "what": "voice-chapter",
-          "line": "c8-11",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_4"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B86",
+      "id": "B87",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -9674,7 +8858,7 @@
               "endMs": 4567
             },
             {
-              "text": "بورقه",
+              "text": "بورقه.",
               "startMs": 4687,
               "endMs": 4967
             }
@@ -9693,20 +8877,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:43:12.681Z",
-          "what": "voice-chapter",
-          "line": "c8-12",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_4"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B87",
+      "id": "B88",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -9770,7 +8944,7 @@
               "endMs": 3537
             },
             {
-              "text": "بالتعليقات",
+              "text": "بالتعليقات.",
               "startMs": 3617,
               "endMs": 4257
             }
@@ -9788,20 +8962,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:43:19.519Z",
-          "what": "voice-chapter",
-          "line": "c8-13",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_5"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B88",
+      "id": "B89",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -9850,7 +9014,7 @@
               "endMs": 2705
             },
             {
-              "text": "بالقناة",
+              "text": "بالقناة.",
               "startMs": 2785,
               "endMs": 3225
             }
@@ -9868,20 +9032,10 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:43:19.665Z",
-          "what": "voice-chapter",
-          "line": "c8-14",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_5"
-        }
-      ]
+      "history": []
     },
     {
-      "id": "B89",
+      "id": "B90",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · ورق الشجر",
@@ -9925,7 +9079,7 @@
               "endMs": 1731
             },
             {
-              "text": "اسمك،",
+              "text": "اسمك…",
               "startMs": 1851,
               "endMs": 2371
             },
@@ -9940,7 +9094,7 @@
               "endMs": 3091
             },
             {
-              "text": "اليوم",
+              "text": "اليوم.",
               "startMs": 3171,
               "endMs": 3411
             }
@@ -9956,7 +9110,7 @@
           },
           "words": [
             {
-              "text": "بيس",
+              "text": "Peace.",
               "startMs": 258,
               "endMs": 618
             }
@@ -9975,26 +9129,7 @@
         }
       },
       "transition": "fade",
-      "history": [
-        {
-          "at": "2026-12-29T15:43:19.788Z",
-          "what": "voice-chapter",
-          "line": "c8-15",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_5"
-        },
-        {
-          "at": "2026-12-29T15:43:22.955Z",
-          "what": "voice-chapter",
-          "line": "c8-16",
-          "version": 1,
-          "preset": "V4",
-          "seed": 4242,
-          "take": "c8_6"
-        }
-      ]
+      "history": []
     }
   ],
   "shorts": [],
