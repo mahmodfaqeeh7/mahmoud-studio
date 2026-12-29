@@ -1,4 +1,4 @@
-# Episode 8 — الأب | The Father · suggested: Thu 7 Jan
+# Episode 8 — الأب | The Father · publishes Fri 1 Jan 2027
 
 Video: `out/episode-008_patched.mp4` (9:00, the final one) · Subtitles: `subtitles.ar.srt`
 
