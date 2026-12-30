@@ -3,6 +3,7 @@ import React from 'react';
 import {AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, F} from '../brand';
 import {lerp, outBack} from './morph';
+import {Photo} from './Ep9b';
 import {useCue} from './Kinetic';
 import {cl, DEEP, go, INK, PAGE, PALE, Paper, Pen, Person, r01, Say, Sfx, T} from './page';
 
@@ -84,14 +85,14 @@ export const Ep9Hands: React.FC = () => {
     <Sfx at={b} src="pop_low" v={0.6} /></AbsoluteFill>;
 };
 /** c6-2, c6-3: a government job by day, novels by night */
-export const Ep9Mahfouz: React.FC = () => {
+export const Ep9Mahfouz: React.FC<{photo?: string}> = ({photo}) => {
   const cue = useCue(), f = useCurrentFrame(), job = cue('موظف') - 5, night = cue('ويكتب') - 5, nob = cue('نوبل') - 6, wait = cue('ما', 1) - 4, n = go(f, night, 22), k = Math.max(0, f - night - 10) * 0.55;
   return <AbsoluteFill><Paper margin={false} /><AbsoluteFill style={{background: '#101B3F', opacity: 0.9 * n}} /><Svg>
     <circle cx={lerp(1560, 330, n)} cy={lerp(250, 1300, n)} r={92} fill={C.orange} /><g transform={`translate(${lerp(1700, 1560, n)} ${lerp(-200, 220, n)})`}><path d="M 30,-84 A 88 88 0 1 0 84,40 A 70 70 0 0 1 30,-84 Z" fill="#F6E3AE" /></g>
     <Person x={760} y={830} s={4} fill={n > 0.5 ? '#C6D0EA' : INK} /><rect x={420} y={770} width={1080} height={44} rx={12} fill={DEEP} /><rect x={470} y={814} width={40} height={110} fill={DEEP} /><rect x={1410} y={814} width={40} height={110} fill={DEEP} />
     <g opacity={go(f, job, 8) * (1 - n)}>{[0, 1, 2, 3, 4].map((i) => <rect key={i} x={1110 + (i % 2) * 8} y={738 - i * 34} width={280} height={30} rx={5} fill={i % 2 ? '#A9B8D6' : CARD} stroke={INK} strokeWidth={5} />)}</g>
     <g opacity={n}>{Array.from({length: Math.min(9, Math.floor(k / 9) + 1)}, (_, i) => <g key={i} transform={`translate(${1220 + (r01(i) - 0.5) * 40} ${742 - i * 22}) rotate(${(r01(i + 4) - 0.5) * 5})`}><rect x={-150} y={-15} width={300} height={24} rx={4} fill={CARD} stroke={INK} strokeWidth={4} /></g>)}<path d="M 1010,770 L 1010,650 L 940,590" fill="none" stroke="#F6E3AE" strokeWidth={12} strokeLinecap="round" /><path d="M 940,590 L 780,770 L 1130,770 Z" fill="#F6E3AE" opacity={0.14} /></g></Svg>
-    <div style={{opacity: 1 - n}}><Box x={1250} y={470} w={560} at={job} t="موظف حكومة" s={76} /></div><Box x={960} y={215} w={560} h={150} at={10} t="نجيب محفوظ" s={88} bg={C.orange} o={1 - go(f, nob - 4, 8)} />{f > nob - 3 && <Say text="نوبل للأدب 1988" x={900} y={215} w={1000} size={104} from={nob} color={PAGE} hi="1988" />}{f > wait && <Say text="ما استنى يفضى" x={1260} y={430} w={760} size={88} from={wait} color={PAGE} />}
+    {photo && <Photo src={photo} x={330} y={520} at={8} name="نجيب محفوظ" w={400} r={-3} />}<div style={{opacity: 1 - n}}><Box x={1250} y={470} w={560} at={job} t="موظف حكومة" s={76} /></div><Box x={960} y={215} w={560} h={150} at={10} t="نجيب محفوظ" s={88} bg={C.orange} o={1 - go(f, nob - 4, 8)} />{f > nob - 3 && <Say text="نوبل للأدب 1988" x={900} y={215} w={1000} size={104} from={nob} color={PAGE} hi="1988" />}{f > wait && <Say text="ما استنى يفضى" x={1260} y={430} w={760} size={88} from={wait} color={PAGE} />}
     <Sfx at={job} src="paper_slap" v={0.5} /><Sfx at={night} src="whoosh_soft" /><Sfx at={nob} src="pop_hi" v={0.5} /></AbsoluteFill>;
 };
 /** c6-4, c6-5: the line of his writing stops, then learns to write again */

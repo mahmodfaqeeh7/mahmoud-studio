@@ -1,6 +1,6 @@
 // Episode 9, chapters 2 to 7: the research and the late starters, all drawn on the same notebook page. No film clips here.
 import React from 'react';
-import {AbsoluteFill, interpolate, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, F} from '../brand';
 import {lerp, out, outBack} from './morph';
 import {useCue} from './Kinetic';
@@ -124,6 +124,11 @@ export const Ep9HalfHour: React.FC = () => {
     </AbsoluteFill>
   );
 };
+/** a real photo taped in the notebook, with the name under it */
+export const Photo: React.FC<{src: string; x: number; y: number; at: number; name: string; w?: number; r?: number; out?: number}> = ({src, x, y, at, name, w = 430, r = 2, out: o = 1e6}) => { const f = useCurrentFrame(), e = go(f, at, 12, outBack), q = go(f, o, 10); return e <= 0 || q >= 1 ? null : <div style={{position: 'absolute', left: x, top: y, width: w, transform: `translate(-50%,-50%) translateY(${(1 - Math.min(1, e)) * -80 - q * 60}px) rotate(${r + (1 - e) * 8}deg)`, opacity: Math.min(1, e * 3) * (1 - q), background: CARD, padding: '18px 18px 0', boxSizing: 'border-box', boxShadow: '10px 14px 14px rgba(40,24,6,.34)'}}><Img src={staticFile(src)} style={{width: '100%', height: w * 1.02, objectFit: 'cover', objectPosition: '50% 22%', display: 'block', filter: 'contrast(1.05) saturate(.9)'}} /><div dir="rtl" style={{textAlign: 'center', fontFamily: F.ar, fontWeight: 900, fontSize: w * 0.115, lineHeight: 1.75, color: INK}}>{name}</div><div style={{position: 'absolute', left: '50%', top: -20, width: 150, height: 42, marginLeft: -75, background: 'rgba(233,206,140,.86)', transform: 'rotate(-3deg)'}} /></div>; };
+/** a company logo popping in on a white card */
+export const Logo: React.FC<{src: string; x: number; y: number; at: number; s?: number; r?: number}> = ({src, x, y, at, s = 190, r = -4}) => { const e = go(useCurrentFrame(), at, 11, outBack); return e <= 0 ? null : <div style={{position: 'absolute', left: x, top: y, width: s, height: s, transform: `translate(-50%,-50%) scale(${e}) rotate(${r}deg)`, background: '#fff', borderRadius: s * 0.2, boxShadow: SH, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><Img src={staticFile(src)} style={{width: '74%', height: '74%', objectFit: 'contain'}} /></div>; };
+
 // ---------- c6: the late starters, on one age line ----------
 const AX = (age: number) => 1500 - (age - 10) * 22;   // right to left
 const AgeLine: React.FC<{dots: [number, string, number][]; now: number}> = ({dots, now}) => { const f = useCurrentFrame(); return <g>
@@ -132,8 +137,8 @@ const AgeLine: React.FC<{dots: [number, string, number][]; now: number}> = ({dot
   {dots.map(([a, n, t]) => { const e = go(f, t, 11, outBack); return <g key={n} opacity={e > 0 ? 1 : 0}><circle cx={AX(a)} cy={235} r={22 * e} fill={C.orange} stroke={DEEP} strokeWidth={6} /><T x={AX(a)} y={180} s={66} en o={e}>{a}</T><T x={AX(a)} y={312} s={42} fill={GREY} o={e}>{n}</T></g>; })}</g>; };
 const Dish: React.FC<{x: number; y: number}> = ({x, y}) => <g transform={`translate(${x} ${y})`}><ellipse rx={150} ry={26} fill={CARD} stroke={INK} strokeWidth={8} /><ellipse cy={-4} rx={86} ry={12} fill="none" stroke="#9AA5BD" strokeWidth={5} /></g>;
 const Chip: React.FC<{x: number; y: number; s: number; label?: string}> = ({x, y, s, label}) => <g transform={`translate(${x} ${y}) scale(${s})`}>{Array.from({length: 6}, (_, i) => [0, 90, 180, 270].map((r) => <rect key={`${i}${r}`} x={-125 + i * 46} y={-196} width={20} height={48} rx={5} fill="#D9B45A" transform={`rotate(${r})`} />))}<rect x={-160} y={-160} width={320} height={320} rx={28} fill={INK} /><rect x={-104} y={-104} width={208} height={208} rx={16} fill={C.orange} />{label && <T x={0} y={24} s={70}>{label}</T>}</g>;
-export const Ep9Huang: React.FC = () => {
-  const cue = useCue(), f = useCurrentFrame(), a = cue('خمسطعش') - 4, wash = cue('يجلي') - 4, b = cue('بعد') - 6, a2 = cue('خمسطعش', 1) - 4, fr = cue('صحابه') - 6, plan = cue('لشركه') - 6, nv = cue('إنفيديا') - 5, who = cue('هاد') - 6, chip = cue('جزء') - 6, p = go(f, b, 16), q = go(f, who, 14);
+export const Ep9Huang: React.FC<{photo?: string}> = ({photo}) => {
+  const cue = useCue(), f = useCurrentFrame(), a = cue('خمسطعش') - 4, wash = cue('يجلي') - 4, b = cue('بعد') - 6, a2 = cue('خمسطعش', 1) - 4, fr = cue('صحابه') - 6, plan = cue('لشركه') - 6, nv = cue('إنفيديا') - 5, who = cue('هاد') - 6, chip = cue('جزء') - 6, p = go(f, b, 16), q = go(f, who, 14), cx = photo ? 1010 : 1400;
   return (
     <AbsoluteFill><Paper /><Svg>
       <AgeLine dots={[[15, 'غسيل صحون', a], [30, 'خطة شركة', a2]]} now={f < b ? 15 : 30} />
@@ -144,29 +149,30 @@ export const Ep9Huang: React.FC = () => {
         {[960, 560, 1360].map((x, i) => <Person key={x} x={x} y={740} s={3.1 * (i ? go(f, fr + i * 4, 12, outBack) : 1) + 0.001} fill={i ? '#7A8CB5' : INK} />)}
         <rect x={330} y={690} width={1260} height={44} rx={16} fill={DEEP} /><rect x={900} y={734} width={120} height={150} fill={INK} />
         <g transform={`translate(960 ${640 - 10}) rotate(-3) scale(${go(f, plan, 12, outBack)})`}><rect x={-190} y={-110} width={380} height={210} rx={10} fill={CARD} stroke={INK} strokeWidth={6} /><T x={0} y={-30} s={46} fill={GREY}>خطة شركة</T><T x={0} y={62} s={84 * go(f, nv, 10, outBack) + 0.01} en fill={DEEP}>NVIDIA</T></g></g>}
-      {q > 0 && <g opacity={q}>{Array.from({length: 6}, (_, i) => { const e = go(f, chip + i * 3, 16); return <path key={i} d={`M 1240,575 C 1000,${575} 900,${430 + i * 76} ${lerp(1240, 600, e)},${430 + i * 76}`} fill="none" stroke={i % 2 ? C.orange : INK} strokeWidth={9} strokeDasharray="22 16" strokeDashoffset={f * 2.2} opacity={e} />; })}<Chip x={1400} y={575} s={go(f, who, 14, outBack)} /></g>}
+      {q > 0 && <g opacity={q}>{Array.from({length: 6}, (_, i) => { const e = go(f, chip + i * 3, 16); return <path key={i} d={`M ${cx - 160},575 C ${cx - 330},${575} ${cx - 420},${430 + i * 76} ${lerp(1240, 600, e)},${430 + i * 76}`} fill="none" stroke={i % 2 ? C.orange : INK} strokeWidth={9} strokeDasharray="22 16" strokeDashoffset={f * 2.2} opacity={e} />; })}<Chip x={cx} y={575} s={go(f, who, 14, outBack)} /></g>}
     </Svg>
-      {q > 0 && <><Tag x={1400} y={832} at={who + 6} t="جنسن هوانغ" s={56} /><Tag x={420} y={620} at={chip + 14} t="الذكاء الاصطناعي" s={70} bg={INK} c={PAGE} /></>}
+      {q > 0 && <>{photo ? <Photo src={photo} x={1500} y={620} w={400} at={who + 4} name="جنسن هوانغ" /> : <Tag x={1400} y={832} at={who + 6} t="جنسن هوانغ" s={56} />}<Tag x={420} y={620} at={chip + 14} t="الذكاء الاصطناعي" s={70} bg={INK} c={PAGE} /></>}
+      {p > 0.9 && f < who && <Logo src="logos/nvidia.svg" x={790} y={530} at={nv + 6} s={150} />}
       <Sfx at={a} src="pop" />{[0, 2, 4, 6, 8].map((i) => <Sfx key={i} at={wash + i * 6 + 8} src="click" v={0.45} />)}<Sfx at={b} src="whoosh_soft" /><Sfx at={plan} src="paper_slap" v={0.5} /><Sfx at={nv} src="pop_hi" v={0.5} /><Sfx at={who} src="whoosh_soft" />
     </AbsoluteFill>
   );
 };
-export const Ep9Chang: React.FC = () => {
-  const cue = useCue(), f = useCurrentFrame(), who = cue('بيصنعله') - 5, co = cue('تي') - 5, a = cue('وعمره') + 6, old = cue('بعد') - 8, role = cue('المنصب') - 5, skip = cue('عدوا') - 4, p = go(f, old, 14), j = go(f, skip, 20, lin);
+export const Ep9Chang: React.FC<{photo?: string}> = ({photo}) => {
+  const cue = useCue(), f = useCurrentFrame(), who = cue('بيصنعله') - 5, co = cue('تي') - 5, a = cue('وعمره') + 6, old = cue('بعد') - 8, role = cue('المنصب') - 5, skip = cue('عدوا') - 4, p = go(f, old, 14), j = go(f, skip, 20, lin), wx = photo ? 700 : 960;
   return (
     <AbsoluteFill><Paper /><Svg>
       <AgeLine dots={[[15, 'هوانغ', -30], [30, '', -30], [55, 'موريس تشانغ', a]]} now={f < a ? 30 : 55} />
-      {p < 1 && <g opacity={1 - p}><g transform={`translate(960 620) scale(${go(f, who, 16, outBack)}) rotate(${f * 0.25})`}><circle r={270} fill="#A9B8D6" stroke={INK} strokeWidth={12} />{Array.from({length: 49}, (_, i) => { const x = (i % 7 - 3) * 72, y = (Math.floor(i / 7) - 3) * 72; return Math.hypot(x, y) < 225 && <rect key={i} x={x - 30} y={y - 30} width={60} height={60} rx={7} fill={(i * 7 + Math.floor(f / 6)) % 11 === 0 ? C.orange : INK} />; })}</g></g>}
+      {p < 1 && <g opacity={1 - p}><g transform={`translate(${wx} 620) scale(${go(f, who, 16, outBack)}) rotate(${f * 0.25})`}><circle r={270} fill="#A9B8D6" stroke={INK} strokeWidth={12} />{Array.from({length: 49}, (_, i) => { const x = (i % 7 - 3) * 72, y = (Math.floor(i / 7) - 3) * 72; return Math.hypot(x, y) < 225 && <rect key={i} x={x - 30} y={y - 30} width={60} height={60} rx={7} fill={(i * 7 + Math.floor(f / 6)) % 11 === 0 ? C.orange : INK} />; })}</g></g>}
       {p > 0 && <g opacity={p}>{[0, 1, 2, 3].map((i) => <rect key={i} x={1180 - i * 260} y={860 - (i + 1) * 95} width={260} height={(i + 1) * 95} fill={i === 3 ? C.orange : '#8FA0BF'} stroke={INK} strokeWidth={6} />)}
         <Person x={790} y={575} s={2} fill={INK} /><Person x={lerp(1310, 530, j)} y={lerp(765, 480, j) - Math.sin(j * Math.PI) * 170} s={1.9} fill="#7A8CB5" /></g>}
     </Svg>
-      {p < 1 && <div style={{opacity: 1 - p}}><Tag x={960} y={620} at={co} t="TSMC" s={120} /></div>}
+      {p < 1 && <div style={{opacity: 1 - p}}><Tag x={wx} y={620} at={co} t="TSMC" s={120} />{photo && <Photo src={photo} x={1400} y={620} w={400} at={cue('موريس') - 5} name="موريس تشانغ" />}</div>}
       {p > 0 && <><Tag x={530} y={690} at={role} t="المنصب" s={62} bg={CARD} /><Tag x={1450} y={520} at={skip + 10} t="عدّوا عنه" s={92} /></>}
       <Sfx at={who} src="whoosh_soft" /><Sfx at={co} src="pop" /><Sfx at={a} src="pop" /><Sfx at={skip} src="whoosh_soft" v={0.6} /><Sfx at={skip + 18} src="pop_low" v={0.6} />
     </AbsoluteFill>
   );
 };
-export const Ep9Sanders: React.FC = () => {
+export const Ep9Sanders: React.FC<{photo?: string}> = ({photo}) => {
   const cue = useCue(), f = useCurrentFrame(), a = cue('الخمسه') - 4, sell = cue('يبيع') - 5, chq = cue('ضمان') - 8, amt = cue('ميه') - 4, car = cue('حط') - 8, go2 = cue('يلف') - 6, n = cue('ستميه') - 14, p = go(f, car, 16), road = Math.max(0, f - go2) * 17, k = go(f, n, 34);
   return (
     <AbsoluteFill><Paper /><Svg>
@@ -180,6 +186,7 @@ export const Ep9Sanders: React.FC = () => {
         <g transform={`translate(1010 ${858 + Math.sin(f * 1.1) * 3})`}><path d="M -250,-50 L -235,-125 L -130,-135 L -70,-215 L 110,-215 L 165,-130 L 250,-120 L 262,-50 Z" fill={INK} stroke={INK} strokeWidth={14} strokeLinejoin="round" /><path d="M -108,-138 L -58,-196 L 12,-196 L 12,-138 Z M 30,-138 L 30,-196 L 98,-196 L 136,-138 Z" fill="#A9B8D6" />{[-150, 155].map((x) => <g key={x} transform={`translate(${x} -42) rotate(${-f * 14})`}><circle r={46} fill="#0B1530" stroke={PAGE} strokeWidth={7} /><path d="M -30,0 L 30,0 M 0,-30 L 0,30" stroke={PAGE} strokeWidth={6} /></g>)}<g transform="translate(20 -238)"><rect x={-70} y={-70} width={140} height={78} rx={16} fill="#8C95A8" stroke={INK} strokeWidth={7} /><rect x={-82} y={-86} width={164} height={22} rx={10} fill={INK} /><rect x={-12} y={-112} width={24} height={26} rx={8} fill={DEEP} /><path d={`M 0,-122 q ${14 * Math.sin(f / 5)},-26 0,-52`} fill="none" stroke="#8C95A8" strokeWidth={8} strokeLinecap="round" opacity={0.6} /></g></g>
         <g opacity={go(f, n, 6)}><T x={640} y={520} s={190} en fill={DEEP}>{`${fmt(600 * k)}${k > 0.98 ? '+' : ''}`}</T></g><T x={270} y={510} s={92} o={go(f, n + 8, 8)}>فرع</T></g>}
     </Svg>
+      {photo && p < 1 && <Photo src={photo} x={530} y={620} w={400} at={6} out={chq - 6} name="الكولونيل ساندرز" r={-3} />}{p > 0.9 && <Logo src="logos/kfc.svg" x={1560} y={470} at={n + 16} s={230} r={5} />}
       <Sfx at={a} src="pop" /><Sfx at={sell} src="paper_slap" v={0.7} /><Sfx at={amt} src="pop_low" v={0.6} /><Sfx at={car} src="whoosh_soft" /><Sfx at={n} src="tape" v={0.35} /><Sfx at={n + 32} src="pop_hi" v={0.6} />
     </AbsoluteFill>
   );

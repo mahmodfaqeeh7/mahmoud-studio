@@ -109,7 +109,12 @@
     "The Secret Life of Walter Mitty": "ذا سيكرِت لايف أوف والتر ميتي",
     "Groundhog Day": "غراوندهوغ داي",
     "Up.": "أَبْ.",
-    "«أف»": "«أوفف»"
+    "«أف»": "«أوفف»",
+    "بطل بكل": "بَطَلْ بكل",
+    "بطل. وبعدها": "بَطَلْ. وبعدها",
+    "بطل كمان": "بَطَلْ كمان",
+    "وكرسيها": "وكُرْسِيها",
+    "كرسيه": "كُرْسِيه"
   },
   "cleanupChain": "highpass=f=80,afftdn=nr=14:nf=-42:tn=1,deesser=i=0.5:m=0.5:f=0.5,equalizer=f=7500:t=h:w=6000:g=-5,highshelf=f=11000:g=-6,acompressor=threshold=-20dB:ratio=2.5:attack=8:release=120,loudnorm=I=-16:TP=-1.5:LRA=9",
   "chapterTones": {},

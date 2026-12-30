@@ -48,7 +48,7 @@ export const Ep9Hook: React.FC = () => {
               <T x={X(3) + 330} y={Y(66)} s={78} fill={C.orange} o={go(f, gone + 12, 10)}>63% اختفوا</T><T x={HX + 1010} y={600} s={250} en fill={C.orange} o={go(f, cue('خمس') - 6, 6) * (1 - go(f, gone - 10, 8))}>{fmt(5240 * go(f, cue('خمس') - 6, 26))}</T>
             </g>}
             {f > p2 - 2 && f < p3 + 26 && <g>
-              <T x={2 * HX + 960} y={180} s={86}>سترافا</T>
+              <T x={2 * HX + 990} y={180} s={86}>سترافا</T><image href={staticFile('logos/strava.svg')} x={2 * HX + 700} y={98} width={104} height={104} />
               <T x={2 * HX + 960} y={300} s={110} en fill={C.orange} o={go(f, mil - 4, 8)}>{fmt(31500000 * go(f, mil, 44))}</T><T x={2 * HX + 960} y={362} s={44} fill="#6B6F7E" o={go(f, mil + 10, 10)}>نشاط رياضي بشهر واحد</T>
               <path d={jag} fill="none" stroke={drop > 0.05 ? C.orange : INK} strokeWidth={12} strokeLinejoin="round" strokeLinecap="round" />
               <circle cx={bx + last[0] + 60 * drop} cy={lerp(last[1], 770, drop)} r={18} fill={C.orange} opacity={run > 0 ? 1 : 0} />
