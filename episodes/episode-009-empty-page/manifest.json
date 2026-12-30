@@ -4369,26 +4369,7 @@
             }
           ],
           "spoken": "باحثة نفسية اسمها غابرييل أوتنغن، سألت طلاب قرّبوا يتخرّجوا: قديش بتتخيّلوا حالكم بشغل أحلامكم؟"
-        }
-      ],
-      "estSeconds": 6.1,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "باحثة نفسية اسمها غابرييل أوتنغن، سألت طلاب قرّبوا يتخرّجوا:"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B35",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
-      "lines": [
         {
           "id": "c2-12",
           "text": "ورجعت سألتهم بعد سنتين. اللي تخيّلوا أكتر، قدّموا على شغل أقل. ووصلتهم عروض أقل، ورواتبهم كانت أقل.",
@@ -4486,20 +4467,17 @@
           "spoken": "ورجعت سألتهم بعد سنتين. اللي تخيّلوا أكتر، قدّموا على شغل أقل. ووصلتهم عروض أقل، ورواتبهم كانت أقل."
         }
       ],
-      "estSeconds": 7.4,
+      "estSeconds": 13.5,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "ورجعت سألتهم بعد سنتين"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Fantasy",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B36",
+      "id": "B35",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -4574,7 +4552,7 @@
       "history": []
     },
     {
-      "id": "B37",
+      "id": "B36",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -4659,26 +4637,7 @@
             }
           ],
           "spoken": "بس بتجارب تانية بعدها، لما خلّوا الناس يتخيّلوا إنه كل إشي زبط، طاقتهم نزلت."
-        }
-      ],
-      "estSeconds": 6.1,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "بس بتجارب تانية بعدها، لما خلّوا الناس يتخيّلوا إنه كل إشي ز"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B38",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
-      "lines": [
         {
           "id": "c2-15",
           "text": "كأنه الدماغ ارتاح، وحكى: خلص، وصلنا.",
@@ -4721,20 +4680,17 @@
           "spoken": "كأنه الدماغ ارتاح، وحكى: خلص، وصلنا."
         }
       ],
-      "estSeconds": 2.6,
+      "estSeconds": 8.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "كأنه الدماغ ارتاح، وحكى: خلص، وصلنا"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Battery",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B39",
+      "id": "B37",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -4839,17 +4795,14 @@
       "estSeconds": 7.4,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "يعني لما تحكي لكل الناس عن مشروعك، وتختار اسمه ولونه، بتحس إ"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Project",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B40",
+      "id": "B38",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -4969,17 +4922,14 @@
       "estSeconds": 8.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وأوتنغن نفسها ما حكت لا تحلموا"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Obstacle",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B41",
+      "id": "B39",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -5069,7 +5019,7 @@
       "history": []
     },
     {
-      "id": "B42",
+      "id": "B40",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -5154,7 +5104,7 @@
       "history": []
     },
     {
-      "id": "B43",
+      "id": "B41",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -5229,7 +5179,7 @@
       "history": []
     },
     {
-      "id": "B44",
+      "id": "B42",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -5339,7 +5289,7 @@
       "history": []
     },
     {
-      "id": "B45",
+      "id": "B43",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -5455,7 +5405,7 @@
       "history": []
     },
     {
-      "id": "B46",
+      "id": "B44",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -5555,7 +5505,7 @@
       "history": []
     },
     {
-      "id": "B47",
+      "id": "B45",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -5640,7 +5590,7 @@
       "history": []
     },
     {
-      "id": "B48",
+      "id": "B46",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -5710,7 +5660,7 @@
       "history": []
     },
     {
-      "id": "B49",
+      "id": "B47",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -5780,26 +5730,7 @@
             }
           ],
           "spoken": "باحثين بأمريكا صوّروا أدمغة ناس، وهم بيفكّروا بحالهم بعد عشر سنين."
-        }
-      ],
-      "estSeconds": 4.8,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "باحثين بأمريكا صوّروا أدمغة ناس، وهم بيفكّروا بحالهم بعد عشر"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B50",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
-      "lines": [
         {
           "id": "c3-4",
           "text": "وطلع إنه الدماغ بيتعامل مع هداك الشخص تقريبًا زي ما بيتعامل مع إنسان غريب.",
@@ -5880,26 +5811,7 @@
             }
           ],
           "spoken": "وطلع إنه الدماغ بيتعامل مع هداك الشخص تقريبًا زي ما بيتعامل مع إنسان غريب."
-        }
-      ],
-      "estSeconds": 6.1,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وطلع إنه الدماغ بيتعامل مع هداك الشخص تقريبًا زي ما بيتعامل "
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B51",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
-      "lines": [
         {
           "id": "c3-5",
           "text": "فلما تحكي ببلّش بكرا، إنت ما أجّلت شغلك. إنت رميته على زلمة ما بتعرفه.",
@@ -5982,20 +5894,17 @@
           "spoken": "فلما تحكي ببلّش بكرا، إنت ما أجّلت شغلك. إنت رميته على زلمة ما بتعرفه."
         }
       ],
-      "estSeconds": 6.1,
+      "estSeconds": 17.0,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "فلما تحكي ببلّش بكرا، إنت ما أجّلت شغلك"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Stranger",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B52",
+      "id": "B48",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -6065,17 +5974,14 @@
       "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وبتفكّره بطل كمان"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Tomorrow",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B53",
+      "id": "B49",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -6205,7 +6111,7 @@
       "history": []
     },
     {
-      "id": "B54",
+      "id": "B50",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -6295,7 +6201,7 @@
       "history": []
     },
     {
-      "id": "B55",
+      "id": "B51",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -6411,7 +6317,7 @@
       "history": []
     },
     {
-      "id": "B56",
+      "id": "B52",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -6556,7 +6462,7 @@
       "history": []
     },
     {
-      "id": "B57",
+      "id": "B53",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -6636,7 +6542,7 @@
       "history": []
     },
     {
-      "id": "B58",
+      "id": "B54",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -6731,7 +6637,7 @@
       "history": []
     },
     {
-      "id": "B59",
+      "id": "B55",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -6811,7 +6717,7 @@
       "history": []
     },
     {
-      "id": "B60",
+      "id": "B56",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -6871,7 +6777,7 @@
       "history": []
     },
     {
-      "id": "B61",
+      "id": "B57",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -6956,7 +6862,7 @@
       "history": []
     },
     {
-      "id": "B62",
+      "id": "B58",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7056,7 +6962,7 @@
       "history": []
     },
     {
-      "id": "B63",
+      "id": "B59",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7141,7 +7047,7 @@
       "history": []
     },
     {
-      "id": "B64",
+      "id": "B60",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7261,7 +7167,7 @@
       "history": []
     },
     {
-      "id": "B65",
+      "id": "B61",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7361,7 +7267,7 @@
       "history": []
     },
     {
-      "id": "B66",
+      "id": "B62",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7476,7 +7382,7 @@
       "history": []
     },
     {
-      "id": "B67",
+      "id": "B63",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7551,7 +7457,7 @@
       "history": []
     },
     {
-      "id": "B68",
+      "id": "B64",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7631,7 +7537,7 @@
       "history": []
     },
     {
-      "id": "B69",
+      "id": "B65",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7721,7 +7627,7 @@
       "history": []
     },
     {
-      "id": "B70",
+      "id": "B66",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7781,7 +7687,7 @@
       "history": []
     },
     {
-      "id": "B71",
+      "id": "B67",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7851,7 +7757,7 @@
       "history": []
     },
     {
-      "id": "B72",
+      "id": "B68",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7921,7 +7827,7 @@
       "history": []
     },
     {
-      "id": "B73",
+      "id": "B69",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -8016,7 +7922,7 @@
       "history": []
     },
     {
-      "id": "B74",
+      "id": "B70",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -8086,7 +7992,7 @@
       "history": []
     },
     {
-      "id": "B75",
+      "id": "B71",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8176,17 +8082,14 @@
       "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "تخيّل إنه السنة الجديدة ما بتيجي"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9NoDate",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B76",
+      "id": "B72",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8281,7 +8184,7 @@
       "history": []
     },
     {
-      "id": "B77",
+      "id": "B73",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8386,7 +8289,7 @@
       "history": []
     },
     {
-      "id": "B78",
+      "id": "B74",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8481,7 +8384,7 @@
       "history": []
     },
     {
-      "id": "B79",
+      "id": "B75",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8541,17 +8444,14 @@
       "estSeconds": 3.5,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "واليوم اللي بعده؟ اتنين شباط"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Feb",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B80",
+      "id": "B76",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8646,7 +8546,7 @@
       "history": []
     },
     {
-      "id": "B81",
+      "id": "B77",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8746,7 +8646,7 @@
       "history": []
     },
     {
-      "id": "B82",
+      "id": "B78",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8896,7 +8796,7 @@
       "history": []
     },
     {
-      "id": "B83",
+      "id": "B79",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8966,7 +8866,7 @@
       "history": []
     },
     {
-      "id": "B84",
+      "id": "B80",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9076,7 +8976,7 @@
       "history": []
     },
     {
-      "id": "B85",
+      "id": "B81",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9191,7 +9091,7 @@
       "history": []
     },
     {
-      "id": "B86",
+      "id": "B82",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9281,7 +9181,7 @@
       "history": []
     },
     {
-      "id": "B87",
+      "id": "B83",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9341,7 +9241,7 @@
       "history": []
     },
     {
-      "id": "B88",
+      "id": "B84",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9441,7 +9341,7 @@
       "history": []
     },
     {
-      "id": "B89",
+      "id": "B85",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9521,7 +9421,7 @@
       "history": []
     },
     {
-      "id": "B90",
+      "id": "B86",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9641,7 +9541,7 @@
       "history": []
     },
     {
-      "id": "B91",
+      "id": "B87",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9736,7 +9636,7 @@
       "history": []
     },
     {
-      "id": "B92",
+      "id": "B88",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9831,7 +9731,7 @@
       "history": []
     },
     {
-      "id": "B93",
+      "id": "B89",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9946,7 +9846,7 @@
       "history": []
     },
     {
-      "id": "B94",
+      "id": "B90",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10071,7 +9971,7 @@
       "history": []
     },
     {
-      "id": "B95",
+      "id": "B91",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10156,7 +10056,7 @@
       "history": []
     },
     {
-      "id": "B96",
+      "id": "B92",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10226,7 +10126,7 @@
       "history": []
     },
     {
-      "id": "B97",
+      "id": "B93",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10361,7 +10261,7 @@
       "history": []
     },
     {
-      "id": "B98",
+      "id": "B94",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10441,7 +10341,7 @@
       "history": []
     },
     {
-      "id": "B99",
+      "id": "B95",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10526,7 +10426,7 @@
       "history": []
     },
     {
-      "id": "B100",
+      "id": "B96",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10616,7 +10516,7 @@
       "history": []
     },
     {
-      "id": "B101",
+      "id": "B97",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10686,7 +10586,7 @@
       "history": []
     },
     {
-      "id": "B102",
+      "id": "B98",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10806,7 +10706,7 @@
       "history": []
     },
     {
-      "id": "B103",
+      "id": "B99",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10931,7 +10831,7 @@
       "history": []
     },
     {
-      "id": "B104",
+      "id": "B100",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10991,26 +10891,7 @@
             }
           ],
           "spoken": "ولما قدر يكتب، كان مسموحله نص ساعة باليوم بس."
-        }
-      ],
-      "estSeconds": 3.9,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "ولما قدر يكتب، كان مسموحله نص ساعة باليوم بس"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B105",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٦ · راحت عليّ؟",
-      "lines": [
         {
           "id": "c6-7",
           "text": "وبهالنص ساعة، كتب أكتر من سبعين قصة قصيرة.",
@@ -11063,20 +10944,17 @@
           "spoken": "وبهالنص ساعة، كتب أكتر من سبعين قصة قصيرة."
         }
       ],
-      "estSeconds": 3.5,
+      "estSeconds": 7.4,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وبهالنص ساعة، كتب أكتر من سبعين قصة قصيرة"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9HalfHour",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B106",
+      "id": "B101",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11156,7 +11034,7 @@
       "history": []
     },
     {
-      "id": "B107",
+      "id": "B102",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11256,7 +11134,7 @@
       "history": []
     },
     {
-      "id": "B108",
+      "id": "B103",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11351,26 +11229,7 @@
             }
           ],
           "spoken": "طيب. في ولد عمره خمسطعش سنة، كان يجلي صحون بمطعم اسمه دينيز. وبعدها صار يلمّ الطاولات."
-        }
-      ],
-      "estSeconds": 7.0,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "طيب"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B109",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٦ · راحت عليّ؟",
-      "lines": [
         {
           "id": "c6-11",
           "text": "بعد خمسطعش سنة، قعد بفرع تاني من نفس المطعم، مع اتنين صحابه، وخطّطوا لشركة. الشركة اسمها إنفيديا.",
@@ -11466,26 +11325,7 @@
             }
           ],
           "spoken": "بعد خمسطعش سنة، قعد بفرع تاني من نفس المطعم، مع اتنين صحابه، وخطّطوا لشركة. الشركة اسمها إنفيديا."
-        }
-      ],
-      "estSeconds": 7.4,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "بعد خمسطعش سنة، قعد بفرع تاني من نفس المطعم، مع اتنين صحابه،"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B110",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٦ · راحت عليّ؟",
-      "lines": [
         {
           "id": "c6-12",
           "text": "هاد جنسن هوانغ. واليوم، جزء كبير من الذكاء الاصطناعي بالعالم ماشي على رقاقاته.",
@@ -11563,20 +11403,17 @@
           "spoken": "هاد جنسن هوانغ. واليوم، جزء كبير من الذكاء الاصطناعي بالعالم ماشي على رقاقاته."
         }
       ],
-      "estSeconds": 5.7,
+      "estSeconds": 20.0,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "هاد جنسن هوانغ"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Huang",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B111",
+      "id": "B104",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11681,26 +11518,7 @@
             }
           ],
           "spoken": "طيب، ومين بيصنعله هالرقاقات؟ شركة تايوانية اسمها تي إس إم سي. ومؤسسها موريس تشانغ، بلّشها وعمره خمسة وخمسين."
-        }
-      ],
-      "estSeconds": 7.8,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "طيب، ومين بيصنعله هالرقاقات؟ شركة تايوانية اسمها تي إس إم سي"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B112",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٦ · راحت عليّ؟",
-      "lines": [
         {
           "id": "c6-14",
           "text": "بعد ما قضّى عمره بشركة تانية، ولما إجا دور المنصب الكبير، عدّوا عنه.",
@@ -11778,20 +11596,17 @@
           "spoken": "بعد ما قضّى عمره بشركة تانية، ولما إجا دور المنصب الكبير، عدّوا عنه."
         }
       ],
-      "estSeconds": 5.7,
+      "estSeconds": 13.5,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "بعد ما قضّى عمره بشركة تانية، ولما إجا دور المنصب الكبير، عد"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Chang",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B113",
+      "id": "B105",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11911,26 +11726,7 @@
             }
           ],
           "spoken": "والختيار اللي على علب كنتاكي؟ بعمر الخمسة وستين انجبر يبيع مطعمه بخسارة، وضل عايش على راتب ضمان: مية وخمس دولارات بالشهر."
-        }
-      ],
-      "estSeconds": 9.1,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "والختيار اللي على علب كنتاكي؟ بعمر الخمسة وستين انجبر يبيع م"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B114",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٦ · راحت عليّ؟",
-      "lines": [
         {
           "id": "c6-16",
           "text": "حط طنجرة ضغط بسيارته، وصار يلف على المطاعم يبيعهم خلطته. وبعد أقل من عشر سنين، صاروا أكتر من ستمية فرع.",
@@ -12043,20 +11839,17 @@
           "spoken": "حط طنجرة ضغط بسيارته، وصار يلف على المطاعم يبيعهم خلطته. وبعد أقل من عشر سنين، صاروا أكتر من ستمية فرع."
         }
       ],
-      "estSeconds": 8.7,
+      "estSeconds": 17.8,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "حط طنجرة ضغط بسيارته، وصار يلف على المطاعم يبيعهم خلطته"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Sanders",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B115",
+      "id": "B106",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12136,17 +11929,14 @@
       "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وباحثين حسبوا أعمار مؤسسي أسرع الشركات نموًا بأمريكا"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Average",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B116",
+      "id": "B107",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12246,7 +12036,7 @@
       "history": []
     },
     {
-      "id": "B117",
+      "id": "B108",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12386,7 +12176,7 @@
       "history": []
     },
     {
-      "id": "B118",
+      "id": "B109",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12511,7 +12301,7 @@
       "history": []
     },
     {
-      "id": "B119",
+      "id": "B110",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12586,7 +12376,7 @@
       "history": []
     },
     {
-      "id": "B120",
+      "id": "B111",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12686,17 +12476,14 @@
       "estSeconds": 7.0,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "والنبي عليه الصلاة والسلام علّمنا إنه أحب الأعمال لربنا اللي"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Hadith",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B121",
+      "id": "B112",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12746,17 +12533,14 @@
       "estSeconds": 2.6,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "قليل ودايم"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Few",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B122",
+      "id": "B113",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -12851,7 +12635,7 @@
       "history": []
     },
     {
-      "id": "B123",
+      "id": "B114",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -12961,26 +12745,7 @@
             }
           ],
           "spoken": "بتجربة على ميتين وتمانية وأربعين طالب، مجموعة سمعت كلام تحفيزي عن الرياضة. تحمّسوا كتير، وما تحرّكوا أكتر من غيرهم."
-        }
-      ],
-      "estSeconds": 8.3,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "بتجربة على ميتين وتمانية وأربعين طالب، مجموعة سمعت كلام تحفي"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B124",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
-      "lines": [
         {
           "id": "c7-3",
           "text": "ومجموعة تانية كتبت جملة وحدة زيادة: أي يوم، وأي ساعة، ووين بالزبط.",
@@ -13051,26 +12816,7 @@
             }
           ],
           "spoken": "ومجموعة تانية كتبت جملة وحدة زيادة: أي يوم، وأي ساعة، ووين بالزبط."
-        }
-      ],
-      "estSeconds": 5.2,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "ومجموعة تانية كتبت جملة وحدة زيادة: أي يوم، وأي ساعة، ووين ب"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B125",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
-      "lines": [
         {
           "id": "c7-4",
           "text": "واحد وتسعين بالمية منهم حكوا إنهم تمرّنوا. ومن جماعة التحفيز لحاله، خمسة وتلاتين.",
@@ -13146,26 +12892,7 @@
             }
           ],
           "spoken": "واحد وتسعين بالمية منهم حكوا إنهم تمرّنوا. ومن جماعة التحفيز لحاله، خمسة وتلاتين."
-        }
-      ],
-      "estSeconds": 5.7,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "واحد وتسعين بالمية منهم حكوا إنهم تمرّنوا"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B126",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
-      "lines": [
         {
           "id": "c7-5",
           "text": "هاي تجربة وحدة، وعلى كلامهم هم. بس عشرات التجارب بعدها مشيت بنفس الاتجاه.",
@@ -13243,20 +12970,17 @@
           "spoken": "هاي تجربة وحدة، وعلى كلامهم هم. بس عشرات التجارب بعدها مشيت بنفس الاتجاه."
         }
       ],
-      "estSeconds": 5.7,
+      "estSeconds": 24.8,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "هاي تجربة وحدة، وعلى كلامهم هم"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Plan",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B127",
+      "id": "B115",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13331,7 +13055,7 @@
       "history": []
     },
     {
-      "id": "B128",
+      "id": "B116",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13451,26 +13175,7 @@
             }
           ],
           "spoken": "باحثين بلندن تابعوا ستة وتسعين شخص، كل واحد بيحاول يثبّت عادة جديدة. بالمتوسط، احتاجوا ستة وستين يوم لحد ما صارت لحالها."
-        }
-      ],
-      "estSeconds": 9.1,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "باحثين بلندن تابعوا ستة وتسعين شخص، كل واحد بيحاول يثبّت عاد"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B129",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
-      "lines": [
         {
           "id": "c7-8",
           "text": "مش واحد وعشرين يوم، زي ما بيحكوا عالإنترنت. وفي ناس احتاجت أكتر بكتير.",
@@ -13546,26 +13251,7 @@
             }
           ],
           "spoken": "مش واحد وعشرين يوم، زي ما بيحكوا عالإنترنت. وفي ناس احتاجت أكتر بكتير."
-        }
-      ],
-      "estSeconds": 5.7,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "مش واحد وعشرين يوم، زي ما بيحكوا عالإنترنت"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B130",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
-      "lines": [
         {
           "id": "c7-9",
           "text": "بس الأهم من الرقم: اللي ضاع عليه يوم واحد، ما خرب عليه إشي. كمّل، والعادة ركبت عادي.",
@@ -13663,20 +13349,17 @@
           "spoken": "بس الأهم من الرقم: اللي ضاع عليه يوم واحد، ما خرب عليه إشي. كمّل، والعادة ركبت عادي."
         }
       ],
-      "estSeconds": 7.4,
+      "estSeconds": 22.2,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "بس الأهم من الرقم: اللي ضاع عليه يوم واحد، ما خرب عليه إشي"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Days",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B131",
+      "id": "B117",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13771,7 +13454,7 @@
       "history": []
     },
     {
-      "id": "B132",
+      "id": "B118",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13846,7 +13529,7 @@
       "history": []
     },
     {
-      "id": "B133",
+      "id": "B119",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13983,7 +13666,7 @@
       "history": []
     },
     {
-      "id": "B134",
+      "id": "B120",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -14058,26 +13741,7 @@
             }
           ],
           "spoken": "وما كتب بدي أدرس السنة. كتب: بعد العشا، على هالطاولة، صفحة وحدة."
-        }
-      ],
-      "estSeconds": 5.2,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وما كتب بدي أدرس السنة"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B135",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
-      "lines": [
         {
           "id": "c7-14",
           "text": "صفحة وحدة إشي بيضحّك، صح؟ عشان هيك ما في إشي بخوّف فيها.",
@@ -14150,20 +13814,17 @@
           "spoken": "صفحة وحدة إشي بيضحّك، صح؟ عشان هيك ما في إشي بخوّف فيها."
         }
       ],
-      "estSeconds": 5.2,
+      "estSeconds": 10.4,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "صفحة وحدة إشي بيضحّك، صح؟ عشان هيك ما في إشي بخوّف فيها"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Sentence",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B136",
+      "id": "B121",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -14248,7 +13909,7 @@
       "history": []
     },
     {
-      "id": "B137",
+      "id": "B122",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -14308,7 +13969,7 @@
       "history": []
     },
     {
-      "id": "B138",
+      "id": "B123",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14363,7 +14024,7 @@
       "history": []
     },
     {
-      "id": "B139",
+      "id": "B124",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14483,7 +14144,7 @@
       "history": []
     },
     {
-      "id": "B140",
+      "id": "B125",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14578,7 +14239,7 @@
       "history": []
     },
     {
-      "id": "B141",
+      "id": "B126",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14708,7 +14369,7 @@
       "history": []
     },
     {
-      "id": "B142",
+      "id": "B127",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14783,7 +14444,7 @@
       "history": []
     },
     {
-      "id": "B143",
+      "id": "B128",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14913,7 +14574,7 @@
       "history": []
     },
     {
-      "id": "B144",
+      "id": "B129",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14993,7 +14654,7 @@
       "history": []
     },
     {
-      "id": "B145",
+      "id": "B130",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15098,7 +14759,7 @@
       "history": []
     },
     {
-      "id": "B146",
+      "id": "B131",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15198,7 +14859,7 @@
       "history": []
     },
     {
-      "id": "B147",
+      "id": "B132",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15278,7 +14939,7 @@
       "history": []
     },
     {
-      "id": "B148",
+      "id": "B133",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15363,7 +15024,7 @@
       "history": []
     },
     {
-      "id": "B149",
+      "id": "B134",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15453,7 +15114,7 @@
       "history": []
     },
     {
-      "id": "B150",
+      "id": "B135",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15528,7 +15189,7 @@
       "history": []
     },
     {
-      "id": "B151",
+      "id": "B136",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15720,7 +15381,7 @@
       "history": []
     },
     {
-      "id": "B152",
+      "id": "B137",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
