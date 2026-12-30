@@ -1,0 +1,432 @@
+{
+ "sources": {
+  "dir": "inbox/ep9"
+ },
+ "out": "public/episodes/episode-009-empty-page/film",
+ "clips": {
+  "w_office": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 70.75,
+   "out": 72.0,
+   "crop": "1920:798:0:142"
+  },
+  "w_covers": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 138.42,
+   "out": 141.75,
+   "crop": "1920:798:0:142"
+  },
+  "w_desk": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 78.35,
+   "out": 80.0,
+   "crop": "1920:798:0:142"
+  },
+  "w_neg": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 82.65,
+   "out": 84.7,
+   "crop": "1920:798:0:142"
+  },
+  "w_sean": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 132.18,
+   "out": 133.88,
+   "crop": "1920:798:0:142"
+  },
+  "w_look": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 74.38,
+   "out": 75.5,
+   "crop": "1920:798:0:142"
+  },
+  "w_peek": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 86.05,
+   "out": 87.1,
+   "crop": "1920:798:0:142"
+  },
+  "w_site": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 1.32,
+   "out": 3.4,
+   "crop": "1920:798:0:142"
+  },
+  "w_type": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 8.43,
+   "out": 9.83,
+   "crop": "1920:798:0:142"
+  },
+  "w_wait": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 38.65,
+   "out": 42.6,
+   "crop": "1920:798:0:142"
+  },
+  "w_jump": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 43.95,
+   "out": 46.6,
+   "crop": "1920:798:0:142"
+  },
+  "w_boom": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 51.98,
+   "out": 53.25,
+   "crop": "1920:798:0:142"
+  },
+  "w_dog": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 53.36,
+   "out": 55.05,
+   "crop": "1920:798:0:142"
+  },
+  "w_dazed": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 55.98,
+   "out": 57.13,
+   "crop": "1920:798:0:142"
+  },
+  "w_train": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 57.24,
+   "out": 58.46,
+   "crop": "1920:798:0:142"
+  },
+  "w_alone": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 58.58,
+   "out": 59.68,
+   "crop": "1920:798:0:142"
+  },
+  "w_platform": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 59.8,
+   "out": 63.6,
+   "crop": "1920:798:0:142"
+  },
+  "w_think": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 133.98,
+   "out": 135.5,
+   "crop": "1920:798:0:142"
+  },
+  "w_heli": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 147.8,
+   "out": 149.0,
+   "crop": "1920:798:0:142"
+  },
+  "w_see": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 155.0,
+   "out": 155.82,
+   "crop": "1920:798:0:142"
+  },
+  "w_cheryl": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 168.85,
+   "out": 169.95,
+   "crop": "1920:798:0:142"
+  },
+  "w_run": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 141.88,
+   "out": 143.42,
+   "crop": "1920:798:0:142"
+  },
+  "w_run2": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 143.54,
+   "out": 144.68,
+   "crop": "1920:798:0:142"
+  },
+  "w_in": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 145.62,
+   "out": 147.68,
+   "crop": "1920:798:0:142"
+  },
+  "w_fall": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 166.85,
+   "out": 167.73,
+   "crop": "1920:798:0:142"
+  },
+  "w_sk1": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 162.8,
+   "out": 163.7,
+   "crop": "1920:798:0:142"
+  },
+  "w_sk2": {
+   "src": "mitty_trailer_2.mp4",
+   "in": 163.8,
+   "out": 164.78,
+   "crop": "1920:798:0:142"
+  },
+  "u_carl": {
+   "src": "up_married_hd.mp4",
+   "in": 1.28,
+   "out": 5.18,
+   "crop": "1152:648:0:36"
+  },
+  "u_house": {
+   "src": "up_married_hd.mp4",
+   "in": 12.5,
+   "out": 16.38,
+   "crop": "1152:648:0:36"
+  },
+  "u_book": {
+   "src": "up_married_hd.mp4",
+   "in": 104.62,
+   "out": 106.33,
+   "crop": "1152:648:0:36"
+  },
+  "u_pair": {
+   "src": "up_married_hd.mp4",
+   "in": 106.42,
+   "out": 108.43,
+   "crop": "1152:648:0:36"
+  },
+  "u_mural": {
+   "src": "up_married_hd.mp4",
+   "in": 108.53,
+   "out": 112.5,
+   "crop": "1152:648:0:36"
+  },
+  "u_mail": {
+   "src": "up_married_hd.mp4",
+   "in": 23.3,
+   "out": 27.2,
+   "crop": "1152:648:0:36"
+  },
+  "u_jar": {
+   "src": "up_married_hd.mp4",
+   "in": 114.75,
+   "out": 116.7,
+   "crop": "1152:648:0:36"
+  },
+  "u_coins": {
+   "src": "up_married_hd.mp4",
+   "in": 119.77,
+   "out": 122.42,
+   "crop": "1152:648:0:36"
+  },
+  "u_coins2": {
+   "src": "up_married_hd.mp4",
+   "in": 122.5,
+   "out": 124.1,
+   "crop": "1152:648:0:36"
+  },
+  "u_tyre": {
+   "src": "up_married_hd.mp4",
+   "in": 125.35,
+   "out": 127.2,
+   "crop": "1152:648:0:36"
+  },
+  "u_sad": {
+   "src": "up_married_hd.mp4",
+   "in": 127.32,
+   "out": 129.38,
+   "crop": "1152:648:0:36"
+  },
+  "u_leg": {
+   "src": "up_married_hd.mp4",
+   "in": 131.22,
+   "out": 132.63,
+   "crop": "1152:648:0:36"
+  },
+  "u_tree": {
+   "src": "up_married_hd.mp4",
+   "in": 134.45,
+   "out": 137.15,
+   "crop": "1152:648:0:36"
+  },
+  "u_smash": {
+   "src": "up_married_hd.mp4",
+   "in": 137.22,
+   "out": 137.95,
+   "crop": "1152:648:0:36"
+  },
+  "u_ok": {
+   "src": "up_married_hd.mp4",
+   "in": 138.05,
+   "out": 141.1,
+   "crop": "1152:648:0:36"
+  },
+  "u_old": {
+   "src": "up_married_hd.mp4",
+   "in": 188.4,
+   "out": 192.35,
+   "crop": "1152:648:0:36"
+  },
+  "u_travel": {
+   "src": "up_married_hd.mp4",
+   "in": 193.55,
+   "out": 196.36,
+   "crop": "1152:648:0:36"
+  },
+  "u_basket": {
+   "src": "up_married_hd.mp4",
+   "in": 196.46,
+   "out": 198.55,
+   "crop": "1152:648:0:36"
+  },
+  "u_hill": {
+   "src": "up_married_hd.mp4",
+   "in": 199.0,
+   "out": 202.95,
+   "crop": "1152:648:0:36"
+  },
+  "u_hill2": {
+   "src": "up_married_hd.mp4",
+   "in": 203.0,
+   "out": 206.6,
+   "crop": "1152:648:0:36"
+  },
+  "u_bed": {
+   "src": "up_married_hd.mp4",
+   "in": 209.0,
+   "out": 212.95,
+   "crop": "1152:648:0:36"
+  },
+  "u_adv": {
+   "src": "up_married_hd.mp4",
+   "in": 223.62,
+   "out": 225.8,
+   "crop": "1152:648:0:36"
+  },
+  "u_night": {
+   "src": "up_married_hd.mp4",
+   "in": 245.0,
+   "out": 248.9,
+   "crop": "1152:648:0:36"
+  },
+  "b_carl": {
+   "src": "up_book.mp4",
+   "in": 6.85,
+   "out": 9.33
+  },
+  "b_open": {
+   "src": "up_book.mp4",
+   "in": 24.9,
+   "out": 28.8
+  },
+  "b_stuff": {
+   "src": "up_book.mp4",
+   "in": 34.5,
+   "out": 37.7
+  },
+  "b_think": {
+   "src": "up_book.mp4",
+   "in": 38.0,
+   "out": 41.9
+  },
+  "b_turn": {
+   "src": "up_book.mp4",
+   "in": 50.6,
+   "out": 53.25
+  },
+  "b_p1": {
+   "src": "up_book.mp4",
+   "in": 59.05,
+   "out": 62.9
+  },
+  "b_p2": {
+   "src": "up_book.mp4",
+   "in": 71.65,
+   "out": 75.5
+  },
+  "b_p3": {
+   "src": "up_book.mp4",
+   "in": 80.58,
+   "out": 83.56
+  },
+  "b_p4": {
+   "src": "up_book.mp4",
+   "in": 100.0,
+   "out": 103.38
+  },
+  "b_note": {
+   "src": "up_book.mp4",
+   "in": 110.6,
+   "out": 113.3
+  },
+  "b_smile": {
+   "src": "up_book.mp4",
+   "in": 113.42,
+   "out": 117.3
+  },
+  "b_chair": {
+   "src": "up_book.mp4",
+   "in": 124.0,
+   "out": 127.9
+  },
+  "b_chair2": {
+   "src": "up_book.mp4",
+   "in": 128.2,
+   "out": 132.1
+  },
+  "f_house": {
+   "src": "up_falls.mp4",
+   "in": 250.0,
+   "out": 253.9
+  },
+  "f_falls": {
+   "src": "up_falls.mp4",
+   "in": 98.3,
+   "out": 102.2
+  },
+  "g_report": {
+   "src": "gd_alarm.mp4",
+   "in": 120.6,
+   "out": 124.5,
+   "crop": "1240:670:20:18"
+  },
+  "g_report2": {
+   "src": "gd_alarm.mp4",
+   "in": 125.0,
+   "out": 128.9,
+   "crop": "1240:670:20:18"
+  },
+  "g_559": {
+   "src": "gd_alarm.mp4",
+   "in": 2.5,
+   "out": 6.4,
+   "crop": "1240:670:20:18"
+  },
+  "g_big": {
+   "src": "gd_alarm.mp4",
+   "in": 79.0,
+   "out": 82.6,
+   "crop": "1240:670:20:18"
+  },
+  "g_wake": {
+   "src": "gd_alarm.mp4",
+   "in": 83.0,
+   "out": 86.9,
+   "crop": "1240:670:20:18"
+  },
+  "g_window": {
+   "src": "gd_alarm.mp4",
+   "in": 106.2,
+   "out": 110.1,
+   "crop": "1240:670:20:18"
+  },
+  "g_smash": {
+   "src": "gd_alarm.mp4",
+   "in": 167.6,
+   "out": 169.4,
+   "crop": "1240:670:20:18"
+  },
+  "g_bed": {
+   "src": "gd_alarm.mp4",
+   "in": 157.3,
+   "out": 161.2,
+   "crop": "1240:670:20:18"
+  }
+ },
+ "stills": {}
+}

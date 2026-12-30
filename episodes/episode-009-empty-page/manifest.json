@@ -638,11 +638,31 @@
       "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "حلم… أجّل… علق",
-          "highlight": "علق",
-          "sub": "تلات شخصيات، من تلات أفلام"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_wait.mp4",
+              "ms": 3950,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_old.mp4",
+              "ms": 3950,
+              "at": "أجل"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/g_big.mp4",
+              "ms": 3600,
+              "at": "علق"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/g_window.mp4",
+              "ms": 3900,
+              "at": "الوحيد"
+            }
+          ],
+          "credit": "The Secret Life of Walter Mitty (2013)"
         }
       },
       "transition": "fade",
@@ -3454,11 +3474,25 @@
       "estSeconds": 7.8,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "أول شخصية اسمها والتر"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_office.mp4",
+              "ms": 1250,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_covers.mp4",
+              "ms": 3330,
+              "ar": 2.406,
+              "at": "الحياة"
+            }
+          ],
+          "title": "والتر",
+          "when": "والتر",
+          "credit": "The Secret Life of Walter Mitty (2013)"
+        }
       },
       "transition": "fade",
       "history": []
@@ -3554,11 +3588,29 @@
       "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "والتر بيشتغل بمجلة من ستطعش سنة"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_desk.mp4",
+              "ms": 1650,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_neg.mp4",
+              "ms": 2050,
+              "ar": 2.406,
+              "at": "شغله"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_sean.mp4",
+              "ms": 1700,
+              "ar": 2.406,
+              "at": "مغامراتهم"
+            }
+          ],
+          "credit": "The Secret Life of Walter Mitty (2013)"
+        }
       },
       "transition": "fade",
       "history": []
@@ -3669,11 +3721,35 @@
       "estSeconds": 7.4,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "معجب بزميلته، ومش قادر يحكي معها"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_look.mp4",
+              "ms": 1120,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_peek.mp4",
+              "ms": 1050,
+              "ar": 2.406,
+              "at": "قادر"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_site.mp4",
+              "ms": 2080,
+              "ar": 2.406,
+              "at": "فتح"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_type.mp4",
+              "ms": 1400,
+              "ar": 2.406,
+              "at": "وفي"
+            }
+          ],
+          "credit": "The Secret Life of Walter Mitty (2013)"
+        }
       },
       "transition": "fade",
       "history": []
@@ -3744,11 +3820,8 @@
       "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "والخانة فاضية"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Form",
+        "props": {}
       },
       "transition": "fade",
       "history": []
@@ -3849,11 +3922,35 @@
       "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وهو واقف يستنى القطار، سرح"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_wait.mp4",
+              "ms": 3950,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_jump.mp4",
+              "ms": 2650,
+              "ar": 2.406,
+              "at": "نط"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_boom.mp4",
+              "ms": 1270,
+              "ar": 2.406,
+              "at": "تنفجر"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_dog.mp4",
+              "ms": 1690,
+              "ar": 2.406,
+              "at": "كلب"
+            }
+          ],
+          "credit": "The Secret Life of Walter Mitty (2013)"
+        }
       },
       "transition": "fade",
       "history": []
@@ -3919,11 +4016,29 @@
       "estSeconds": 3.5,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "بطل"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_dazed.mp4",
+              "ms": 1150,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_train.mp4",
+              "ms": 1220,
+              "ar": 2.406,
+              "at": "القطار"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_alone.mp4",
+              "ms": 1100,
+              "ar": 2.406,
+              "at": "واقف"
+            }
+          ],
+          "credit": "The Secret Life of Walter Mitty (2013)"
+        }
       },
       "transition": "fade",
       "history": []
@@ -4029,26 +4144,7 @@
             }
           ],
           "spoken": "وما تفكّره كسلان. وهو صغير، كان يركب سكيت بورد، وشعره مقصوص قَصّة مجانين. وأبوه أول واحد يشجّعه."
-        }
-      ],
-      "estSeconds": 7.4,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وما تفكّره كسلان"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B31",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
-      "lines": [
         {
           "id": "c2-8",
           "text": "بس أبوه مات وعمره سبعطعش سنة. حلق شعره، ولقى شغل، وصار يصرف على البيت.",
@@ -4129,26 +4225,7 @@
             }
           ],
           "spoken": "بس أبوه مات وعمره سبعطعش سنة. حلق شعره، ولقى شغل، وصار يصرف على البيت."
-        }
-      ],
-      "estSeconds": 6.1,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "بس أبوه مات وعمره سبعطعش سنة"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B32",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
-      "lines": [
         {
           "id": "c2-9",
           "text": "والحلم ما مات. انتقل من حياته، لراسه.",
@@ -4196,20 +4273,17 @@
           "spoken": "والحلم ما مات. انتقل من حياته، لراسه."
         }
       ],
-      "estSeconds": 3.0,
+      "estSeconds": 16.5,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "والحلم ما مات"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Boy",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B33",
+      "id": "B31",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -4276,15 +4350,15 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "وهون السؤال: إذا الحلم حلو لهالدرجة، ليش ما بيحرّكنا؟"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "إذا الحلم حلو… ليش ما بيحرّكنا؟",
+          "highlight": "بيحرّكنا"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B34",
+      "id": "B32",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -4477,7 +4551,7 @@
       "history": []
     },
     {
-      "id": "B35",
+      "id": "B33",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -4552,7 +4626,7 @@
       "history": []
     },
     {
-      "id": "B36",
+      "id": "B34",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -4690,7 +4764,7 @@
       "history": []
     },
     {
-      "id": "B37",
+      "id": "B35",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -4802,7 +4876,7 @@
       "history": []
     },
     {
-      "id": "B38",
+      "id": "B36",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -4929,7 +5003,7 @@
       "history": []
     },
     {
-      "id": "B39",
+      "id": "B37",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -5009,17 +5083,35 @@
       "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "والتر تغيّر بلحظة وحدة"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_think.mp4",
+              "ms": 1520,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_heli.mp4",
+              "ms": 1200,
+              "ar": 2.406,
+              "at": "هليكوبتر"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_see.mp4",
+              "ms": 820,
+              "ar": 2.406,
+              "at": "وعقله"
+            }
+          ],
+          "credit": "The Secret Life of Walter Mitty (2013)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B40",
+      "id": "B38",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -5094,17 +5186,41 @@
       "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "تخيّل زميلته عم تغنّيله"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_cheryl.mp4",
+              "ms": 1100,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_run.mp4",
+              "ms": 1540,
+              "ar": 2.406,
+              "at": "هالمرة"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_run2.mp4",
+              "ms": 1140,
+              "ar": 2.406,
+              "at": "ركض"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_in.mp4",
+              "ms": 2060,
+              "ar": 2.406,
+              "at": "ونط"
+            }
+          ],
+          "credit": "The Secret Life of Walter Mitty (2013)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B41",
+      "id": "B39",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -5169,17 +5285,31 @@
       "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "نفس الخيال، ونفس الرجل"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_jump.mp4",
+              "ms": 2650,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_run2.mp4",
+              "ms": 1140,
+              "ar": 2.406,
+              "at": "الفرق"
+            }
+          ],
+          "title": "رجليه تحرّكت",
+          "when": "رجليه",
+          "credit": "The Secret Life of Walter Mitty (2013)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B42",
+      "id": "B40",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -5279,17 +5409,35 @@
       "estSeconds": 7.0,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وبعدها بأيام كان نازل على شارع بآيسلندا، على سكيت بورد، زي ا"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_fall.mp4",
+              "ms": 880,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_sk1.mp4",
+              "ms": 900,
+              "ar": 2.406,
+              "at": "شارع"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_sk2.mp4",
+              "ms": 980,
+              "ar": 2.406,
+              "at": "زي"
+            }
+          ],
+          "credit": "The Secret Life of Walter Mitty (2013)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B43",
+      "id": "B41",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -5405,7 +5553,7 @@
       "history": []
     },
     {
-      "id": "B44",
+      "id": "B42",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
@@ -5505,7 +5653,7 @@
       "history": []
     },
     {
-      "id": "B45",
+      "id": "B43",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -5590,7 +5738,7 @@
       "history": []
     },
     {
-      "id": "B46",
+      "id": "B44",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -5660,7 +5808,7 @@
       "history": []
     },
     {
-      "id": "B47",
+      "id": "B45",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -5904,7 +6052,7 @@
       "history": []
     },
     {
-      "id": "B48",
+      "id": "B46",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -5981,7 +6129,7 @@
       "history": []
     },
     {
-      "id": "B49",
+      "id": "B47",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -6111,7 +6259,7 @@
       "history": []
     },
     {
-      "id": "B50",
+      "id": "B48",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -6201,7 +6349,7 @@
       "history": []
     },
     {
-      "id": "B51",
+      "id": "B49",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -6317,7 +6465,7 @@
       "history": []
     },
     {
-      "id": "B52",
+      "id": "B50",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
@@ -6462,7 +6610,7 @@
       "history": []
     },
     {
-      "id": "B53",
+      "id": "B51",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -6532,17 +6680,29 @@
       "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "اسمه كارل"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/u_carl.mp4",
+              "ms": 3900
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_house.mp4",
+              "ms": 3880,
+              "at": "فوق"
+            }
+          ],
+          "title": "كارل",
+          "when": "كارل",
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B54",
+      "id": "B52",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -6627,17 +6787,32 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "كارل وعد إيلي من وهم صغار: رح آخدك على الشلال اللي بتحلمي في"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/u_pair.mp4",
+              "ms": 2010
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_book.mp4",
+              "ms": 1710,
+              "at": "اخدك"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_mural.mp4",
+              "ms": 3970,
+              "at": "الشلال"
+            }
+          ],
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B55",
+      "id": "B53",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -6707,17 +6882,32 @@
       "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "كبروا، وتزوجوا، وصاروا يحطّوا كل قرش زيادة بمرطبان"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/u_mail.mp4",
+              "ms": 3900
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_jar.mp4",
+              "ms": 1950,
+              "at": "يحطوا"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_coins.mp4",
+              "ms": 2650,
+              "at": "زيادة"
+            }
+          ],
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B56",
+      "id": "B54",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -6767,17 +6957,27 @@
       "estSeconds": 2.6,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وبعدين بنشر عجل السيارة"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/u_tyre.mp4",
+              "ms": 1850
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_sad.mp4",
+              "ms": 2060,
+              "at": "كسروا"
+            }
+          ],
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B57",
+      "id": "B55",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -6852,17 +7052,32 @@
       "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "عبّوه من جديد"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/u_coins2.mp4",
+              "ms": 1600
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_leg.mp4",
+              "ms": 1410,
+              "at": "انكسرت"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_tree.mp4",
+              "ms": 2700,
+              "at": "شجرة"
+            }
+          ],
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B58",
+      "id": "B56",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -6952,17 +7167,29 @@
       "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وولا مرّة كان القرار غلط"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/u_smash.mp4",
+              "ms": 730
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_ok.mp4",
+              "ms": 3050,
+              "at": "كل"
+            }
+          ],
+          "title": "إشي مستعجل أكتر",
+          "when": "مستعجل",
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B59",
+      "id": "B57",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7039,15 +7266,15 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "وخلينا نكون واضحين هون"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "مش كل واحد ما حقق حلمه… قصّر",
+          "highlight": "قصّر"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B60",
+      "id": "B58",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7157,17 +7384,14 @@
       "estSeconds": 7.8,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "في ناس بتصرف على بيت كامل"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Jars",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B61",
+      "id": "B59",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7257,17 +7481,27 @@
       "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "فإذا حدا حكالك إنه الموضوع بس إرادة، احكيله يحضر أول عشر دقا"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/u_smash.mp4",
+              "ms": 730
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_sad.mp4",
+              "ms": 2060,
+              "at": "احكيله"
+            }
+          ],
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B62",
+      "id": "B60",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7367,26 +7601,7 @@
             }
           ],
           "spoken": "كارل ما نقصه حب، ولا تعب. نقصه إشي واحد: ولا مرّة الحلم كان إله دور قبل الطوارئ."
-        }
-      ],
-      "estSeconds": 7.4,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "كارل ما نقصه حب، ولا تعب"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B63",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٤ · المرطبان",
-      "lines": [
         {
           "id": "c4-11",
           "text": "وهيك بيضيع العمر. مش بقرار كبير، بكلمة صغيرة: بعدين.",
@@ -7444,20 +7659,17 @@
           "spoken": "وهيك بيضيع العمر. مش بقرار كبير، بكلمة صغيرة: بعدين."
         }
       ],
-      "estSeconds": 3.9,
+      "estSeconds": 11.3,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وهيك بيضيع العمر"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Queue",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B64",
+      "id": "B61",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7527,17 +7739,32 @@
       "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وبيوم، كارل صحي وشعره أبيض"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/u_old.mp4",
+              "ms": 3950
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_travel.mp4",
+              "ms": 2810,
+              "at": "اشترى"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_basket.mp4",
+              "ms": 2090,
+              "at": "وخباها"
+            }
+          ],
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B65",
+      "id": "B62",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7617,17 +7844,28 @@
       "estSeconds": 5.2,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وعلى نفس التلة اللي بيطلعوها من زمان، إيلي ما قدرت تكمّل الط"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/u_hill.mp4",
+              "ms": 3950
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_hill2.mp4",
+              "ms": 3600,
+              "at": "ايلي"
+            }
+          ],
+          "full": true,
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B66",
+      "id": "B63",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7677,17 +7915,23 @@
       "estSeconds": 2.6,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "التذاكر كانت بإيده"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/u_bed.mp4",
+              "ms": 3950
+            }
+          ],
+          "full": true,
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B67",
+      "id": "B64",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7749,15 +7993,15 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "«بعدين» هي الموعد الوحيد اللي ما إله تاريخ"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "«بعدين» ما إلها تاريخ",
+          "highlight": "«بعدين»"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B68",
+      "id": "B65",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7817,17 +8061,23 @@
       "estSeconds": 3.5,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "بعدها كارل ضل لحاله بالبيت"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/b_chair.mp4",
+              "ms": 3900
+            }
+          ],
+          "full": true,
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B69",
+      "id": "B66",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7912,17 +8162,32 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وعلى الرف دفتر إيلي القديم، وفيه صفحة ما قدر يفتحها"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/u_adv.mp4",
+              "ms": 2180
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/b_stuff.mp4",
+              "ms": 3200,
+              "at": "صفحة"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/b_think.mp4",
+              "ms": 3900,
+              "at": "يفتحها"
+            }
+          ],
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B70",
+      "id": "B67",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٤ · المرطبان",
@@ -7984,15 +8249,15 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "طيب، وشو بيصير لإنسان ما عنده «بعدين» أصلًا؟"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "وشو بيصير لإنسان ما عنده «بعدين»؟",
+          "highlight": "«بعدين»؟"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B71",
+      "id": "B68",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8089,7 +8354,7 @@
       "history": []
     },
     {
-      "id": "B72",
+      "id": "B69",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8174,17 +8439,24 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "هاد اللي صار مع فِل، من فيلم «يوم المرموط»… أو بالإنجليزي: G"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/g_report.mp4",
+              "ms": 3900
+            }
+          ],
+          "title": "فِل",
+          "when": "فل",
+          "credit": "Groundhog Day (1993)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B73",
+      "id": "B70",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8289,7 +8561,7 @@
       "history": []
     },
     {
-      "id": "B74",
+      "id": "B71",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8374,17 +8646,27 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "الساعة ستة الصبح، اشتغل الراديو"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/g_big.mp4",
+              "ms": 3600
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/g_wake.mp4",
+              "ms": 3900,
+              "at": "الأغنية"
+            }
+          ],
+          "credit": "Groundhog Day (1993)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B75",
+      "id": "B72",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8451,7 +8733,7 @@
       "history": []
     },
     {
-      "id": "B76",
+      "id": "B73",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8546,7 +8828,7 @@
       "history": []
     },
     {
-      "id": "B77",
+      "id": "B74",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8636,17 +8918,32 @@
       "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وبعدين كل إشي فقد طعمه، ويئس"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/g_bed.mp4",
+              "ms": 3900
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/g_smash.mp4",
+              "ms": 1800,
+              "at": "ويئس"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/g_wake.mp4",
+              "ms": 3900,
+              "at": "صبح"
+            }
+          ],
+          "credit": "Groundhog Day (1993)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B78",
+      "id": "B75",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8796,7 +9093,7 @@
       "history": []
     },
     {
-      "id": "B79",
+      "id": "B76",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8866,7 +9163,7 @@
       "history": []
     },
     {
-      "id": "B80",
+      "id": "B77",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -8976,7 +9273,7 @@
       "history": []
     },
     {
-      "id": "B81",
+      "id": "B78",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9091,7 +9388,7 @@
       "history": []
     },
     {
-      "id": "B82",
+      "id": "B79",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9181,7 +9478,7 @@
       "history": []
     },
     {
-      "id": "B83",
+      "id": "B80",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9241,7 +9538,7 @@
       "history": []
     },
     {
-      "id": "B84",
+      "id": "B81",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9341,7 +9638,7 @@
       "history": []
     },
     {
-      "id": "B85",
+      "id": "B82",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9421,7 +9718,7 @@
       "history": []
     },
     {
-      "id": "B86",
+      "id": "B83",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9541,7 +9838,7 @@
       "history": []
     },
     {
-      "id": "B87",
+      "id": "B84",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9636,7 +9933,7 @@
       "history": []
     },
     {
-      "id": "B88",
+      "id": "B85",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9731,7 +10028,7 @@
       "history": []
     },
     {
-      "id": "B89",
+      "id": "B86",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9846,7 +10143,7 @@
       "history": []
     },
     {
-      "id": "B90",
+      "id": "B87",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9971,7 +10268,7 @@
       "history": []
     },
     {
-      "id": "B91",
+      "id": "B88",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10046,17 +10343,22 @@
       "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وصار يصحى كل يوم، بنفس الساعة وبنفس الغرفة"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/g_window.mp4",
+              "ms": 3900
+            }
+          ],
+          "credit": "Groundhog Day (1993)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B92",
+      "id": "B89",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10126,7 +10428,7 @@
       "history": []
     },
     {
-      "id": "B93",
+      "id": "B90",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10261,7 +10563,7 @@
       "history": []
     },
     {
-      "id": "B94",
+      "id": "B91",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10341,7 +10643,7 @@
       "history": []
     },
     {
-      "id": "B95",
+      "id": "B92",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10426,7 +10728,7 @@
       "history": []
     },
     {
-      "id": "B96",
+      "id": "B93",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10516,7 +10818,7 @@
       "history": []
     },
     {
-      "id": "B97",
+      "id": "B94",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10586,7 +10888,7 @@
       "history": []
     },
     {
-      "id": "B98",
+      "id": "B95",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10706,7 +11008,7 @@
       "history": []
     },
     {
-      "id": "B99",
+      "id": "B96",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10831,7 +11133,7 @@
       "history": []
     },
     {
-      "id": "B100",
+      "id": "B97",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10954,7 +11256,7 @@
       "history": []
     },
     {
-      "id": "B101",
+      "id": "B98",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11034,7 +11336,7 @@
       "history": []
     },
     {
-      "id": "B102",
+      "id": "B99",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11134,7 +11436,7 @@
       "history": []
     },
     {
-      "id": "B103",
+      "id": "B100",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11413,7 +11715,7 @@
       "history": []
     },
     {
-      "id": "B104",
+      "id": "B101",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11606,7 +11908,7 @@
       "history": []
     },
     {
-      "id": "B105",
+      "id": "B102",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11849,7 +12151,7 @@
       "history": []
     },
     {
-      "id": "B106",
+      "id": "B103",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11936,7 +12238,7 @@
       "history": []
     },
     {
-      "id": "B107",
+      "id": "B104",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12036,7 +12338,7 @@
       "history": []
     },
     {
-      "id": "B108",
+      "id": "B105",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12176,7 +12478,7 @@
       "history": []
     },
     {
-      "id": "B109",
+      "id": "B106",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12301,7 +12603,7 @@
       "history": []
     },
     {
-      "id": "B110",
+      "id": "B107",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12376,7 +12678,7 @@
       "history": []
     },
     {
-      "id": "B111",
+      "id": "B108",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12483,7 +12785,7 @@
       "history": []
     },
     {
-      "id": "B112",
+      "id": "B109",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12540,7 +12842,7 @@
       "history": []
     },
     {
-      "id": "B113",
+      "id": "B110",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -12635,7 +12937,7 @@
       "history": []
     },
     {
-      "id": "B114",
+      "id": "B111",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -12980,7 +13282,7 @@
       "history": []
     },
     {
-      "id": "B115",
+      "id": "B112",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13055,7 +13357,7 @@
       "history": []
     },
     {
-      "id": "B116",
+      "id": "B113",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13359,7 +13661,7 @@
       "history": []
     },
     {
-      "id": "B117",
+      "id": "B114",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13454,7 +13756,7 @@
       "history": []
     },
     {
-      "id": "B118",
+      "id": "B115",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13529,7 +13831,7 @@
       "history": []
     },
     {
-      "id": "B119",
+      "id": "B116",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13666,7 +13968,7 @@
       "history": []
     },
     {
-      "id": "B120",
+      "id": "B117",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13824,7 +14126,7 @@
       "history": []
     },
     {
-      "id": "B121",
+      "id": "B118",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13909,7 +14211,7 @@
       "history": []
     },
     {
-      "id": "B122",
+      "id": "B119",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13969,7 +14271,7 @@
       "history": []
     },
     {
-      "id": "B123",
+      "id": "B120",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14024,7 +14326,7 @@
       "history": []
     },
     {
-      "id": "B124",
+      "id": "B121",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14144,7 +14446,7 @@
       "history": []
     },
     {
-      "id": "B125",
+      "id": "B122",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14239,7 +14541,7 @@
       "history": []
     },
     {
-      "id": "B126",
+      "id": "B123",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14369,7 +14671,7 @@
       "history": []
     },
     {
-      "id": "B127",
+      "id": "B124",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14444,7 +14746,7 @@
       "history": []
     },
     {
-      "id": "B128",
+      "id": "B125",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14564,17 +14866,32 @@
       "estSeconds": 8.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وكارل؟ ربط بيته ببالونات، وطار فيه لحد الشلال"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/f_house.mp4",
+              "ms": 3900
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/f_falls.mp4",
+              "ms": 3900,
+              "at": "الشلال"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/b_carl.mp4",
+              "ms": 2480,
+              "at": "وقعد"
+            }
+          ],
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B129",
+      "id": "B126",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14644,17 +14961,23 @@
       "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "لأنه وصل المكان، بس الشخص اللي حلم معه مش هون"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/b_chair2.mp4",
+              "ms": 3900
+            }
+          ],
+          "full": true,
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B130",
+      "id": "B127",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14749,17 +15072,32 @@
       "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وهناك، فتح دفتر إيلي على الصفحة اللي كان مفكّرها فاضية"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/b_open.mp4",
+              "ms": 3900
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/b_think.mp4",
+              "ms": 3900,
+              "at": "مفكرها"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/b_stuff.mp4",
+              "ms": 3200,
+              "at": "مكتوب"
+            }
+          ],
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B131",
+      "id": "B128",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14849,17 +15187,42 @@
       "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "ولقاها مليانة"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/b_turn.mp4",
+              "ms": 2650
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/b_p1.mp4",
+              "ms": 3850,
+              "at": "صورهم"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/b_p2.mp4",
+              "ms": 3850,
+              "at": "يوم"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/b_p3.mp4",
+              "ms": 2980,
+              "at": "كبروا"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/b_p4.mp4",
+              "ms": 3380,
+              "at": "قاعدين"
+            }
+          ],
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B132",
+      "id": "B129",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14929,17 +15292,28 @@
       "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وتركتله بآخرها: شكرًا على المغامرة"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/b_note.mp4",
+              "ms": 2700
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/b_smile.mp4",
+              "ms": 3880,
+              "at": "هسا"
+            }
+          ],
+          "full": true,
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B133",
+      "id": "B130",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15024,7 +15398,7 @@
       "history": []
     },
     {
-      "id": "B134",
+      "id": "B131",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15114,7 +15488,7 @@
       "history": []
     },
     {
-      "id": "B135",
+      "id": "B132",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15189,7 +15563,7 @@
       "history": []
     },
     {
-      "id": "B136",
+      "id": "B133",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15381,7 +15755,7 @@
       "history": []
     },
     {
-      "id": "B137",
+      "id": "B134",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
