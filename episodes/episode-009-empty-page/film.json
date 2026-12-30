@@ -379,6 +379,108 @@
    "in": 98.3,
    "out": 102.2
   },
+  "w_valley": {
+   "src": "mitty_leopard.mp4",
+   "in": 5.95,
+   "out": 8.8,
+   "crop": "854:352:0:64"
+  },
+  "w_two": {
+   "src": "mitty_leopard.mp4",
+   "in": 9.05,
+   "out": 12.95,
+   "crop": "854:352:0:64"
+  },
+  "w_photog": {
+   "src": "mitty_leopard.mp4",
+   "in": 24.98,
+   "out": 26.2,
+   "crop": "854:352:0:64"
+  },
+  "w_cat": {
+   "src": "mitty_leopard.mp4",
+   "in": 36.7,
+   "out": 39.85,
+   "crop": "854:352:0:64"
+  },
+  "w_cat2": {
+   "src": "mitty_leopard.mp4",
+   "in": 49.15,
+   "out": 52.0,
+   "crop": "854:352:0:64"
+  },
+  "w_smile": {
+   "src": "mitty_leopard.mp4",
+   "in": 95.2,
+   "out": 99.1,
+   "crop": "854:352:0:64"
+  },
+  "w_after": {
+   "src": "mitty_leopard.mp4",
+   "in": 58.9,
+   "out": 62.8,
+   "crop": "854:352:0:64"
+  },
+  "w_kiosk": {
+   "src": "mitty_ending.mp4",
+   "in": 6.4,
+   "out": 10.3,
+   "crop": "1280:534:0:94"
+  },
+  "w_life": {
+   "src": "mitty_ending.mp4",
+   "in": 14.05,
+   "out": 18.0,
+   "crop": "1280:534:0:94"
+  },
+  "w_sit": {
+   "src": "mitty_ending.mp4",
+   "in": 21.8,
+   "out": 25.6,
+   "crop": "1280:534:0:94"
+  },
+  "w_covers3": {
+   "src": "mitty_ending.mp4",
+   "in": 33.5,
+   "out": 36.3,
+   "crop": "1280:534:0:94"
+  },
+  "w_both": {
+   "src": "mitty_ending.mp4",
+   "in": 25.85,
+   "out": 29.8,
+   "crop": "1280:534:0:94"
+  },
+  "g_play": {
+   "src": "gd_piano.mp4",
+   "in": 5.2,
+   "out": 9.1,
+   "crop": "836:462:8:6"
+  },
+  "g_pan": {
+   "src": "gd_piano.mp4",
+   "in": 0.6,
+   "out": 4.5,
+   "crop": "836:462:8:6"
+  },
+  "g_hands": {
+   "src": "gd_piano.mp4",
+   "in": 9.68,
+   "out": 12.5,
+   "crop": "836:462:8:6"
+  },
+  "g_teacher": {
+   "src": "gd_piano.mp4",
+   "in": 12.72,
+   "out": 16.6,
+   "crop": "836:462:8:6"
+  },
+  "g_phil": {
+   "src": "gd_piano.mp4",
+   "in": 16.98,
+   "out": 20.9,
+   "crop": "836:462:8:6"
+  },
   "g_report": {
    "src": "gd_alarm.mp4",
    "in": 120.6,
@@ -428,5 +530,7 @@
    "crop": "1240:670:20:18"
   }
  },
- "stills": {}
+ "stills": {
+  "w_life_cover": "life_cover.jpg"
+ }
 }

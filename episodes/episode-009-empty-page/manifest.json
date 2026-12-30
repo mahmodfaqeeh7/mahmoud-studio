@@ -4618,9 +4618,9 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "ودقّق معي: الدراسة صغيرة، وبتورجي علاقة، مش سبب أكيد"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "الدراسة صغيرة: علاقة، مش سبب أكيد",
+          "highlight": "علاقة"
+        }
       },
       "transition": "fade",
       "history": []
@@ -5645,9 +5645,9 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "بس لحظة"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "مين هاد اللي مستنيه بكرا؟",
+          "highlight": "مين"
+        }
       },
       "transition": "fade",
       "history": []
@@ -5730,9 +5730,9 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "سؤال بسيط: لما نأجّل لبكرا، مين بالزبط اللي رح يشتغل بكرا؟"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "مين بالزبط اللي رح يشتغل بكرا؟",
+          "highlight": "مين"
+        }
       },
       "transition": "fade",
       "history": []
@@ -5800,9 +5800,9 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "إنت بتحكي: أنا"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "دماغك عنده رأي تاني",
+          "highlight": "دماغك"
+        }
       },
       "transition": "fade",
       "history": []
@@ -6249,11 +6249,8 @@
       "estSeconds": 8.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "ارجع لجماعة النادي"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Buy",
+        "props": {}
       },
       "transition": "fade",
       "history": []
@@ -6341,9 +6338,9 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "يعني إحنا مش بنكذب على الناس براس السنة"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "إحنا مش بنكذب… إحنا مصدّقين",
+          "highlight": "مصدّقين"
+        }
       },
       "transition": "fade",
       "history": []
@@ -6600,11 +6597,11 @@
       "estSeconds": 10.0,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Character",
         "props": {
-          "line": "إذا عندك إنت كمان مشروع اسمه جاهز وصفحته فاضية، اشترك بالقنا"
-        },
-        "plan": "film clip or graphic, still to build"
+          "pose": "friendly-waving-anime-avatar",
+          "caption": "اشترك بالقناة"
+        }
       },
       "transition": "fade",
       "history": []
@@ -8551,11 +8548,21 @@
       "estSeconds": 6.5,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "فِل مذيع طقس، شايف حاله على الكل"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/g_report2.mp4",
+              "ms": 3900
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/g_559.mp4",
+              "ms": 3900,
+              "at": "ونام"
+            }
+          ],
+          "credit": "Groundhog Day (1993)"
+        }
       },
       "transition": "fade",
       "history": []
@@ -8818,11 +8825,8 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "بالأول انبسط"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Free",
+        "props": {}
       },
       "transition": "fade",
       "history": []
@@ -9078,26 +9082,7 @@
             }
           ],
           "spoken": "وبليلة، قعد مع اتنين من أهل القرية وسألهم: شو بتعملوا لو علقتوا بنفس المكان، وكل يوم زي اللي قبله، وما في إشي بتعملوه بيفرق؟"
-        }
-      ],
-      "estSeconds": 10.4,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وبليلة، قعد مع اتنين من أهل القرية وسألهم: شو بتعملوا لو علق"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B76",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
-      "lines": [
         {
           "id": "c5-9",
           "text": "واحد منهم طلّع فيه، وحكاله: هاي حياتي بالزبط.",
@@ -9150,20 +9135,17 @@
           "spoken": "واحد منهم طلّع فيه، وحكاله: هاي حياتي بالزبط."
         }
       ],
-      "estSeconds": 3.5,
+      "estSeconds": 13.9,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "واحد منهم طلّع فيه، وحكاله: هاي حياتي بالزبط"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Bar",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B77",
+      "id": "B76",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9258,26 +9240,7 @@
             }
           ],
           "spoken": "وهون الفيلم بطّل عن فِل. منبّه، ودوام، وتلفون، ونوم. وبتصحى، وكأنه حدا كبس على زر الإعادة."
-        }
-      ],
-      "estSeconds": 7.0,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وهون الفيلم بطّل عن فِل"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B78",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
-      "lines": [
         {
           "id": "c5-11",
           "text": "إحنا بنضحك على فِل لأنه علقان بيوم واحد. وفي ناس عم تعيد نفس السنة من عشر سنين.",
@@ -9375,20 +9338,17 @@
           "spoken": "إحنا بنضحك على فِل لأنه علقان بيوم واحد. وفي ناس عم تعيد نفس السنة من عشر سنين."
         }
       ],
-      "estSeconds": 7.4,
+      "estSeconds": 14.3,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "إحنا بنضحك على فِل لأنه علقان بيوم واحد"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Replay",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B79",
+      "id": "B77",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9463,26 +9423,7 @@
             }
           ],
           "spoken": "ركّز بهاي: فِل معه وقت أكتر من أي إنسان. وما نفعه بإشي."
-        }
-      ],
-      "estSeconds": 5.2,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "ركّز بهاي: فِل معه وقت أكتر من أي إنسان"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B80",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
-      "lines": [
         {
           "id": "c5-13",
           "text": "يعني المشكلة عمرها ما كانت الوقت.",
@@ -9525,20 +9466,17 @@
           "spoken": "يعني المشكلة عمرها ما كانت الوقت."
         }
       ],
-      "estSeconds": 2.6,
+      "estSeconds": 7.8,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "يعني المشكلة عمرها ما كانت الوقت"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Clocks",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B81",
+      "id": "B78",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9628,17 +9566,27 @@
       "estSeconds": 6.1,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وبيوم، سمع موسيقى بيانو على الراديو"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/g_559.mp4",
+              "ms": 3900
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/g_play.mp4",
+              "ms": 3900,
+              "at": "فراح"
+            }
+          ],
+          "credit": "Groundhog Day (1993)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B82",
+      "id": "B79",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9708,17 +9656,22 @@
       "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "عزفه كان بيوجّع الراس"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/g_hands.mp4",
+              "ms": 2820
+            }
+          ],
+          "credit": "Groundhog Day (1993)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B83",
+      "id": "B80",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9828,17 +9781,27 @@
       "estSeconds": 7.8,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "والمعلمة كل مرّة بتفكّرها أول حصة، لأنها ما بتتذكّره"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/g_teacher.mp4",
+              "ms": 3880
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/g_phil.mp4",
+              "ms": 3920,
+              "at": "متأكد"
+            }
+          ],
+          "credit": "Groundhog Day (1993)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B84",
+      "id": "B81",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -9923,17 +9886,23 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "ما حدا شاف تعبه"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/g_pan.mp4",
+              "ms": 3900
+            }
+          ],
+          "full": true,
+          "credit": "Groundhog Day (1993)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B85",
+      "id": "B82",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10018,17 +9987,14 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "تعلّم يعزف، وينحت التلج، ويحكي فرنسي"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Skills",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B86",
+      "id": "B83",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10128,26 +10094,7 @@
             }
           ],
           "spoken": "إلا واحد. ختيار فقير بالشارع، كان يموت بنفس الليلة. فِل جرّب كل إشي عشان ينقذه. وما قدر."
-        }
-      ],
-      "estSeconds": 7.4,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "إلا واحد"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B87",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
-      "lines": [
         {
           "id": "c5-20",
           "text": "وهون فهم درس تاني: في إشي مش بإيدك، مهما صار معك وقت. بس اللي بإيدك، ما إلك عذر فيه.",
@@ -10255,20 +10202,17 @@
           "spoken": "وهون فهم درس تاني: في إشي مش بإيدك، مهما صار معك وقت. بس اللي بإيدك، ما إلك عذر فيه."
         }
       ],
-      "estSeconds": 8.3,
+      "estSeconds": 15.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وهون فهم درس تاني: في إشي مش بإيدك، مهما صار معك وقت"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Hands",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B88",
+      "id": "B84",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10358,7 +10302,7 @@
       "history": []
     },
     {
-      "id": "B89",
+      "id": "B85",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10420,15 +10364,15 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "التاريخ ما تغيّر ولا مرّة"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "التاريخ ما تغيّر… هو اللي تغيّر",
+          "highlight": "هو"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B90",
+      "id": "B86",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10563,7 +10507,7 @@
       "history": []
     },
     {
-      "id": "B91",
+      "id": "B87",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
@@ -10633,17 +10577,27 @@
       "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Desk",
         "props": {
-          "line": "شفت؟ حتى هو عنده يوم بيعيد حاله"
-        },
-        "plan": "film clip or graphic, still to build"
+          "states": [
+            [
+              "s1200"
+            ],
+            [
+              "s0658",
+              "بيعيد"
+            ]
+          ],
+          "line": "نفس اليوم… بدون بيانو",
+          "highlight": "بيانو",
+          "from": "يوم"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B92",
+      "id": "B88",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10720,15 +10674,15 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "ممكن تحكيلي: هاي أفلام يا محمود"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "طيب خذ واحد من عنا",
+          "highlight": "عنا"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B93",
+      "id": "B89",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10803,26 +10757,7 @@
             }
           ],
           "spoken": "نجيب محفوظ. ضل موظف حكومة لحد ما تقاعد، ويكتب بالليل، بعد الدوام."
-        }
-      ],
-      "estSeconds": 5.2,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "نجيب محفوظ"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B94",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٦ · راحت عليّ؟",
-      "lines": [
         {
           "id": "c6-3",
           "text": "يعني الرجل اللي أخد نوبل، ما استنى يفضى.",
@@ -10875,20 +10810,17 @@
           "spoken": "يعني الرجل اللي أخد نوبل، ما استنى يفضى."
         }
       ],
-      "estSeconds": 3.5,
+      "estSeconds": 8.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "يعني الرجل اللي أخد نوبل، ما استنى يفضى"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Mahfouz",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B95",
+      "id": "B90",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -10993,26 +10925,7 @@
             }
           ],
           "spoken": "وبسنة ألف وتسعمية وأربعة وتسعين، وعمره فوق التمانين، انطعن برقبته. وعصب إيده اليمين انضرب، الإيد اللي بيكتب فيها."
-        }
-      ],
-      "estSeconds": 7.8,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وبسنة ألف وتسعمية وأربعة وتسعين، وعمره فوق التمانين، انطعن ب"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B96",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٦ · راحت عليّ؟",
-      "lines": [
         {
           "id": "c6-5",
           "text": "رجع من المستشفى يمرّن إيده نص ساعة كل يوم. شهور، وبعدها سنين. وخطّه كان زي خط ولد بأول صف.",
@@ -11120,20 +11033,17 @@
           "spoken": "رجع من المستشفى يمرّن إيده نص ساعة كل يوم. شهور، وبعدها سنين. وخطّه كان زي خط ولد بأول صف."
         }
       ],
-      "estSeconds": 8.3,
+      "estSeconds": 16.1,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "رجع من المستشفى يمرّن إيده نص ساعة كل يوم"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Hand",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B97",
+      "id": "B91",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11256,7 +11166,7 @@
       "history": []
     },
     {
-      "id": "B98",
+      "id": "B92",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11326,17 +11236,23 @@
       "estSeconds": 4.3,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Desk",
         "props": {
-          "line": "وإحنا بنأجّل شهر كامل، لأنه الساعة صارت سبعة وأربع دقايق"
-        },
-        "plan": "film clip or graphic, still to build"
+          "states": [
+            [
+              "s0704"
+            ]
+          ],
+          "line": "شهر كامل… عشان أربع دقايق",
+          "highlight": "أربع",
+          "from": "شهر"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B99",
+      "id": "B93",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11428,15 +11344,15 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "بس يمكن إنت بتحكي هسا: يا محمود، راحت عليّ"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "يا محمود، راحت عليّ",
+          "highlight": "راحت"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B100",
+      "id": "B94",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11715,7 +11631,7 @@
       "history": []
     },
     {
-      "id": "B101",
+      "id": "B95",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -11908,7 +11824,7 @@
       "history": []
     },
     {
-      "id": "B102",
+      "id": "B96",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12151,7 +12067,7 @@
       "history": []
     },
     {
-      "id": "B103",
+      "id": "B97",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12238,7 +12154,7 @@
       "history": []
     },
     {
-      "id": "B104",
+      "id": "B98",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12323,26 +12239,7 @@
             }
           ],
           "spoken": "بس خليني أكون صريح معك. هدول اللي سمعنا قصصهم. وفي كتير جرّبوا، وما زبطت."
-        }
-      ],
-      "estSeconds": 6.1,
-      "visual": {
-        "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "بس خليني أكون صريح معك"
         },
-        "plan": "film clip or graphic, still to build"
-      },
-      "transition": "fade",
-      "history": []
-    },
-    {
-      "id": "B105",
-      "version": 1,
-      "status": "storyboard",
-      "chapter": "الفصل ٦ · راحت عليّ؟",
-      "lines": [
         {
           "id": "c6-19",
           "text": "وولا واحد فيهم بلّش من الصفر. تشانغ كان وراه تلاتين سنة خبرة. والكولونيل كان يطبخ من سنين. كل يوم قبلها كان محسوب.",
@@ -12465,20 +12362,17 @@
           "spoken": "وولا واحد فيهم بلّش من الصفر. تشانغ كان وراه تلاتين سنة خبرة. والكولونيل كان يطبخ من سنين. كل يوم قبلها كان محسوب."
         }
       ],
-      "estSeconds": 9.6,
+      "estSeconds": 15.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وولا واحد فيهم بلّش من الصفر"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Honest",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B106",
+      "id": "B99",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12593,17 +12487,14 @@
       "estSeconds": 8.3,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "فإذا بلّشت اليوم، إنت مش متأخر"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Today",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B107",
+      "id": "B100",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12668,17 +12559,28 @@
       "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "وتذكّر كارل"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/u_ok.mp4",
+              "ms": 3050
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/u_hill2.mp4",
+              "ms": 3600,
+              "at": "وفي"
+            }
+          ],
+          "full": true,
+          "credit": "Up (2009)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B108",
+      "id": "B101",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12785,7 +12687,7 @@
       "history": []
     },
     {
-      "id": "B109",
+      "id": "B102",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٦ · راحت عليّ؟",
@@ -12842,7 +12744,7 @@
       "history": []
     },
     {
-      "id": "B110",
+      "id": "B103",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -12937,7 +12839,7 @@
       "history": []
     },
     {
-      "id": "B111",
+      "id": "B104",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13282,7 +13184,7 @@
       "history": []
     },
     {
-      "id": "B112",
+      "id": "B105",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13347,17 +13249,23 @@
       "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Desk",
         "props": {
-          "line": "طيب، وإذا ضاع يوم؟ إذا صارت سبعة وأربع دقايق؟"
-        },
-        "plan": "film clip or graphic, still to build"
+          "states": [
+            [
+              "s0704"
+            ]
+          ],
+          "line": "وإذا ضاع يوم؟",
+          "highlight": "ضاع",
+          "from": "وإذا"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B113",
+      "id": "B106",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13661,7 +13569,7 @@
       "history": []
     },
     {
-      "id": "B114",
+      "id": "B107",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13746,17 +13654,14 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "يعني سبعة وأربع دقايق عمرها ما كانت المشكلة"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Word",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B115",
+      "id": "B108",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13821,17 +13726,23 @@
       "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Desk",
         "props": {
-          "line": "فخلينا نعطي صاحبنا فرصة تانية"
-        },
-        "plan": "film clip or graphic, still to build"
+          "states": [
+            [
+              "s1200"
+            ]
+          ],
+          "line": "فرصة تانية",
+          "highlight": "تانية",
+          "from": "فرصة"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B116",
+      "id": "B109",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -13968,7 +13879,7 @@
       "history": []
     },
     {
-      "id": "B117",
+      "id": "B110",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -14126,7 +14037,7 @@
       "history": []
     },
     {
-      "id": "B118",
+      "id": "B111",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -14201,17 +14112,23 @@
       "estSeconds": 4.8,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Desk",
         "props": {
-          "line": "فالساعة بتنفع، لما يكون وراها مكان، وكتاب مفتوح، وأول خطوة ج"
-        },
-        "plan": "film clip or graphic, still to build"
+          "states": [
+            [
+              "ready"
+            ]
+          ],
+          "line": "مكان. كتاب مفتوح. أول خطوة",
+          "highlight": "أول",
+          "from": "مكان"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B119",
+      "id": "B112",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٧ · سبعة وأربع دقايق",
@@ -14263,15 +14180,15 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "لا تجهّز السنة"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "جهّز أول دقيقتين",
+          "highlight": "دقيقتين"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B120",
+      "id": "B113",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14318,15 +14235,15 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "بقي نسكّر الصفحات اللي فتحناها"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "نسكّر الصفحات اللي فتحناها",
+          "highlight": "نسكّر"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B121",
+      "id": "B114",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14436,17 +14353,41 @@
       "estSeconds": 7.8,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "والتر لقى المصوّر اللي كان يدوّر عليه، فوق بجبال أفغانستان، "
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_valley.mp4",
+              "ms": 2850,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_two.mp4",
+              "ms": 3900,
+              "ar": 2.406,
+              "at": "يدور"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_photog.mp4",
+              "ms": 1220,
+              "ar": 2.406,
+              "at": "يستنى"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_after.mp4",
+              "ms": 3900,
+              "ar": 2.406,
+              "at": "حيوان"
+            }
+          ],
+          "credit": "The Secret Life of Walter Mitty (2013)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B122",
+      "id": "B115",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14531,17 +14472,35 @@
       "estSeconds": 5.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "والنمر طلع"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_cat.mp4",
+              "ms": 3150,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_smile.mp4",
+              "ms": 3900,
+              "ar": 2.406,
+              "at": "والمصور"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_cat2.mp4",
+              "ms": 2850,
+              "ar": 2.406,
+              "at": "أحيانا"
+            }
+          ],
+          "credit": "The Secret Life of Walter Mitty (2013)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B123",
+      "id": "B116",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14661,17 +14620,41 @@
       "estSeconds": 8.7,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Ep9Film",
         "props": {
-          "line": "والتر، بآخر الفيلم، شاف حاله على غلاف المجلة"
-        },
-        "plan": "film clip or graphic, still to build"
+          "shots": [
+            {
+              "src": "episodes/episode-009-empty-page/film/w_kiosk.mp4",
+              "ms": 3900,
+              "ar": 2.406
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_life.mp4",
+              "ms": 3950,
+              "ar": 2.406,
+              "at": "غلاف"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_covers3.mp4",
+              "ms": 2800,
+              "ar": 2.406,
+              "at": "ناطط"
+            },
+            {
+              "src": "episodes/episode-009-empty-page/film/w_life_cover.jpg",
+              "ms": 4000,
+              "ar": 0.75,
+              "at": "قاعد"
+            }
+          ],
+          "credit": "The Secret Life of Walter Mitty (2013)"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B124",
+      "id": "B117",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14736,17 +14719,14 @@
       "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
-        "props": {
-          "line": "وفِل صحي على صوت جديد بالراديو"
-        },
-        "plan": "film clip or graphic, still to build"
+        "component": "Ep9Feb3",
+        "props": {}
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B125",
+      "id": "B118",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14891,7 +14871,7 @@
       "history": []
     },
     {
-      "id": "B126",
+      "id": "B119",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -14977,7 +14957,7 @@
       "history": []
     },
     {
-      "id": "B127",
+      "id": "B120",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15097,7 +15077,7 @@
       "history": []
     },
     {
-      "id": "B128",
+      "id": "B121",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15222,7 +15202,7 @@
       "history": []
     },
     {
-      "id": "B129",
+      "id": "B122",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15313,7 +15293,7 @@
       "history": []
     },
     {
-      "id": "B130",
+      "id": "B123",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15390,15 +15370,15 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "ففي أحلام لازم نبلّش فيها"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "وفي أحلام إحنا عايشينها، وما انتبهنا",
+          "highlight": "عايشينها،"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B131",
+      "id": "B124",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15480,15 +15460,16 @@
         "type": "remotion",
         "component": "PageCard",
         "props": {
-          "line": "وإنت؟ شو الإشي اللي صارلك سنين بتحكي عنه «بعدين»؟ اكتبلي ياه"
-        },
-        "plan": "film clip or graphic, still to build"
+          "line": "شو الإشي اللي بتحكي عنه «بعدين»؟",
+          "highlight": "«بعدين»؟",
+          "sub": "اكتبلي ياه بالتعليقات"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B132",
+      "id": "B125",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15553,17 +15534,17 @@
       "estSeconds": 3.9,
       "visual": {
         "type": "remotion",
-        "component": "PageCard",
+        "component": "Character",
         "props": {
-          "line": "وإذا حبيت نفهم حالنا من شخصيات الأفلام، اشترك بالقناة"
-        },
-        "plan": "film clip or graphic, still to build"
+          "pose": "friendly-waving-anime-avatar",
+          "caption": "اشترك بالقناة"
+        }
       },
       "transition": "fade",
       "history": []
     },
     {
-      "id": "B133",
+      "id": "B126",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",
@@ -15755,7 +15736,7 @@
       "history": []
     },
     {
-      "id": "B134",
+      "id": "B127",
       "version": 1,
       "status": "storyboard",
       "chapter": "الفصل ٨ · الصفحة الفاضية",

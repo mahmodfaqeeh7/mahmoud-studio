@@ -1,6 +1,6 @@
 // Episode 9 film scenes: every shot is a photo dropped into the same notebook (like Ellie's book). New photos land on top of the old ones, on the spoken word.
 import React from 'react';
-import {AbsoluteFill, Freeze, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
+import {AbsoluteFill, Freeze, Img, OffthreadVideo, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {C, F} from '../brand';
 import {lerp, outBack} from './morph';
 import {useCue} from './Kinetic';
@@ -9,6 +9,7 @@ import {DEEP, go, INK, PAGE, PALE, Paper, r01, Say, Sfx, T} from './page';
 export type Shot = {src: string; ms: number; ar?: number; at?: string; n?: number};
 const Vid: React.FC<{s: Shot; from: number; len: number; full?: boolean}> = ({s, from, len, full}) => {
   const {fps} = useVideoConfig(), f = useCurrentFrame(), src = Math.max(4, Math.floor((s.ms / 1000) * fps) - 2), rate = Math.min(1, Math.max(0.55, src / Math.max(1, len))), n = Math.floor(src / rate) - 1;
+  if (s.src.endsWith('.jpg')) return <Img src={staticFile(s.src)} style={{width: '100%', height: '100%', objectFit: 'cover', transform: `scale(${1 + 0.2 * go(f, from + 12, len - 14, (t) => t * t * (3 - 2 * t))})`, transformOrigin: '76% 54%'}} />;
   const v = <OffthreadVideo src={staticFile(s.src)} muted playbackRate={rate} style={{width: '100%', height: '100%', objectFit: 'cover', display: 'block', filter: 'contrast(1.04) saturate(.94)'}} />;
   return <div style={{position: 'absolute', inset: 0, transform: `scale(${1.02 + Math.max(0, f - from) * (full ? 0.0003 : 0.0004)})`}}><Sequence from={from} durationInFrames={n} layout="none">{v}</Sequence><Sequence from={from + n} layout="none"><Freeze frame={n - 1}>{v}</Freeze></Sequence></div>;
 };
@@ -21,7 +22,7 @@ export const Ep9Film: React.FC<{shots: Shot[]; title?: string; when?: string; hi
   return (
     <AbsoluteFill><Paper margin={false} />
       {shots.map((s, i) => { if (f < at[i] || (at[i + 2] !== undefined && f > at[i + 2] + 14)) return null;
-        const ar = s.ar ?? 16 / 9, W = ar > 2 ? 1600 : 1400, H = Math.round(W / ar), e = i === 0 ? go(f, -4, 12) : go(f, at[i], 11), k = i + seed, rot = (k % 2 ? 1 : -1) * (0.7 + r01(k + 5) * 1.3), dx = (r01(k + 2) - 0.5) * 60, dy = (r01(k + 8) - 0.5) * 24, under = at[i + 1] !== undefined && f > at[i + 1] ? go(f, at[i + 1], 10) : 0;
+        const ar = s.ar ?? 16 / 9, W = ar < 1 ? 560 : ar > 2 ? 1600 : 1400, H = Math.round(W / ar), e = i === 0 ? go(f, -4, 12) : go(f, at[i], 11), k = i + seed, rot = (k % 2 ? 1 : -1) * (0.7 + r01(k + 5) * 1.3), dx = (r01(k + 2) - 0.5) * 60, dy = (r01(k + 8) - 0.5) * 24, under = at[i + 1] !== undefined && f > at[i + 1] ? go(f, at[i + 1], 10) : 0;
         return <div key={i} style={{position: 'absolute', left: 960 + dx, top: 474 + dy, width: W + 36, height: H + 36, transform: `translate(-50%,-50%) translateY(${(1 - e) * -90}px) rotate(${rot + (1 - e) * (k % 2 ? 7 : -7)}deg) scale(${lerp(1.22, 1, e)})`, opacity: Math.min(1, e * 3), background: '#FFFDF6', boxShadow: `${lerp(34, 10, e)}px ${lerp(46, 14, e)}px ${lerp(40, 10, e)}px rgba(40,24,6,.34)`, filter: under ? `brightness(${1 - 0.25 * under})` : undefined}}>
           <div style={{position: 'absolute', inset: 18, overflow: 'hidden', background: '#000'}}><Vid s={s} from={at[i]} len={(at[i + 1] ?? D) - at[i]} /></div>
           {[[-6, 0, -38], [W - 118, -4, 36]].map(([x, y, r], j) => <div key={j} style={{position: 'absolute', left: x, top: y - 14, width: 150, height: 44, background: 'rgba(233,206,140,.82)', transform: `rotate(${r}deg)`, boxShadow: '0 3px 6px rgba(0,0,0,.18)'}} />)}
