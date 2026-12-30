@@ -10,6 +10,7 @@ import {SceneGallery} from './SceneGallery';
 import {Thumbnail, ThumbnailProps} from './Thumbnail';
 import {ThumbnailAI, ThumbnailAIProps} from './ThumbnailAI';
 import {ThumbnailFilm, ThumbnailFilmProps} from './ThumbnailFilm';
+import {ThumbnailTrio, TrioProps} from './ThumbnailTrio';
 import {ThumbnailWord, ThumbnailWordProps} from './ThumbnailWord';
 import {shortFrames, ShortVideo} from './shorts/ShortVideo';
 import {BoardTest, BoardTestProps, boardPlan} from './BoardTest';
@@ -81,6 +82,7 @@ export const Root: React.FC = () => (
         defaultProps={{variant: 'A'} satisfies ThumbnailAIProps} />
       <Still id="ThumbnailFilm" component={ThumbnailFilm} width={1280} height={720}
         defaultProps={{place: 'thumbs/ep7/city.png', subject: 'thumbs/ep7/zain_court.png', subjectBox: {right: -330, top: -6, height: 740}, lines: [{text: 'ليش', size: 190, x: 330, y: 230}, {text: 'خلّفتوني؟', size: 230, x: 330, y: 430, color: '#FF7A00'}]} satisfies ThumbnailFilmProps} />
+      <Still id="ThumbnailTrio" component={ThumbnailTrio} width={1280} height={720} defaultProps={{men: [], lines: [], clock: {x: 640, y: 360, r: 340}} satisfies TrioProps} />
       <Composition id="ThumbnailWord" component={ThumbnailWord} durationInFrames={1} fps={30} width={1280} height={720}
         defaultProps={{lines: ['الهـــــويّة'], subject: 'brand/poses/thoughtful-anime-avatar-in-black-hoodie.png'} satisfies ThumbnailWordProps} />
     </Folder>
