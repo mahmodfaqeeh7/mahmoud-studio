@@ -1,4 +1,4 @@
-# Ep9: director notes (draft 2, 9 chapters)
+# Ep9: director notes (draft 4, 9 chapters)
 - Format: one human question, three film characters. The question leads; each character is one side of the answer.
 - Thread: THE EMPTY PAGE. Desk notebook -> Walter's empty field -> Ellie's page -> a calendar page that never turns (Feb 2) -> Mahfouz's shaky line -> first line written.
 - Clock runs through the whole episode: 6:58, 7:04, ... 7:05 at the end.
@@ -24,3 +24,10 @@ Chapter 1:
 - study desk scene: 6:58 to 7:04 clock, empty notebook.
 - 46 vs 4: two rows of 100 dots, same dots as c0-1.
 Chapter 6 board: a timeline of ages 15, 30, 45, 55, 65; each person lands on it.
+
+## Draft 4: no length limit, entertainment first (Mahmoud, Dec 30)
+- Running gag: the guy at the desk. 7:04 -> 8:00 tidies the room -> 9:00 looks for music -> 10:00 watches "how to study 8 hours" -> 12:00 writes "tomorrow at seven". Same camera angle every time, only the room changes.
+- NO gag at the end of chapter 4 (Ellie).
+- Payoff: next day it is 7:04 again, and he sits down anyway. Same shot as the first 7:04.
+- Every chapter ends on an open question or a hand-over to the next character.
+- Something new on screen at least every 5 to 8 seconds; boards and film alternate.
