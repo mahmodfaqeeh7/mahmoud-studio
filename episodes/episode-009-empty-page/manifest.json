@@ -1,7 +1,7 @@
 {
   "id": "episode-009-empty-page",
   "title": "ليش ما رح تحقق أحلامك في 2027؟",
-  "status": "research",
+  "status": "script",
   "kinetic": true,
   "fps": 30,
   "width": 1920,
@@ -10,6 +10,3659 @@
   "music": null,
   "script": "script/script.md",
   "videoPriority": [],
-  "scenes": [],
+  "scenes": [
+    {
+      "id": "B01",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-1",
+          "text": "من كل مية شخص اشتركوا بهالنادي، أقل من أربعة ضلوا سنة كاملة بدون ما يقطعوا."
+        }
+      ],
+      "estSeconds": 7.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B02",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-2",
+          "text": "النادي بالبرازيل، والباحثين تابعوا فيه أكتر من خمس آلاف مشترك. أغلبهم اختفوا قبل الشهر التالت."
+        }
+      ],
+      "estSeconds": 7.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B03",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-3",
+          "text": "وتطبيق الرياضة سترافا راح أبعد من هيك. حلّل أكتر من واحد وتلاتين مليون نشاط، ولقى اليوم اللي الناس بتبطّل فيه."
+        }
+      ],
+      "estSeconds": 10,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B04",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-4",
+          "text": "تاني جمعة بالسنة. وسمّوه: يوم المستسلمين… أو بالإنجليزي: Quitter's Day."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B05",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-5",
+          "text": "وهالسنة، بيجي يوم تمانية واحد. نفس اليوم اللي نزل فيه هالفيديو."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B06",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-6",
+          "text": "فليش، على الأغلب، ما رح تحقق أحلامك بالسنة الجديدة؟ الجواب عند تلات شخصيات، من تلات أفلام."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B07",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-7",
+          "text": "واحد حلم كتير. وواحد أجّل كتير. وواحد علق بنفس اليوم، وهو الوحيد اللي تغيّر."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B08",
+      "version": 1,
+      "status": "script",
+      "chapter": "افتتاحية",
+      "lines": [
+        {
+          "id": "c0-8",
+          "text": "أنا محمود. وهون بنفهم سوا القصص اللي بتغيّر عالمنا… ببساطة."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "افتتاحية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B09",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-1",
+          "text": "خلينا نبلّش من باب النادي. بشهر واحد لحاله، بييجي حوالي اتناعش بالمية من كل المشتركين الجداد بالسنة. يعني أكتر من الشهر العادي بكتير."
+        }
+      ],
+      "estSeconds": 11.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B10",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-2",
+          "text": "اشتراك شهر؟ لأ. خلينا نوخد سنة، أوفر. ما هو أنا هالمرّة ناوي."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B11",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-3",
+          "text": "وبدراسة على مشتركين جداد بأمريكا، سألوهم: كم مرّة ناويين تيجوا؟ حكوا: تلات مرات بالأسبوع."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B12",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-4",
+          "text": "أول أسبوع، إجوا مرتين. وبآخر الشهر التاني، مرّة وحدة."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B13",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-5",
+          "text": "ودراسة تانية راقبت تلات نوادي، تلات سنين. ناس بتدفع أكتر من سبعين دولار بالشهر، وبتروح بالمتوسط أربع مرات وشوي."
+        }
+      ],
+      "estSeconds": 9.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B14",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-6",
+          "text": "لو دفعوا عالمرة، كان أرخصلهم. وفي ناس ضلت تدفع أكتر من شهرين، بعد آخر مرّة دخلت فيها النادي."
+        }
+      ],
+      "estSeconds": 9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B15",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-7",
+          "text": "ليش ما لغوا الاشتراك؟ يمكن لأنه الإلغاء معناته تعترف. وطول ما إنت بتدفع، إنت لسا… ناوي."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B16",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-8",
+          "text": "نرجع لسترافا، ويوم المستسلمين. لأنه الرقم إله وجه تاني، وما حدا بيحكي عنه."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B17",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-9",
+          "text": "اللي قطع هداك الأسبوع وهو لسا بيتمرّن، فرصته يضل مكمّل لشهر ستة كانت أعلى بواحد وعشرين بالمية."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B18",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-10",
+          "text": "وهاد مش بس بالنادي. تعال أورجيك شب، وعد حاله يبلّش يدرس اليوم، عالسبعة بالزبط."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B19",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-11",
+          "text": "الساعة ستة وتمانية وخمسين دقيقة. مسك تلفونه لدقيقتين بس. ولما رفع راسه، كانت سبعة وأربع دقايق."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B20",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-12",
+          "text": "فحكى لحاله أشهر جملة بالعالم: خلص، راحت. ببلّش عالتمانية."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B21",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-13",
+          "text": "الكتاب لسا بالشنطة. الطاولة مليانة كاسات. والتلفون جنب إيده، ومفتوح."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B22",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-14",
+          "text": "يعني جهّز الموعد، وما جهّز حاله."
+        }
+      ],
+      "estSeconds": 3,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B23",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-15",
+          "text": "وإحنا بنعمل نفس الإشي، بس بدل الساعة تمانية، بنحكي: الأحد. أول الشهر. بعد رمضان. سنة جديدة."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B24",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-16",
+          "text": "وإذا بدك تتأكد، افتح ملاحظات تلفونك هسا. دوّر على قائمة السنة الماضية. بتلاقيها نفس قائمة هالسنة، بس بتاريخ جديد."
+        }
+      ],
+      "estSeconds": 9.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B25",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-17",
+          "text": "وأنا مش أحسن منك. أول حلقة نزّلتها على هالقناة، صوتها كان سيء، لدرجة إني خبّيتها. بس لو استنيت لحد ما كل إشي يزبط، ما كنت بتسمعني هسا."
+        }
+      ],
+      "estSeconds": 13.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B26",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-18",
+          "text": "وعلى فكرة، إحنا مش أول ناس. بيحكوا إنه البابليين بالعراق، قبل حوالي أربع آلاف سنة، كانوا يوعدوا بأول السنة يرجّعوا الأغراض اللي استعاروها."
+        }
+      ],
+      "estSeconds": 11.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B27",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-19",
+          "text": "يعني من أربع آلاف سنة، وفي حدا مستني يرجعله الفاس."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B28",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-20",
+          "text": "وراس السنة عندهم كان بالربيع. واحد واحد اختاره الرومان بعدين. السما ما بيتغيّر فيها إشي عالساعة طنعش."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B29",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-21",
+          "text": "وخلينا نكون منصفين: التاريخ مش كذبة. الباحثين لقوا إنه البدايات الجديدة فعلًا بتعطينا دفشة."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B30",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-22",
+          "text": "وبدراسة أمريكية تانية، اللي أخدوا قرار براس السنة نجحوا أكتر بكتير من اللي بس كان بدهم يتغيّروا."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B31",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-23",
+          "text": "ستة وأربعين بالمية ضلوا ملتزمين بعد ست شهور، حسب كلامهم. والباقيين؟ أربعة بالمية."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B32",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-24",
+          "text": "بس الدفشة إشي، والمشي إشي تاني."
+        }
+      ],
+      "estSeconds": 3,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B33",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-25",
+          "text": "والشب تبعنا؟ صارت الساعة تمانية. وقبل ما يبلّش، قرر إشي مهم جدًا: لازم يرتّب الغرفة. كلها."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B34",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ١ · تلات مرات بالأسبوع",
+      "lines": [
+        {
+          "id": "c1-26",
+          "text": "خليه يرتّب. وتعال أعرّفك على واحد، بطل بكل معنى الكلمة. بس براسه."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ١ · تلات مرات بالأسبوع"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B35",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-1",
+          "text": "أول شخصية اسمها والتر. من فيلم «الحياة السرية لوالتر ميتي»… أو بالإنجليزي: The Secret Life of Walter Mitty."
+        }
+      ],
+      "estSeconds": 9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B36",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-2",
+          "text": "والتر بيشتغل بمجلة من ستطعش سنة. شغله يحفظ صور ناس تانيين، عم يعيشوا مغامراتهم."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B37",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-3",
+          "text": "معجب بزميلته، ومش قادر يحكي معها. فتح حساب على موقع تعارف، وفي خانة بتسأله: شو عملت بحياتك؟"
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B38",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-4",
+          "text": "والخانة فاضية. احفظ هالصفحة الفاضية، لأنها رح تلحقنا للآخر."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B39",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-5",
+          "text": "وهو واقف يستنى القطار، سرح. وبخياله نط على عمارة قبل ما تنفجر، وطلّع كلب زميلته."
+        }
+      ],
+      "estSeconds": 7.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B40",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-6",
+          "text": "بطل. وبعدها القطار مشي، وهو لسا واقف مكانه."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B41",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-7",
+          "text": "وما تفكّره كسلان. وهو صغير، كان يركب سكيت بورد، وشعره مقصوص قَصّة مجانين. وأبوه أول واحد يشجّعه."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B42",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-8",
+          "text": "بس أبوه مات وعمره سبعطعش سنة. حلق شعره، ولقى شغل، وصار يصرف على البيت."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B43",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-9",
+          "text": "والحلم ما مات. انتقل من حياته، لراسه."
+        }
+      ],
+      "estSeconds": 3.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B44",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-10",
+          "text": "وهون السؤال: إذا الحلم حلو لهالدرجة، ليش ما بيحرّكنا؟"
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B45",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-11",
+          "text": "باحثة نفسية اسمها غابرييل أوتنغن، سألت طلاب قرّبوا يتخرّجوا: قديش بتتخيّلوا حالكم بشغل أحلامكم؟"
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B46",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-12",
+          "text": "ورجعت سألتهم بعد سنتين. اللي تخيّلوا أكتر، قدّموا على شغل أقل. ووصلتهم عروض أقل، ورواتبهم كانت أقل."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B47",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-13",
+          "text": "ودقّق معي: الدراسة صغيرة، وبتورجي علاقة، مش سبب أكيد."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B48",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-14",
+          "text": "بس بتجارب تانية بعدها، لما خلّوا الناس يتخيّلوا إنه كل إشي زبط، طاقتهم نزلت."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B49",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-15",
+          "text": "كأنه الدماغ ارتاح، وحكى: خلص، وصلنا."
+        }
+      ],
+      "estSeconds": 3,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B50",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-16",
+          "text": "يعني لما تحكي لكل الناس عن مشروعك، وتختار اسمه ولونه، بتحس إنك عملت إشي. والصفحة لسا بيضا."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B51",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-17",
+          "text": "وأوتنغن نفسها ما حكت لا تحلموا. حكت: احلم، وبعدها اسأل حالك سؤال مزعج. شو الإشي اللي فيّي أنا، ورح يوقّفني؟"
+        }
+      ],
+      "estSeconds": 10,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B52",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-18",
+          "text": "والتر تغيّر بلحظة وحدة. طيارة هليكوبتر قدّامه، والطيار سكران، وعقله بيحكيله لأ."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B53",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-19",
+          "text": "تخيّل زميلته عم تغنّيله. بس هالمرّة ما ضل واقف. ركض، ونط."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B54",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-20",
+          "text": "نفس الخيال، ونفس الرجل. الفرق الوحيد إنه رجليه تحرّكت."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B55",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-21",
+          "text": "وبعدها بأيام كان نازل على شارع بآيسلندا، على سكيت بورد، زي الولد اللي نسيه من زمان."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B56",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-22",
+          "text": "المهم، صارت الساعة تسعة. الغرفة بتلمع. وصاحبنا بيدوّر على أحسن موسيقى للتركيز. صارله نص ساعة بيدوّر."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B57",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٢ · الرجل اللي عاش براسه",
+      "lines": [
+        {
+          "id": "c2-23",
+          "text": "بس لحظة. إذا هو مأجّلها لبكرا، مين هاد اللي مستنيه بكرا؟ الجواب بيخوّف شوي."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٢ · الرجل اللي عاش براسه"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B58",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
+      "lines": [
+        {
+          "id": "c3-1",
+          "text": "سؤال بسيط: لما نأجّل لبكرا، مين بالزبط اللي رح يشتغل بكرا؟"
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الشخص اللي رح يصحى بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B59",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
+      "lines": [
+        {
+          "id": "c3-2",
+          "text": "إنت بتحكي: أنا. بس دماغك عنده رأي تاني."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الشخص اللي رح يصحى بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B60",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
+      "lines": [
+        {
+          "id": "c3-3",
+          "text": "باحثين بأمريكا صوّروا أدمغة ناس، وهم بيفكّروا بحالهم بعد عشر سنين."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الشخص اللي رح يصحى بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B61",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
+      "lines": [
+        {
+          "id": "c3-4",
+          "text": "وطلع إنه الدماغ بيتعامل مع هداك الشخص تقريبًا زي ما بيتعامل مع إنسان غريب."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الشخص اللي رح يصحى بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B62",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
+      "lines": [
+        {
+          "id": "c3-5",
+          "text": "فلما تحكي ببلّش بكرا، إنت ما أجّلت شغلك. إنت رميته على زلمة ما بتعرفه."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الشخص اللي رح يصحى بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B63",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
+      "lines": [
+        {
+          "id": "c3-6",
+          "text": "وبتفكّره بطل كمان. بيصحى الفجر، ونفسيته منيحة، وما عنده تلفون."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الشخص اللي رح يصحى بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B64",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
+      "lines": [
+        {
+          "id": "c3-7",
+          "text": "ارجع لجماعة النادي. اللي دفع سنة كاملة، ما اشترى رياضة. اشترى نسخة أحسن منه، وعلى أساس هي اللي رح تروح."
+        }
+      ],
+      "estSeconds": 10,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الشخص اللي رح يصحى بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B65",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
+      "lines": [
+        {
+          "id": "c3-8",
+          "text": "يعني إحنا مش بنكذب على الناس براس السنة. إحنا مصدّقين. وهون المشكلة."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الشخص اللي رح يصحى بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B66",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
+      "lines": [
+        {
+          "id": "c3-9",
+          "text": "وصاحبنا، الساعة عشرة، لقى فيديو اسمه: كيف تدرس تمن ساعات بدون ما تتعب. حضره كله. وتعب."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الشخص اللي رح يصحى بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B67",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٣ · الشخص اللي رح يصحى بكرا",
+      "lines": [
+        {
+          "id": "c3-10",
+          "text": "إذا عندك إنت كمان مشروع اسمه جاهز وصفحته فاضية، اشترك بالقناة. لأنه الرجل الجاي ما كان كسلان ولا سرحان، ومع هيك وصل متأخر."
+        }
+      ],
+      "estSeconds": 11.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٣ · الشخص اللي رح يصحى بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B68",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-1",
+          "text": "اسمه كارل. من فيلم كرتون اسمه «فوق»… أو بالإنجليزي: Up."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B69",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-2",
+          "text": "كارل وعد إيلي من وهم صغار: رح آخدك على الشلال اللي بتحلمي فيه."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B70",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-3",
+          "text": "كبروا، وتزوجوا، وصاروا يحطّوا كل قرش زيادة بمرطبان. مرطبان الرحلة."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B71",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-4",
+          "text": "وبعدين بنشر عجل السيارة. كسروا المرطبان."
+        }
+      ],
+      "estSeconds": 3,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B72",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-5",
+          "text": "عبّوه من جديد. انكسرت رجل كارل. وبعدها وقعت شجرة على السقف."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B73",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-6",
+          "text": "وولا مرّة كان القرار غلط. كل مرّة كان في إشي مستعجل أكتر من الحلم."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B74",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-7",
+          "text": "وخلينا نكون واضحين هون. مش كل واحد ما حقق حلمه، قصّر."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B75",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-8",
+          "text": "في ناس بتصرف على بيت كامل. وناس بتدوّر على شغل من سنين. وناس كل ما عبّت المرطبان، انكسر."
+        }
+      ],
+      "estSeconds": 9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B76",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-9",
+          "text": "فإذا حدا حكالك إنه الموضوع بس إرادة، احكيله يحضر أول عشر دقايق من هالفيلم."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B77",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-10",
+          "text": "كارل ما نقصه حب، ولا تعب. نقصه إشي واحد: ولا مرّة الحلم كان إله دور قبل الطوارئ."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B78",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-11",
+          "text": "وهيك بيضيع العمر. مش بقرار كبير، بكلمة صغيرة: بعدين."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B79",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-12",
+          "text": "وبيوم، كارل صحي وشعره أبيض. اشترى التذاكر، وخبّاها يفاجئها فيهم."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B80",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-13",
+          "text": "وعلى نفس التلة اللي بيطلعوها من زمان، إيلي ما قدرت تكمّل الطلعة."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B81",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-14",
+          "text": "التذاكر كانت بإيده. والوقت كان خلص."
+        }
+      ],
+      "estSeconds": 3,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B82",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-15",
+          "text": "«بعدين» هي الموعد الوحيد اللي ما إله تاريخ."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B83",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-16",
+          "text": "بعدها كارل ضل لحاله بالبيت. وكرسيها جنبه، فاضي."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B84",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-17",
+          "text": "وعلى الرف دفتر إيلي القديم، وفيه صفحة ما قدر يفتحها. رح نرجعلها بالآخر."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B85",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٤ · المرطبان",
+      "lines": [
+        {
+          "id": "c4-18",
+          "text": "طيب، وشو بيصير لإنسان ما عنده «بعدين» أصلًا؟"
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٤ · المرطبان"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B86",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-1",
+          "text": "تخيّل إنه السنة الجديدة ما بتيجي. ولا الأحد، ولا أول الشهر. ولا حتى بكرا."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B87",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-2",
+          "text": "هاد اللي صار مع فِل، من فيلم «يوم المرموط»… أو بالإنجليزي: Groundhog Day."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B88",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-3",
+          "text": "فِل مذيع طقس، شايف حاله على الكل. راح يغطّي احتفال بقرية صغيرة، ونام ليلته هناك."
+        }
+      ],
+      "estSeconds": 7.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B89",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-4",
+          "text": "الساعة ستة الصبح، اشتغل الراديو. نفس الأغنية، ونفس الناس، ونفس اليوم. اتنين شباط."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B90",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-5",
+          "text": "واليوم اللي بعده؟ اتنين شباط. وبعده؟ اتنين شباط."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B91",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-6",
+          "text": "بالأول انبسط. أكل، ولعب، وسرق، وضحك على الناس. لأنه ما في بكرا يحاسبه."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B92",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-7",
+          "text": "وبعدين كل إشي فقد طعمه، ويئس. كل صبح بيصحى، وكأنه ما عمل إشي مبارح."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B93",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-8",
+          "text": "وبليلة، قعد مع اتنين من أهل القرية وسألهم: شو بتعملوا لو علقتوا بنفس المكان، وكل يوم زي اللي قبله، وما في إشي بتعملوه بيفرق؟"
+        }
+      ],
+      "estSeconds": 12,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B94",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-9",
+          "text": "واحد منهم طلّع فيه، وحكاله: هاي حياتي بالزبط."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B95",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-10",
+          "text": "وهون الفيلم بطّل عن فِل. منبّه، ودوام، وتلفون، ونوم. وبتصحى، وكأنه حدا كبس على زر الإعادة."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B96",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-11",
+          "text": "إحنا بنضحك على فِل لأنه علقان بيوم واحد. وفي ناس عم تعيد نفس السنة من عشر سنين."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B97",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-12",
+          "text": "ركّز بهاي: فِل معه وقت أكتر من أي إنسان. وما نفعه بإشي."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B98",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-13",
+          "text": "يعني المشكلة عمرها ما كانت الوقت."
+        }
+      ],
+      "estSeconds": 3,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B99",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-14",
+          "text": "وبيوم، سمع موسيقى بيانو على الراديو. فراح دق باب معلمة بيانو، وبلّش من الصفر."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B100",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-15",
+          "text": "عزفه كان بيوجّع الراس. ورجع تاني يوم. واليوم اللي بعده."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B101",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-16",
+          "text": "والمعلمة كل مرّة بتفكّرها أول حصة، لأنها ما بتتذكّره. لحد ما بيوم سمعته، واستغربت: متأكد هاي أول حصة؟"
+        }
+      ],
+      "estSeconds": 9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B102",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-17",
+          "text": "ما حدا شاف تعبه. ولا حدا صفّقله على الطريق. بس إيديه كانت بتتذكّر."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B103",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-18",
+          "text": "تعلّم يعزف، وينحت التلج، ويحكي فرنسي. وصار يلحق يساعد كل واحد محتاج بالقرية."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B104",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-19",
+          "text": "إلا واحد. ختيار فقير بالشارع، كان يموت بنفس الليلة. فِل جرّب كل إشي عشان ينقذه. وما قدر."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B105",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-20",
+          "text": "وهون فهم درس تاني: في إشي مش بإيدك، مهما صار معك وقت. بس اللي بإيدك، ما إلك عذر فيه."
+        }
+      ],
+      "estSeconds": 9.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B106",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-21",
+          "text": "وصار يصحى كل يوم، بنفس الساعة وبنفس الغرفة. بس إنسان تاني."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B107",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-22",
+          "text": "التاريخ ما تغيّر ولا مرّة. هو اللي تغيّر."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B108",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-23",
+          "text": "وصاحبنا؟ الساعة طنعش بالليل. تعب من كتر ما جهّز حاله. فتح الدفتر أخيرًا، وكتب أول جملة: بكرا، عالسبعة."
+        }
+      ],
+      "estSeconds": 9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B109",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٥ · الرجل اللي ما عنده بكرا",
+      "lines": [
+        {
+          "id": "c5-24",
+          "text": "شفت؟ حتى هو عنده يوم بيعيد حاله. بس بدون بيانو."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٥ · الرجل اللي ما عنده بكرا"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B110",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-1",
+          "text": "ممكن تحكيلي: هاي أفلام يا محمود. طيب خذ واحد من عنا."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B111",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-2",
+          "text": "نجيب محفوظ. ضل موظف حكومة لحد ما تقاعد، ويكتب بالليل، بعد الدوام."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B112",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-3",
+          "text": "يعني الرجل اللي أخد نوبل، ما استنى يفضى."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B113",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-4",
+          "text": "وبسنة ألف وتسعمية وأربعة وتسعين، وعمره فوق التمانين، انطعن برقبته. وعصب إيده اليمين انضرب، الإيد اللي بيكتب فيها."
+        }
+      ],
+      "estSeconds": 9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B114",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-5",
+          "text": "رجع من المستشفى يمرّن إيده نص ساعة كل يوم. شهور، وبعدها سنين. وخطّه كان زي خط ولد بأول صف."
+        }
+      ],
+      "estSeconds": 9.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B115",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-6",
+          "text": "ولما قدر يكتب، كان مسموحله نص ساعة باليوم بس."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B116",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-7",
+          "text": "وبهالنص ساعة، كتب أكتر من سبعين قصة قصيرة."
+        }
+      ],
+      "estSeconds": 4,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B117",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-8",
+          "text": "وإحنا بنأجّل شهر كامل، لأنه الساعة صارت سبعة وأربع دقايق."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B118",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-9",
+          "text": "بس يمكن إنت بتحكي هسا: يا محمود، راحت عليّ. كان لازم أبلّش من زمان."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B119",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-10",
+          "text": "طيب. في ولد عمره خمسطعش سنة، كان يجلي صحون بمطعم اسمه دينيز. وبعدها صار يلمّ الطاولات."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B120",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-11",
+          "text": "بعد خمسطعش سنة، قعد بفرع تاني من نفس المطعم، مع اتنين صحابه، وخطّطوا لشركة. الشركة اسمها إنفيديا."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B121",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-12",
+          "text": "هاد جنسن هوانغ. واليوم، جزء كبير من الذكاء الاصطناعي بالعالم ماشي على رقاقاته."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B122",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-13",
+          "text": "طيب، ومين بيصنعله هالرقاقات؟ شركة تايوانية اسمها تي إس إم سي. ومؤسسها موريس تشانغ، بلّشها وعمره خمسة وخمسين."
+        }
+      ],
+      "estSeconds": 9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B123",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-14",
+          "text": "بعد ما قضّى عمره بشركة تانية، ولما إجا دور المنصب الكبير، عدّوا عنه."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B124",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-15",
+          "text": "والختيار اللي على علب كنتاكي؟ بعمر الخمسة وستين انجبر يبيع مطعمه بخسارة، وضل عايش على راتب ضمان: مية وخمس دولارات بالشهر."
+        }
+      ],
+      "estSeconds": 10.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B125",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-16",
+          "text": "حط طنجرة ضغط بسيارته، وصار يلف على المطاعم يبيعهم خلطته. وبعد أقل من عشر سنين، صاروا أكتر من ستمية فرع."
+        }
+      ],
+      "estSeconds": 10,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B126",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-17",
+          "text": "وباحثين حسبوا أعمار مؤسسي أسرع الشركات نموًا بأمريكا. المتوسط؟ خمسة وأربعين سنة."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B127",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-18",
+          "text": "بس خليني أكون صريح معك. هدول اللي سمعنا قصصهم. وفي كتير جرّبوا، وما زبطت."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B128",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-19",
+          "text": "وولا واحد فيهم بلّش من الصفر. تشانغ كان وراه تلاتين سنة خبرة. والكولونيل كان يطبخ من سنين. كل يوم قبلها كان محسوب."
+        }
+      ],
+      "estSeconds": 11,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B129",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-20",
+          "text": "فإذا بلّشت اليوم، إنت مش متأخر. بس لو بلّشت مبارح، كان أحسن. ولو استنيت لبكرا، بيصير اليوم هو مبارح."
+        }
+      ],
+      "estSeconds": 9.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B130",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-21",
+          "text": "وتذكّر كارل. في أحلام بتستناك. وفي ناس… ما بتستنى."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B131",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-22",
+          "text": "والنبي عليه الصلاة والسلام علّمنا إنه أحب الأعمال لربنا اللي بندوم عليه، حتى لو كان قليل."
+        }
+      ],
+      "estSeconds": 8,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B132",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٦ · راحت عليّ؟",
+      "lines": [
+        {
+          "id": "c6-23",
+          "text": "قليل ودايم. مش كتير، ومرّة بالسنة."
+        }
+      ],
+      "estSeconds": 3,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٦ · راحت عليّ؟"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B133",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-1",
+          "text": "نرجع لصاحبنا على الطاولة. شو كان ناقصه؟ مش إرادة، ولا موعد أحسن."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B134",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-2",
+          "text": "بتجربة على ميتين وتمانية وأربعين طالب، مجموعة سمعت كلام تحفيزي عن الرياضة. تحمّسوا كتير، وما تحرّكوا أكتر من غيرهم."
+        }
+      ],
+      "estSeconds": 9.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B135",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-3",
+          "text": "ومجموعة تانية كتبت جملة وحدة زيادة: أي يوم، وأي ساعة، ووين بالزبط."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B136",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-4",
+          "text": "واحد وتسعين بالمية منهم حكوا إنهم تمرّنوا. ومن جماعة التحفيز لحاله، خمسة وتلاتين."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B137",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-5",
+          "text": "هاي تجربة وحدة، وعلى كلامهم هم. بس عشرات التجارب بعدها مشيت بنفس الاتجاه."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B138",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-6",
+          "text": "طيب، وإذا ضاع يوم؟ إذا صارت سبعة وأربع دقايق؟"
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B139",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-7",
+          "text": "باحثين بلندن تابعوا ستة وتسعين شخص، كل واحد بيحاول يثبّت عادة جديدة. بالمتوسط، احتاجوا ستة وستين يوم لحد ما صارت لحالها."
+        }
+      ],
+      "estSeconds": 10.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B140",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-8",
+          "text": "مش واحد وعشرين يوم، زي ما بيحكوا عالإنترنت. وفي ناس احتاجت أكتر بكتير."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B141",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-9",
+          "text": "بس الأهم من الرقم: اللي ضاع عليه يوم واحد، ما خرب عليه إشي. كمّل، والعادة ركبت عادي."
+        }
+      ],
+      "estSeconds": 8.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B142",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-10",
+          "text": "يعني سبعة وأربع دقايق عمرها ما كانت المشكلة. المشكلة كانت كلمة: خلص، راحت."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B143",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-11",
+          "text": "فخلينا نعطي صاحبنا فرصة تانية. نفس الليلة، ونفس الطاولة."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B144",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-12",
+          "text": "قبل ما ينام، حط الكتاب مفتوح على الصفحة. والتلفون نام بغرفة تانية. لأول مرّة من سنين، ناموا منفصلين."
+        }
+      ],
+      "estSeconds": 9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B145",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-13",
+          "text": "وما كتب بدي أدرس السنة. كتب: بعد العشا، على هالطاولة، صفحة وحدة."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B146",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-14",
+          "text": "صفحة وحدة إشي بيضحّك، صح؟ عشان هيك ما في إشي بخوّف فيها."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B147",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-15",
+          "text": "فالساعة بتنفع، لما يكون وراها مكان، وكتاب مفتوح، وأول خطوة جاهزة."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B148",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٧ · سبعة وأربع دقايق",
+      "lines": [
+        {
+          "id": "c7-16",
+          "text": "لا تجهّز السنة. جهّز أول دقيقتين."
+        }
+      ],
+      "estSeconds": 3,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٧ · سبعة وأربع دقايق"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B149",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-1",
+          "text": "بقي نسكّر الصفحات اللي فتحناها."
+        }
+      ],
+      "estSeconds": 2.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B150",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-2",
+          "text": "والتر لقى المصوّر اللي كان يدوّر عليه، فوق بجبال أفغانستان، عم يستنى نمر التلج. حيوان شبه مستحيل ينشاف."
+        }
+      ],
+      "estSeconds": 9,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B151",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-3",
+          "text": "والنمر طلع. والمصوّر… ما أخد الصورة. حكى إنه أحيانًا بيحب يعيش اللحظة وبس."
+        }
+      ],
+      "estSeconds": 6.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B152",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-4",
+          "text": "والتر، بآخر الفيلم، شاف حاله على غلاف المجلة. مش وهو ناطط من طيارة. وهو قاعد برّا المبنى، بيشتغل شغله العادي."
+        }
+      ],
+      "estSeconds": 10,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B153",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-5",
+          "text": "وفِل صحي على صوت جديد بالراديو. أخيرًا، تلاتة شباط."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B154",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-6",
+          "text": "وكارل؟ ربط بيته ببالونات، وطار فيه لحد الشلال. وصل للحلم اللي استناه عمر كامل. وقعد على كرسيه… وما حس بإشي."
+        }
+      ],
+      "estSeconds": 10,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B155",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-7",
+          "text": "لأنه وصل المكان، بس الشخص اللي حلم معه مش هون."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B156",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-8",
+          "text": "وهناك، فتح دفتر إيلي على الصفحة اللي كان مفكّرها فاضية. مكتوب عليها: أشياء رح أعملها."
+        }
+      ],
+      "estSeconds": 7.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B157",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-9",
+          "text": "ولقاها مليانة. صورهم سوا، يوم ورا يوم، لحد ما كبروا وهم قاعدين جنب بعض."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B158",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-10",
+          "text": "وتركتله بآخرها: شكرًا على المغامرة. هسا، روح عيش وحدة جديدة."
+        }
+      ],
+      "estSeconds": 5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B159",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-11",
+          "text": "ففي أحلام لازم نبلّش فيها. وفي أحلام إحنا عايشينها، وما انتبهنا."
+        }
+      ],
+      "estSeconds": 5.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B160",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-12",
+          "text": "وإنت؟ شو الإشي اللي صارلك سنين بتحكي عنه «بعدين»؟ اكتبلي ياه بالتعليقات."
+        }
+      ],
+      "estSeconds": 6,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B161",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-13",
+          "text": "وإذا حبيت نفهم حالنا من شخصيات الأفلام، اشترك بالقناة."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B162",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-14",
+          "text": "وضل صاحبنا. تاني يوم، الساعة سبعة بالزبط… أمه نادت عليه. ولما رجع، طلّع عالساعة."
+        }
+      ],
+      "estSeconds": 7,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B163",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-15",
+          "text": "سبعة وأربع دقايق."
+        }
+      ],
+      "estSeconds": 1.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B164",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-16",
+          "text": "نفس الأربع دقايق اللي مبارح ضيّعت عليه اليوم كله."
+        }
+      ],
+      "estSeconds": 4.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B165",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-17",
+          "text": "قعد. وكتب أول سطر."
+        }
+      ],
+      "estSeconds": 2,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    },
+    {
+      "id": "B166",
+      "version": 1,
+      "status": "script",
+      "chapter": "الفصل ٨ · الصفحة الفاضية",
+      "lines": [
+        {
+          "id": "c8-18",
+          "text": "Peace."
+        }
+      ],
+      "estSeconds": 0.5,
+      "visual": {
+        "type": "remotion",
+        "component": "TitleCard",
+        "props": {
+          "title": "الفصل ٨ · الصفحة الفاضية"
+        }
+      },
+      "transition": "fade",
+      "history": []
+    }
+  ],
   "shorts": []
 }
