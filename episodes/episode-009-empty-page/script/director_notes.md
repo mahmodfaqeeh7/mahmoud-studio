@@ -31,3 +31,8 @@ Chapter 6 board: a timeline of ages 15, 30, 45, 55, 65; each person lands on it.
 - Payoff: next day it is 7:04 again, and he sits down anyway. Same shot as the first 7:04.
 - Every chapter ends on an open question or a hand-over to the next character.
 - Something new on screen at least every 5 to 8 seconds; boards and film alternate.
+
+## Built (Dec 30, before the voice)
+- src/motion/Ep9.tsx: hook, gym, visits, swipe, fork, excuses, notes, first episode, axe, 46 vs 4, PageCard, Ep9Desk. Look: one ruled notebook page, navy ink, one orange.
+- tools/blender/build_desk.py: 10 desk plates, same camera, only the clock and the desk change.
+- After the voice: run storyboard/build_storyboard.py (NOT run on the pushed manifest yet, so it can't conflict with the voice commit), then check every cue.

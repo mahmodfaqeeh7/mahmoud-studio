@@ -1,0 +1,42 @@
+"""Ep9 storyboard. Run: python episodes/episode-009-empty-page/storyboard/build_storyboard.py  (keeps audio and word timings).
+Done: hook + chapter 1 + every desk beat. The rest is a plain page card until the film clips are in inbox/ep9."""
+import json, pathlib, collections
+EP = 'episode-009-empty-page'
+MAN = pathlib.Path(__file__).resolve().parents[3] / 'episodes' / EP / 'manifest.json'
+R = lambda c, **p: {'type': 'remotion', 'component': c, 'props': {k: v for k, v in p.items() if v is not None}}
+P = lambda line, hi=None, sub=None: R('PageCard', line=line, highlight=hi, sub=sub)
+D = lambda states, line=None, hi=None, frm=None, **k: R('Ep9Desk', states=[s if isinstance(s, list) else [s] for s in ([states] if isinstance(states, str) else states)], line=line, highlight=hi, **{'from': frm}, **k)
+B = {
+ ('c0-1', 'c0-2', 'c0-3', 'c0-4', 'c0-5'): R('Ep9Hook'),
+ ('c0-6',): P('ليش ما رح تحقق أحلامك بالسنة الجديدة؟', 'ليش'),
+ ('c0-7',): P('حلم… أجّل… علق', 'علق', 'تلات شخصيات، من تلات أفلام'),
+ ('c0-8',): R('Intro'),
+ ('c1-1', 'c1-2'): R('Ep9Gym'), ('c1-3', 'c1-4'): R('Ep9Visits'), ('c1-5', 'c1-6', 'c1-7'): R('Ep9Swipe'), ('c1-8', 'c1-9'): R('Ep9Fork'),
+ ('c1-10',): D('s0658', 'اليوم، عالسبعة بالزبط', 'بالزبط', 'اليوم'),
+ ('c1-11',): D(['s0658', ['s0704', 'سبعة']], focus=[['تلفونه', 1330, 780, 1.75], ['رفع', 1560, 610, 1.6]]),
+ ('c1-12',): D('s0704', 'خلص، راحت. ببلّش عالتمانية', 'عالتمانية', 'خلص'),
+ ('c1-13',): D('s0704', focus=[['الكتاب', 220, 560, 1.75], ['الطاولة', 1420, 740, 1.55], ['والتلفون', 1330, 800, 2.3]]),
+ ('c1-14',): D('s0704', 'جهّز الموعد… وما جهّز حاله', 'حاله'),
+ ('c1-15',): R('Ep9Excuses'), ('c1-16',): R('Ep9Notes'),
+ ('c1-17',): R('Ep9First'),
+ ('c1-18', 'c1-19'): R('Ep9Axe'), ('c1-20',): P('واحد واحد؟ ناس اختاروه', 'اختاروه'), ('c1-21',): P('البداية الجديدة بتعطيك دفشة', 'دفشة'),
+ ('c1-22', 'c1-23'): R('Ep9Stay'), ('c1-24',): P('الدفشة إشي… والمشي إشي تاني', 'والمشي'),
+ ('c1-25',): D('s0800', 'أول إشي… يرتّب الغرفة. كلها', 'كلها', 'لازم'), ('c1-26',): P('بطل بكل معنى الكلمة', 'بطل', 'بس براسه'),
+ ('c2-22',): D('s0900', 'أحسن موسيقى للتركيز', 'للتركيز', 'أحسن'), ('c3-9',): D('s1000', 'حضره كله. وتعب', 'وتعب', 'حضره'),
+ ('c5-23',): D('s1200', 'بكرا، عالسبعة', 'بكرا', 'بكرا', write='بكرا', focus=[['فتح', 1080, 700, 1.25]]), ('c7-1',): D('s0704', 'شو كان ناقصه؟', 'ناقصه'),
+ ('c7-12',): D('ready', focus=[['الكتاب', 660, 800, 1.6], ['والتلفون', 960, 540, 1.06]]), ('c8-14', 'c8-15', 'c8-16'): D(['next0', ['next', 'وأربع']], 'سبعة وأربع دقايق', 'دقايق', 'وأربع'), ('c8-17', 'c8-18'): D(['next', ['next5', 'قعد']], write='وكتب', focus=[['وكتب', 1230, 800, 1.7]]),
+}
+m = json.loads(MAN.read_text(encoding='utf-8')); old = {l['id']: l for s in m['scenes'] for l in s['lines']}; chap = {l['id']: s['chapter'] for s in m['scenes'] for l in s['lines']}
+for l in old.values():   # voice spellings -> script spelling
+    tok = l['text'].split()
+    if l.get('words') and len(tok) == len(l['words']):
+        for w, x in zip(l['words'], tok): w['text'] = x
+first = {k[0]: k for k in B}; ids = list(old); beats = []; i = 0
+while i < len(ids):
+    k = first.get(ids[i])
+    if k: assert tuple(ids[i:i + len(k)]) == k, k; beats.append((k, B[k])); i += len(k)
+    else: t = old[ids[i]]['text']; beats.append(((ids[i],), {**P(t.split('.')[0][:60]), 'plan': 'film clip or graphic, still to build'})); i += 1
+m['scenes'] = [{'id': f'B{n:02d}', 'version': 1, 'status': 'storyboard', 'chapter': chap[ls[0]], 'lines': [old[x] for x in ls], 'estSeconds': round(sum(len(old[x]['text'].split()) for x in ls) / 2.3, 1), 'visual': v, 'transition': 'fade', 'history': []} for n, (ls, v) in enumerate(beats, 1)]
+beat = {l['id']: s['id'] for s in m['scenes'] for l in s['lines']}; m['introAfter'] = beat['c0-7']; m['status'] = 'storyboard'; m['kinetic'] = True
+MAN.write_text(json.dumps(m, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+print(len(m['scenes']), 'beats', dict(collections.Counter(s['visual']['component'] for s in m['scenes'])), '| to build:', sum('plan' in s['visual'] for s in m['scenes']))
