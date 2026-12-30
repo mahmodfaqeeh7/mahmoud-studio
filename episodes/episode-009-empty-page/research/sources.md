@@ -25,3 +25,17 @@
 - When/where plans across 94 tests (Gollwitzer and Sheeran 2006): siliconcanals.com
 - Groundhog Day: the question to the two men and the answer: ktvz.com (CNN). Paraphrased, no quote.
 - Up: he reaches the falls, sits in the grey house, opens the book: pluggedin.com
+
+## Added for draft 3 (Dec 30): gym, Strava, late starters
+- Hook: one gym in Rio de Janeiro, 5,240 members, 2005 to 2014: 63% dropped out before month 3, under 4% stayed over 12 months without a break. Sperandei, Vieira, Reis 2016, J Sci Med Sport, PubMed 26874647 (via ainora.lt, fitchef.com, getfitcraft.com). LIMIT: one gym, unsupervised, "continuous activity"; a Norwegian study found far more people still exercising (37%). Script names the place.
+- January = about 12% of yearly new memberships (IHRSA, trade body) vs 8.3% for an even month: witn.com 2023/12/28.
+- New members plan 3 visits a week; 2 in week one; 1 by the end of month two (US gym, randomised trial): PMC5899425.
+- >$70 a month, 4.3 visits, $10 pass cheaper; about 2.3 months between last visit and cancelling: DellaVigna and Malmendier 2006, NBER w10819. Similar pay-per-visit result in the first year of ANNUAL contracts. Why they do not cancel is our reading («يمكن»).
+- NOT FOUND: a clean comparison of 3-month vs 6-month vs yearly members. In the 2006 study yearly members actually went more often in the first months.
+- Strava: 2018 analysis, 31.5M activities, second Friday = Jan 8, 2027. Newer Strava x Runna data says second Tuesday = Jan 12; those active past it were 21% more likely to still upload in June: endurance.biz 2026.
+- Line c0-5 is only true if the video is published on Jan 8.
+- Huang: Denny's dishwasher at 15 (Portland), planned Nvidia at a San Jose Denny's in 1993 at 30: blogs.nvidia.com, nbcmiami.com.
+- Chang: founded TSMC in 1987 at 55, after being passed over at Texas Instruments: tatlerasia.com, aol.com, caixinglobal.com (TSMC makes Nvidia's chips).
+- Sanders: restaurant sold at a loss in 1956 (65 or 66), $105 a month, first franchise already in 1952, 600+ by 1964: smithsonianmag.com, guideposts.org, fourweekmba.com, aap.com.au (debunks the "started at 65 from nothing" version).
+- Average founder age of the fastest-growing 1 in 1,000 US start-ups = 45: nber.org w24489.
+- Cut in draft 3: Babylonians, thesis planning study, snow leopard.

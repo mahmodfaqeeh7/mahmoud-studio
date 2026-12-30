@@ -8,3 +8,19 @@
 - Hadith on screen in full (VerseCard), no texture or morph.
 - Thumbnail idea: clock at 7:04 + «ببلّش بكرا».
 - Next film episode (12 Angry Men) becomes Ep10, Jan 15.
+
+## Draft 3: motion graphics for the hook and chapter 1 (Mahmoud asked for more boards)
+Hook (all one continuous board, paper style, no cuts to black):
+1. c0-1: 100 small people walk into a gym door; 96 fade one by one, 3 or 4 stay orange.
+2. c0-2: a calendar strip; the crowd thins to 37% before month 3.
+3. c0-3/4: the strip becomes an activity line (heartbeat look), climbs, then drops; the drop gets a circle.
+4. c0-5: the circle becomes a wall-calendar page: Friday 8.
+Chapter 1:
+- c1-1: 12 bars, January taller. c1-2: contract being signed (year / month boxes).
+- c1-3/4: "3" planned, then 2, then 1: gym bags taken off a hook.
+- c1-5/6: a card swiped 4 times, money keeps leaving after the last swipe.
+- c1-7: the word «ناوي» as a stamp.
+- c1-8/9: same line as the hook, now two paths after the drop; one goes on to June (+21%).
+- study desk scene: 6:58 to 7:04 clock, empty notebook.
+- 46 vs 4: two rows of 100 dots, same dots as c0-1.
+Chapter 6 board: a timeline of ages 15, 30, 45, 55, 65; each person lands on it.
