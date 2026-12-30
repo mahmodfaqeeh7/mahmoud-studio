@@ -6,11 +6,12 @@ Usage:  python tools/get_clips.py episode-009-empty-page [--only=up_book,gd_pian
 Reads episodes/<id>/media/downloads.json. Each item has a direct "url", or a "search" (first short match wins).
 Files already there are skipped. --again replaces them with the NEXT search match (for a wrong video).
 """
-import json, shutil, subprocess, sys
+import json, re, shutil, subprocess, sys, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP = r"reaction|recap|review|parody|lego|tutorial|karaoke|cover|full movie|explained|analysis|sheet music|slowed|lyrics"
+PAUSE = 40   # seconds between downloads: asking fast is what triggers YouTube's bot check
 
 
 def ytdlp():
@@ -38,18 +39,35 @@ def main():
         if f.exists() and not again: got.append(n); print(f'= {n} (already there)'); continue
         tmp = out / f'{n}.new.mp4'
         tmp.unlink(missing_ok=True)
-        cmd = [*yt, '--no-playlist', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/b', '--merge-output-format', 'mp4', '--remux-video', 'mp4',
-               '--no-simulate', '--print', 'before_dl:   %(title)s [%(duration_string)s] %(webpage_url)s', '-o', str(out / f'{n}.new.%(ext)s')]
-        if 'url' in it: cmd += [it['url']]
-        else:
-            cmd += ['--max-downloads', '1', '--download-archive', str(seen),
-                    '--match-filters', f"duration>?12 & duration<?{it.get('max', 480)} & title!~='(?i){SKIP}'", f"ytsearch8:{it['search']}"]
-        print(f"\n> {n}: {it['need']}")
-        subprocess.run(cmd)
-        if tmp.exists(): tmp.replace(f); got.append(n)
-        else: bad.append(n)
+        print(f"\n> {n}: {it['need']}", flush=True)
+        if 'url' in it: url = it['url']
+        else:   # search only reads the result list; then ONE video is opened, not eight
+            old = set(seen.read_text(encoding='utf-8').split()) if seen.exists() else set()
+            q = subprocess.run([*yt, '--flat-playlist', '--no-warnings', '--print', '%(id)s\t%(duration)s\t%(title)s', f"ytsearch12:{it['search']}"], capture_output=True, text=True, encoding='utf-8', errors='replace')
+            url = None
+            for row in q.stdout.splitlines():
+                vid, dur, title = (row.split('\t', 2) + ['', ''])[:3]
+                try: d = float(dur)
+                except ValueError: continue
+                if vid in old or not 12 < d < it.get('max', 480) or re.search(SKIP, title, re.I): continue
+                url = f'https://www.youtube.com/watch?v={vid}'; break
+            if not url: bad.append(n); print('  no match found'); continue
+        p = subprocess.run([*yt, '--no-playlist', '--no-warnings', '-f', 'bv*[height<=1080]+ba/b[height<=1080]/b', '--merge-output-format', 'mp4', '--remux-video', 'mp4',
+                            '--no-simulate', '--print', 'before_dl:   %(title)s [%(duration_string)s] %(webpage_url)s', '-o', str(out / f'{n}.new.%(ext)s'), url],
+                           stderr=subprocess.PIPE, text=True, encoding='utf-8', errors='replace')
+        if tmp.exists():
+            tmp.replace(f); got.append(n)
+            if 'search' in it: seen.open('a', encoding='utf-8').write(url.split('=')[-1] + '\n')
+            print('  saved'); time.sleep(PAUSE); continue
+        bad.append(n)
+        if 'not a bot' in p.stderr:   # YouTube asked us to stop, so we stop. No retry loop, no account cookies.
+            print('  YouTube is asking for a pause. Stopping here.')
+            print('  Wait a few hours, then run the same command: it continues from here.')
+            break
+        print('  ' + (p.stderr.strip().splitlines() or ['failed'])[-1][:200])
     print(f'\nDone: {len(got)} ok' + (f" · MISSING: {', '.join(bad)}" if bad else ''))
-    if bad: print('Send me this list. Try once more with:  python -m pip install -U yt-dlp')
+    left = [i['name'] for i in spec['items'] if not (out / (i['name'] + '.mp4')).exists()]
+    print('Still needed: ' + (', '.join(left) or 'nothing, all here'))
 
 
 main()
