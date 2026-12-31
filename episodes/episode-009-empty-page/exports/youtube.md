@@ -28,6 +28,8 @@ Video: `out/episode-009.mp4` (~17:00) · Subtitles: `subtitles.ar.srt`
 
 📚 المصادر بالتعليق المثبّت.
 
+📷 الصور (Wikimedia Commons): NVIDIA Headquarters، Coolcaesar، CC BY-SA 4.0 · TSMC logo on Taichung factory building، Briáxis F. Mendes، CC BY-SA 4.0 · KFC signs Old and New، Brent Moore، CC BY 2.0
+
 وإنت؟ شو الإشي اللي صارلك سنين بتحكي عنه «بعدين»؟
 
 #أهداف_2027 #التسويف #تطوير_الذات

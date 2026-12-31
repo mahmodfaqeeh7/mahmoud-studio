@@ -75,7 +75,7 @@ export const Ep9Hook: React.FC = () => {
 /** January against an ordinary month, then the contract «سنة، أوفر» */
 export const Ep9Gym: React.FC = () => {
   const cue = useCue(), f = useCurrentFrame(), jan = cue('اتناعش') - 5, usual = cue('العادي') - 6, c = cue('اشتراك') - 10, yr = cue('سنه') - 3, sure = cue('ناوي') - 4;
-  const up = go(f, c, 18, outBack), H = (i: number) => (i ? lerp(250, 258, r01(i)) : 372), tick = go(f, yr, 8), no = cue('لا') - 3;
+  const up = go(f, c, 18, outBack), H = (i: number) => (i ? lerp(250, 258, r01(i)) : 372), tick = go(f, yr, 8), no = cue('لا') - 3, g3 = cue('بشهر') - 4;
   return (
     <AbsoluteFill><Paper />
       <svg width={1920} height={1080} style={{position: 'absolute'}}>
@@ -85,7 +85,8 @@ export const Ep9Gym: React.FC = () => {
           <T x={300} y={770 - 372 - 30} s={92} en fill={DEEP} o={go(f, jan + 6, 8)}>12%</T><T x={1000} y={450} s={54} fill="#5B6680" o={go(f, usual + 6, 10)}>الشهر العادي: حوالي 8%</T>
         </g>
       </svg>
-      {f < c + 6 && <div style={{opacity: 1 - go(f, c - 2, 8)}}><Say text="المشتركين الجداد كل شهر" y={170} size={84} hi="الجداد" /></div>}
+      {f < c + 6 && f > g3 && <div style={{opacity: 1 - go(f, c - 2, 8)}}><Say text="المشتركين الجداد كل شهر" y={170} size={84} from={g3 + 6} hi="الجداد" /></div>}
+      {f < g3 + 14 && <AbsoluteFill style={{overflow: 'hidden', transform: `translateX(${go(f, g3, 14, (t) => t * t) * 1920}px)`}}><Img src={staticFile(`${DIR}/gym.jpg`)} style={{width: '100%', height: '100%', transform: `scale(${1.16 - 0.1 * go(f, 0, g3 + 14, (t) => t)}) translateX(${-1.6 + 2.4 * go(f, 0, g3 + 14, (t) => t)}%)`}} /></AbsoluteFill>}
       {up > 0 && <div dir="rtl" style={{position: 'absolute', left: 960, top: 500, width: 900, height: 700, transform: `translate(-50%,-50%) translateY(${(1 - up) * 900}px) rotate(${lerp(9, -2.5, up)}deg)`, background: '#FFFDF6', borderRadius: 18, boxShadow: '12px 18px 0 rgba(11,21,48,.24)', fontFamily: F.ar, color: INK, padding: '44px 64px'}}>
         <div style={{fontSize: 66, fontWeight: 900, borderBottom: `6px solid ${INK}`, paddingBottom: 12}}>عقد اشتراك · النادي</div>
         {[['شهر', '', no], ['سنة', 'أوفر!', yr]].map(([t, s, a], i) => <div key={i} style={{display: 'flex', alignItems: 'center', gap: 30, marginTop: 30, fontSize: 78, fontWeight: 900, opacity: i ? 1 : 1 - 0.6 * go(f, a as number, 8)}}><svg width={86} height={86} viewBox="0 0 86 86"><rect x={7} y={7} width={72} height={72} rx={12} fill="none" stroke={INK} strokeWidth={7} />{i === 1 && <path d="M 18,44 L 38,64 L 74,12" fill="none" stroke={C.orange} strokeWidth={13} strokeLinecap="round" strokeLinejoin="round" pathLength={1} strokeDasharray={`${tick} 2`} opacity={tick > 0 ? 1 : 0} />}</svg><span style={{textDecoration: !i && f > (a as number) + 4 ? 'line-through' : 'none'}}>{t}</span>{s && <span style={{fontSize: 44, background: C.orange, borderRadius: 10, padding: '0 18px 8px', transform: `scale(${go(f, yr + 12, 10, outBack)})`}}>{s}</span>}</div>)}
@@ -93,7 +94,7 @@ export const Ep9Gym: React.FC = () => {
         <svg width={420} height={110} style={{position: 'absolute', left: 90, bottom: 50, overflow: 'visible'}}><Pen d="M 10,70 C 40,-10 70,20 62,70 C 58,96 92,90 112,56 C 128,30 150,40 146,70 C 144,92 176,88 196,60 C 230,14 250,60 236,78 C 300,84 340,70 400,40" e={go(f, sure - 26, 26, (t) => t)} w={7} c="#1C48B8" /></svg>
         <div style={{position: 'absolute', left: 70, top: 262, fontSize: 124, fontWeight: 900, lineHeight: 1.1, color: DEEP, border: `10px solid ${DEEP}`, borderRadius: 18, padding: '0 34px 18px', opacity: go(f, sure, 4), transform: `rotate(-12deg) scale(${lerp(2.1, 1, go(f, sure, 7))})`}}>ناوي</div>
       </div>}
-      <Sfx at={jan} src="pop" /><Sfx at={c} src="paper_slap" v={0.5} /><Sfx at={yr} src="click" v={0.6} /><Sfx at={sure} src="paper_slap" v={0.8} />
+      <Sfx at={g3} src="whoosh_soft" /><Sfx at={jan} src="pop" /><Sfx at={c} src="paper_slap" v={0.5} /><Sfx at={yr} src="click" v={0.6} /><Sfx at={sure} src="paper_slap" v={0.8} />
     </AbsoluteFill>
   );
 };
