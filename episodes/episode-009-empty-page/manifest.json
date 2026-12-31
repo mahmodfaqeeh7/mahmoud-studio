@@ -535,7 +535,7 @@
           "spoken": "فليش، على الأغلب، ما رح تحقق أحلامك بالسنة الجديدة؟ الجواب عند تلات شخصيات، من تلات أفلام."
         }
       ],
-      "estSeconds": 7.0,
+      "estSeconds": 7,
       "visual": {
         "type": "remotion",
         "component": "PageCard",
@@ -1102,7 +1102,7 @@
           "spoken": "أول أسبوع، إجوا مرتين. وبآخر الشهر التاني، مرّة وحدة."
         }
       ],
-      "estSeconds": 10.0,
+      "estSeconds": 10,
       "visual": {
         "type": "remotion",
         "component": "Ep9Visits",
@@ -1416,7 +1416,7 @@
           "spoken": "ليش ما لغوا الاشتراك؟ يمكن لأنه الإلغاء معناته تعترف. وطول ما إنت بتدفع، إنت لسا… ناوي."
         }
       ],
-      "estSeconds": 23.0,
+      "estSeconds": 23,
       "visual": {
         "type": "remotion",
         "component": "Ep9Swipe",
@@ -1604,7 +1604,7 @@
           "spoken": "اللي قطع هداك الأسبوع وهو لسا بيتمرّن، فرصته يضل مكمّل لشهر ستة كانت أعلى بواحد وعشرين بالمية."
         }
       ],
-      "estSeconds": 13.0,
+      "estSeconds": 13,
       "visual": {
         "type": "remotion",
         "component": "Ep9Fork",
@@ -1817,7 +1817,7 @@
           "spoken": "الساعة ستة وتمانية وخمسين دقيقة. مسك تلفونه لدقيقتين بس. ولما رفع راسه، كانت سبعة وأربع دقايق."
         }
       ],
-      "estSeconds": 7.0,
+      "estSeconds": 7,
       "visual": {
         "type": "remotion",
         "component": "Ep9Desk",
@@ -2197,7 +2197,7 @@
           "spoken": "وإحنا بنعمل نفس الإشي، بس بدل الساعة تمانية، بنحكي: الأحد. أول الشهر. بعد رمضان. سنة جديدة."
         }
       ],
-      "estSeconds": 7.0,
+      "estSeconds": 7,
       "visual": {
         "type": "remotion",
         "component": "Ep9Excuses",
@@ -3087,7 +3087,7 @@
           "spoken": "ستة وأربعين بالمية ضلوا ملتزمين بعد ست شهور، حسب كلامهم. والباقيين؟ أربعة بالمية."
         }
       ],
-      "estSeconds": 13.0,
+      "estSeconds": 13,
       "visual": {
         "type": "remotion",
         "component": "Ep9Stay",
@@ -3254,7 +3254,7 @@
           "spoken": "والشب تبعنا؟ صارت الساعة تمانية. وقبل ما يبلّش، قرر إشي مهم جدًا: لازم يرتّب الغرفة. كلها."
         }
       ],
-      "estSeconds": 7.0,
+      "estSeconds": 7,
       "visual": {
         "type": "remotion",
         "component": "Ep9Desk",
@@ -3282,72 +3282,72 @@
           "id": "c1-26",
           "text": "خليه يرتّب. وتعال أعرّفك على واحد، بطل بكل معنى الكلمة. بس براسه.",
           "audio": {
-            "file": "episodes/episode-009-empty-page/audio/c1-26_v1.mp3",
+            "file": "episodes/episode-009-empty-page/audio/c1-26_v2.mp3",
             "durationMs": 5440
           },
           "words": [
             {
               "text": "خليه",
-              "startMs": 200,
-              "endMs": 480
+              "startMs": 169,
+              "endMs": 479
             },
             {
               "text": "يرتّب.",
-              "startMs": 560,
-              "endMs": 1120
+              "startMs": 556,
+              "endMs": 1176
             },
             {
               "text": "وتعال",
-              "startMs": 1200,
-              "endMs": 1520
+              "startMs": 1215,
+              "endMs": 1486
             },
             {
               "text": "أعرّفك",
-              "startMs": 1560,
-              "endMs": 1920
+              "startMs": 1564,
+              "endMs": 1952
             },
             {
               "text": "على",
-              "startMs": 2000,
-              "endMs": 2080
+              "startMs": 2029,
+              "endMs": 2107
             },
             {
               "text": "واحد،",
-              "startMs": 2160,
-              "endMs": 2800
+              "startMs": 2184,
+              "endMs": 2804
             },
             {
               "text": "بطل",
-              "startMs": 3000,
-              "endMs": 3200
+              "startMs": 2843,
+              "endMs": 3231
             },
             {
               "text": "بكل",
-              "startMs": 3280,
-              "endMs": 3600
+              "startMs": 3269,
+              "endMs": 3580
             },
             {
               "text": "معنى",
-              "startMs": 3680,
-              "endMs": 3840
+              "startMs": 3657,
+              "endMs": 3812
             },
             {
               "text": "الكلمة.",
-              "startMs": 3920,
-              "endMs": 4640
+              "startMs": 3890,
+              "endMs": 4587
             },
             {
               "text": "بس",
-              "startMs": 4720,
-              "endMs": 4800
+              "startMs": 4665,
+              "endMs": 4742
             },
             {
               "text": "براسه.",
-              "startMs": 4880,
-              "endMs": 5280
+              "startMs": 4820,
+              "endMs": 5207
             }
           ],
-          "spoken": "خليه يرتّب. وتعال أعرّفك على واحد، بطل بكل معنى الكلمة. بس براسه."
+          "spoken": "خليه يرتّب. وتعال أعرّفك على واحد، بَطَلْ بكل معنى الكلمة. بس براسه."
         }
       ],
       "estSeconds": 5.2,
@@ -3361,7 +3361,17 @@
         }
       },
       "transition": "fade",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:08:50.172Z",
+          "what": "voice-chapter",
+          "line": "c1-26",
+          "version": 2,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c1-26_1"
+        }
+      ]
     },
     {
       "id": "B24",
@@ -3965,52 +3975,52 @@
           "id": "c2-6",
           "text": "بطل. وبعدها القطار مشي، وهو لسا واقف مكانه.",
           "audio": {
-            "file": "episodes/episode-009-empty-page/audio/c2-6_v1.mp3",
+            "file": "episodes/episode-009-empty-page/audio/c2-6_v2.mp3",
             "durationMs": 4206
           },
           "words": [
             {
               "text": "بطل.",
-              "startMs": 366,
-              "endMs": 846
+              "startMs": 239,
+              "endMs": 1048
             },
             {
               "text": "وبعدها",
-              "startMs": 966,
-              "endMs": 1406
+              "startMs": 1129,
+              "endMs": 1534
             },
             {
               "text": "القطار",
-              "startMs": 1646,
-              "endMs": 2126
+              "startMs": 1696,
+              "endMs": 2182
             },
             {
               "text": "مشي،",
-              "startMs": 2246,
-              "endMs": 2686
+              "startMs": 2303,
+              "endMs": 2749
             },
             {
               "text": "وهو",
-              "startMs": 2726,
-              "endMs": 2926
+              "startMs": 2789,
+              "endMs": 2992
             },
             {
               "text": "لسا",
-              "startMs": 3006,
-              "endMs": 3246
+              "startMs": 3073,
+              "endMs": 3315
             },
             {
               "text": "واقف",
-              "startMs": 3366,
-              "endMs": 3566
+              "startMs": 3437,
+              "endMs": 3599
             },
             {
               "text": "مكانه.",
-              "startMs": 3766,
-              "endMs": 4086
+              "startMs": 3639,
+              "endMs": 4044
             }
           ],
-          "spoken": "بطل. وبعدها القطار مشي، وهو لسا واقف مكانه."
+          "spoken": "بَطَلْ. وبعدها القطار مشي، وهو لسا واقف مكانه."
         }
       ],
       "estSeconds": 3.5,
@@ -4041,7 +4051,17 @@
         }
       },
       "transition": "fade",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:08:54.530Z",
+          "what": "voice-chapter",
+          "line": "c2-6",
+          "version": 2,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c2-6_1"
+        }
+      ]
     },
     {
       "id": "B30",
@@ -5406,7 +5426,7 @@
           "spoken": "وبعدها بأيام كان نازل على شارع بآيسلندا، على سكيت بورد، زي الولد اللي نسيه من زمان."
         }
       ],
-      "estSeconds": 7.0,
+      "estSeconds": 7,
       "visual": {
         "type": "remotion",
         "component": "Ep9Film",
@@ -5534,7 +5554,7 @@
           "spoken": "المهم، صارت الساعة تسعة. الغرفة بتلمع. وصاحبنا بيدوّر على أحسن موسيقى للتركيز. صارله نص ساعة بيدوّر."
         }
       ],
-      "estSeconds": 7.0,
+      "estSeconds": 7,
       "visual": {
         "type": "remotion",
         "component": "Ep9Desk",
@@ -6042,7 +6062,7 @@
           "spoken": "فلما تحكي ببلّش بكرا، إنت ما أجّلت شغلك. إنت رميته على زلمة ما بتعرفه."
         }
       ],
-      "estSeconds": 17.0,
+      "estSeconds": 17,
       "visual": {
         "type": "remotion",
         "component": "Ep9Stranger",
@@ -6061,62 +6081,62 @@
           "id": "c3-6",
           "text": "وبتفكّره بطل كمان. بيصحى الفجر، ونفسيته منيحة، وما عنده تلفون.",
           "audio": {
-            "file": "episodes/episode-009-empty-page/audio/c3-6_v1.mp3",
+            "file": "episodes/episode-009-empty-page/audio/c3-6_v2.mp3",
             "durationMs": 4689
           },
           "words": [
             {
               "text": "وبتفكّره",
-              "startMs": 129,
-              "endMs": 609
+              "startMs": 212,
+              "endMs": 654
             },
             {
               "text": "بطل",
-              "startMs": 769,
-              "endMs": 929
+              "startMs": 691,
+              "endMs": 949
             },
             {
               "text": "كمان.",
-              "startMs": 1009,
-              "endMs": 1489
+              "startMs": 1023,
+              "endMs": 1612
             },
             {
               "text": "بيصحى",
-              "startMs": 1529,
-              "endMs": 1809
+              "startMs": 1686,
+              "endMs": 1907
             },
             {
               "text": "الفجر،",
-              "startMs": 1889,
-              "endMs": 2369
+              "startMs": 2017,
+              "endMs": 2497
             },
             {
               "text": "ونفسيته",
-              "startMs": 2449,
-              "endMs": 2849
+              "startMs": 2570,
+              "endMs": 2939
             },
             {
               "text": "منيحة،",
-              "startMs": 2929,
-              "endMs": 3569
+              "startMs": 3012,
+              "endMs": 3602
             },
             {
               "text": "وما",
-              "startMs": 3649,
-              "endMs": 3809
+              "startMs": 3676,
+              "endMs": 3786
             },
             {
               "text": "عنده",
-              "startMs": 3889,
-              "endMs": 4049
+              "startMs": 3823,
+              "endMs": 3970
             },
             {
               "text": "تلفون.",
-              "startMs": 4209,
-              "endMs": 4529
+              "startMs": 4044,
+              "endMs": 4413
             }
           ],
-          "spoken": "وبتفكّره بطل كمان. بيصحى الفجر، ونفسيته منيحة، وما عنده تلفون."
+          "spoken": "وبتفكّره بَطَلْ كمان. بيصحى الفجر، ونفسيته منيحة، وما عنده تلفون."
         }
       ],
       "estSeconds": 4.3,
@@ -6126,7 +6146,17 @@
         "props": {}
       },
       "transition": "fade",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:08:59.613Z",
+          "what": "voice-chapter",
+          "line": "c3-6",
+          "version": 2,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c3-6_1"
+        }
+      ]
     },
     {
       "id": "B47",
@@ -6443,7 +6473,7 @@
           "spoken": "وصاحبنا، الساعة عشرة، لقى فيديو اسمه: كيف تدرس تمن ساعات بدون ما تتعب. حضره كله. وتعب."
         }
       ],
-      "estSeconds": 7.0,
+      "estSeconds": 7,
       "visual": {
         "type": "remotion",
         "component": "Ep9Desk",
@@ -6594,7 +6624,7 @@
           "spoken": "إذا عندك إنت كمان مشروع اسمه جاهز وصفحته فاضية، اشترك بالقناة. لأنه الرجل الجاي ما كان كسلان ولا سرحان، ومع هيك وصل متأخر."
         }
       ],
-      "estSeconds": 10.0,
+      "estSeconds": 10,
       "visual": {
         "type": "remotion",
         "component": "Character",
@@ -8007,52 +8037,52 @@
           "id": "c4-16",
           "text": "بعدها كارل ضل لحاله بالبيت. وكرسيها جنبه، فاضي.",
           "audio": {
-            "file": "episodes/episode-009-empty-page/audio/c4-16_v1.mp3",
+            "file": "episodes/episode-009-empty-page/audio/c4-16_v2.mp3",
             "durationMs": 4153
           },
           "words": [
             {
               "text": "بعدها",
-              "startMs": 233,
-              "endMs": 633
+              "startMs": 235,
+              "endMs": 543
             },
             {
               "text": "كارل",
-              "startMs": 873,
-              "endMs": 1113
+              "startMs": 775,
+              "endMs": 1007
             },
             {
               "text": "ضل",
-              "startMs": 1233,
-              "endMs": 1353
+              "startMs": 1122,
+              "endMs": 1238
             },
             {
               "text": "لحاله",
-              "startMs": 1433,
-              "endMs": 1673
+              "startMs": 1315,
+              "endMs": 1547
             },
             {
               "text": "بالبيت.",
-              "startMs": 1753,
-              "endMs": 2393
+              "startMs": 1624,
+              "endMs": 2242
             },
             {
               "text": "وكرسيها",
-              "startMs": 2433,
-              "endMs": 2953
+              "startMs": 2319,
+              "endMs": 2783
             },
             {
               "text": "جنبه،",
-              "startMs": 2993,
-              "endMs": 3593
+              "startMs": 2860,
+              "endMs": 3477
             },
             {
               "text": "فاضي.",
-              "startMs": 3633,
-              "endMs": 3993
+              "startMs": 3516,
+              "endMs": 3863
             }
           ],
-          "spoken": "بعدها كارل ضل لحاله بالبيت. وكرسيها جنبه، فاضي."
+          "spoken": "بعدها كارل ضل لحاله بالبيت. وكُرْسِيها جنبه، فاضي."
         }
       ],
       "estSeconds": 3.5,
@@ -8071,7 +8101,17 @@
         }
       },
       "transition": "fade",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:09:05.179Z",
+          "what": "voice-chapter",
+          "line": "c4-16",
+          "version": 2,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c4-16_1"
+        }
+      ]
     },
     {
       "id": "B66",
@@ -11621,7 +11661,7 @@
           "spoken": "هاد جنسن هوانغ. واليوم، جزء كبير من الذكاء الاصطناعي بالعالم ماشي على رقاقاته."
         }
       ],
-      "estSeconds": 20.0,
+      "estSeconds": 20,
       "visual": {
         "type": "remotion",
         "component": "Ep9Huang",
@@ -12677,7 +12717,7 @@
           "spoken": "والنبي عليه الصلاة والسلام علّمنا إنه أحب الأعمال لربنا اللي بندوم عليه، حتى لو كان قليل."
         }
       ],
-      "estSeconds": 7.0,
+      "estSeconds": 7,
       "visual": {
         "type": "remotion",
         "component": "Ep9Hadith",
@@ -14735,112 +14775,112 @@
           "id": "c8-6",
           "text": "وكارل؟ ربط بيته ببالونات، وطار فيه لحد الشلال. وصل للحلم اللي استناه عمر كامل. وقعد على كرسيه… وما حس بإشي.",
           "audio": {
-            "file": "episodes/episode-009-empty-page/audio/c8-6_v1.mp3",
+            "file": "episodes/episode-009-empty-page/audio/c8-6_v2.mp3",
             "durationMs": 8763
           },
           "words": [
             {
               "text": "وكارل؟",
-              "startMs": 203,
-              "endMs": 923
+              "startMs": 261,
+              "endMs": 903
             },
             {
               "text": "ربط",
-              "startMs": 1083,
-              "endMs": 1243
+              "startMs": 1054,
+              "endMs": 1205
             },
             {
               "text": "بيته",
-              "startMs": 1323,
-              "endMs": 1563
+              "startMs": 1281,
+              "endMs": 1508
             },
             {
               "text": "ببالونات،",
-              "startMs": 1643,
-              "endMs": 2363
+              "startMs": 1583,
+              "endMs": 2339
             },
             {
               "text": "وطار",
-              "startMs": 2443,
-              "endMs": 2763
+              "startMs": 2415,
+              "endMs": 2717
             },
             {
               "text": "فيه",
-              "startMs": 2843,
-              "endMs": 2976
+              "startMs": 2793,
+              "endMs": 2906
             },
             {
               "text": "لحد",
-              "startMs": 3030,
-              "endMs": 3243
+              "startMs": 2944,
+              "endMs": 3322
             },
             {
               "text": "الشلال.",
-              "startMs": 3323,
-              "endMs": 4043
+              "startMs": 3359,
+              "endMs": 4153
             },
             {
               "text": "وصل",
-              "startMs": 4203,
-              "endMs": 4363
+              "startMs": 4304,
+              "endMs": 4455
             },
             {
               "text": "للحلم",
-              "startMs": 4403,
-              "endMs": 4763
+              "startMs": 4493,
+              "endMs": 4833
             },
             {
               "text": "اللي",
-              "startMs": 4843,
-              "endMs": 4923
+              "startMs": 4871,
+              "endMs": 4984
             },
             {
               "text": "استناه",
-              "startMs": 5043,
-              "endMs": 5403
+              "startMs": 5098,
+              "endMs": 5438
             },
             {
               "text": "عمر",
-              "startMs": 5443,
-              "endMs": 5643
+              "startMs": 5475,
+              "endMs": 5740
             },
             {
               "text": "كامل.",
-              "startMs": 5723,
-              "endMs": 6363
+              "startMs": 5778,
+              "endMs": 6420
             },
             {
               "text": "وقعد",
-              "startMs": 6443,
-              "endMs": 6683
+              "startMs": 6534,
+              "endMs": 6798
             },
             {
               "text": "على",
-              "startMs": 6763,
-              "endMs": 6923
+              "startMs": 6874,
+              "endMs": 6949
             },
             {
               "text": "كرسيه…",
-              "startMs": 7003,
-              "endMs": 7723
+              "startMs": 6987,
+              "endMs": 7705
             },
             {
               "text": "وما",
-              "startMs": 7803,
-              "endMs": 7923
+              "startMs": 7781,
+              "endMs": 7932
             },
             {
               "text": "حس",
-              "startMs": 7963,
-              "endMs": 8203
+              "startMs": 8007,
+              "endMs": 8234
             },
             {
               "text": "بإشي.",
-              "startMs": 8283,
-              "endMs": 8603
+              "startMs": 8310,
+              "endMs": 8612
             }
           ],
-          "spoken": "وكارل؟ ربط بيته ببالونات، وطار فيه لحد الشلال. وصل للحلم اللي استناه عمر كامل. وقعد على كرسيه، وما حس بإشي."
+          "spoken": "وكارل؟ ربط بيته ببالونات، وطار فيه لحد الشلال. وصل للحلم اللي استناه عمر كامل. وقعد على كُرْسِيه، وما حس بإشي."
         }
       ],
       "estSeconds": 8.7,
@@ -14868,7 +14908,17 @@
         }
       },
       "transition": "fade",
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:09:12.137Z",
+          "what": "voice-chapter",
+          "line": "c8-6",
+          "version": 2,
+          "preset": "V4",
+          "seed": 4242,
+          "take": "c8-6_1"
+        }
+      ]
     },
     {
       "id": "B119",
@@ -15819,5 +15869,11 @@
     }
   ],
   "shorts": [],
-  "needsFullRender": true
+  "pendingPatch": [
+    "B23",
+    "B29",
+    "B46",
+    "B65",
+    "B118"
+  ]
 }
