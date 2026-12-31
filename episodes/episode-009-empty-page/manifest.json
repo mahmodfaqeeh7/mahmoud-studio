@@ -15869,11 +15869,5 @@
     }
   ],
   "shorts": [],
-  "pendingPatch": [
-    "B23",
-    "B29",
-    "B46",
-    "B65",
-    "B118"
-  ]
+  "pendingPatch": []
 }
