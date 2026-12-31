@@ -31,6 +31,9 @@ import {TextMorphDemo} from './motion/TextMorphDemo';
 import btcDec2026 from '../episodes/episode-004-quantum-lock/data/btc-dec-2026.json';
 import {Solo001, SOLO001, soloTimeline} from './board/Solo001';
 import {Solo002, SOLO002} from './board/Solo002';
+import {Solo004, SOLO004} from './board/Solo004';
+import {Solo005, SOLO005} from './board/Solo005';
+import {Solo006, SOLO006} from './board/Solo006';
 import {Solo003, SOLO003} from './board/Solo003';
 
 loadBrandFonts();
@@ -50,6 +53,12 @@ export const Root: React.FC = () => (
       <Composition id="LowerThird" component={LowerThird} durationInFrames={150} fps={30} width={1920} height={1080}
         defaultProps={{title: 'كيف تم بيع الوهم؟ قصة ثيرانوس', badge: 'الحلقة ١'} satisfies LowerThirdProps} />
       <Folder name="Solo">
+        <Composition id="Solo006" component={Solo006} fps={30} width={1080} height={1920} durationInFrames={300} defaultProps={{manifest: SOLO006}}
+          calculateMetadata={({props}) => ({durationInFrames: soloTimeline(props.manifest).totalFrames})} />
+        <Composition id="Solo005" component={Solo005} fps={30} width={1080} height={1920} durationInFrames={300} defaultProps={{manifest: SOLO005}}
+          calculateMetadata={({props}) => ({durationInFrames: soloTimeline(props.manifest).totalFrames})} />
+        <Composition id="Solo004" component={Solo004} fps={30} width={1080} height={1920} durationInFrames={300} defaultProps={{manifest: SOLO004}}
+          calculateMetadata={({props}) => ({durationInFrames: soloTimeline(props.manifest).totalFrames})} />
         <Composition id="Solo001" component={Solo001} fps={30} width={1080} height={1920} durationInFrames={300} defaultProps={{manifest: SOLO001}}
           calculateMetadata={({props}) => ({durationInFrames: soloTimeline(props.manifest).totalFrames})} />
         <Composition id="Solo003" component={Solo003} fps={30} width={1080} height={1920} durationInFrames={300} defaultProps={{manifest: SOLO003}}

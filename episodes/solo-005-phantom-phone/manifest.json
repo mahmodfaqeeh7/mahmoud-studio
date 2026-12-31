@@ -1,0 +1,138 @@
+{
+  "id": "solo-005-phantom-phone",
+  "title": "تلفونك ما رنّ",
+  "status": "script",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "M01",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-1",
+          "text": "تلفونك هزّ بجيبتك. طلّعته… وما في ولا إشي."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M02",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-2",
+          "text": "مش إنت لحالك. بدراسة على 290 طالب جامعة، 89% منهم صار معهم نفس الإشي."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M03",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c1-1",
+          "text": "اسمه الاهتزاز الوهمي. أو بالإنجليزي: Phantom Vibration."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M04",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c1-2",
+          "text": "السبب لسا مش مؤكد. بس أقرب تفسير، إنه دماغك قاعد بيستنى."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M05",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c1-3",
+          "text": "زمان، بنطلونك بيحك على رجلك… بتحكها وبتكمّل. اليوم نفس الحكّة، ودماغك بيحكيلك: رسالة!"
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M06",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c2-1",
+          "text": "يعني زمان، إحنا كنا نستنى التلفون يرن."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M07",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c2-2",
+          "text": "هسا التلفون ساكت… وإحنا اللي بنرن."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M08",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c2-3",
+          "text": "استنى. هاد تلفونك؟"
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    }
+  ]
+}

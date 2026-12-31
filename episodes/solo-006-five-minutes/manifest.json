@@ -1,0 +1,138 @@
+{
+  "id": "solo-006-five-minutes",
+  "title": "خمس دقايق وبكون عندك",
+  "status": "script",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "scenes": [
+    {
+      "id": "M01",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-1",
+          "text": "«خمس دقايق وبكون عندك.» وهو… لسا ما لبس."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M02",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c0-2",
+          "text": "بس هو مش بيكذب عليك. دماغه بيكذب عليه."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M03",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c1-1",
+          "text": "سألوا طلاب جامعة: متى بتخلّصوا بحث التخرّج؟ حكوا بالمتوسط: 34 يوم."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M04",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c1-2",
+          "text": "طيب، وإذا كل إشي خرب؟ حكوا: 49."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M05",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c1-3",
+          "text": "خلّصوا بـ 56. الواقع طلع أسوأ من أسوأ توقّع."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M06",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c2-1",
+          "text": "اسمها مغالطة التخطيط. أو بالإنجليزي: Planning Fallacy. لما نخطط، بنتخيّل يوم مثالي، وبننسى كل المرات اللي قبل."
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M07",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c2-2",
+          "text": "فلما تحط أهداف 2027، لا تسأل حالك: قديش بدها وقت؟ اسأل: آخر مرة… قديش أخدت؟"
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    },
+    {
+      "id": "M08",
+      "version": 1,
+      "status": "script",
+      "chapter": "solo",
+      "history": [],
+      "lines": [
+        {
+          "id": "c2-3",
+          "text": "ورد عليه، واحكيله: خمس دقايق مين؟"
+        }
+      ],
+      "visual": {
+        "type": "board"
+      }
+    }
+  ]
+}

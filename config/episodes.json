@@ -75,6 +75,27 @@
       "comp": "E009",
       "out": "out/episode-009.mp4",
       "title": "ليش ما رح تحقق أحلامك في 2027؟"
+    },
+    {
+      "id": "solo-004-old-song",
+      "comp": "Solo004",
+      "out": "out/solo/solo-004-old-song.mp4",
+      "title": "نسي اسمك… بس ما نسي الأغنية",
+      "solo": true
+    },
+    {
+      "id": "solo-005-phantom-phone",
+      "comp": "Solo005",
+      "out": "out/solo/solo-005-phantom-phone.mp4",
+      "title": "تلفونك ما رنّ",
+      "solo": true
+    },
+    {
+      "id": "solo-006-five-minutes",
+      "comp": "Solo006",
+      "out": "out/solo/solo-006-five-minutes.mp4",
+      "title": "خمس دقايق وبكون عندك",
+      "solo": true
     }
   ]
 }

@@ -1,6 +1,6 @@
 # خمس دقايق وبكون عندك
 
-Thu 7 Jan 2027 · leads to Ep9 (Fri 8 Jan) · Related video: Ep9 once public · DRAFT, waiting for Mahmoud
+Thu 7 Jan 2027 · leads to Ep9 (Fri 8 Jan) · Related video: Ep9 once public
 
 **[c0-1]** «خمس دقايق وبكون عندك.» وهو… لسا ما لبس.
 **[c0-2]** بس هو مش بيكذب عليك. دماغه بيكذب عليه.

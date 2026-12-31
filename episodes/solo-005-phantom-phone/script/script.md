@@ -1,6 +1,6 @@
 # تلفونك ما رنّ
 
-Tue 5 Jan 2027 · independent · Related video: Ep3 · DRAFT, waiting for Mahmoud
+Tue 5 Jan 2027 · independent · Related video: Ep3
 
 **[c0-1]** تلفونك هزّ بجيبتك. طلّعته… وما في ولا إشي.
 **[c0-2]** مش إنت لحالك. بدراسة على 290 طالب جامعة، 89% منهم صار معهم نفس الإشي.
