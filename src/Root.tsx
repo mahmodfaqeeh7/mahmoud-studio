@@ -32,6 +32,7 @@ import btcDec2026 from '../episodes/episode-004-quantum-lock/data/btc-dec-2026.j
 import {Solo001, SOLO001, soloTimeline} from './board/Solo001';
 import {Solo002, SOLO002} from './board/Solo002';
 import {Solo004, SOLO004} from './board/Solo004';
+import {SongCover} from './SongCover';
 import {Solo005, SOLO005} from './board/Solo005';
 import {Solo006, SOLO006} from './board/Solo006';
 import {Solo003, SOLO003} from './board/Solo003';
@@ -89,6 +90,7 @@ export const Root: React.FC = () => (
         defaultProps={{variant: 'A'} satisfies ThumbnailProps} />
       <Composition id="ThumbnailAI" component={ThumbnailAI} durationInFrames={1} fps={30} width={1376} height={768}
         defaultProps={{variant: 'A'} satisfies ThumbnailAIProps} />
+      <Still id="SongCover" component={SongCover} width={1080} height={1920} defaultProps={{variant: 'A' as 'A' | 'B'}} />
       <Still id="ThumbnailFilm" component={ThumbnailFilm} width={1280} height={720}
         defaultProps={{place: 'thumbs/ep7/city.png', subject: 'thumbs/ep7/zain_court.png', subjectBox: {right: -330, top: -6, height: 740}, lines: [{text: 'ليش', size: 190, x: 330, y: 230}, {text: 'خلّفتوني؟', size: 230, x: 330, y: 430, color: '#FF7A00'}]} satisfies ThumbnailFilmProps} />
       <Still id="ThumbnailTrio" component={ThumbnailTrio} width={1280} height={720} defaultProps={{men: [], lines: [], clock: {x: 640, y: 360, r: 340}} satisfies TrioProps} />
